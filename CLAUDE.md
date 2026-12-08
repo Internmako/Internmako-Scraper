@@ -2,7 +2,12 @@
 
 Kalau kamu (Claude Code atau asisten AI lain) membantu di repo ini, ikuti aturan ini.
 
-- Baca `README.md`, `CONTRIBUTING.md`, dan `docs/onboarding/ARADYZAH.md` sebelum mengubah apa pun.
+- Baca, berurutan:
+  1. `docs/prd/ARADYZAH.md`: spesifikasi (apa yang dicapai, ruang lingkup, target "selesai kalau"). Ikuti urutan prioritasnya kalau ada yang bertentangan.
+  2. `docs/onboarding/ARADYZAH.md`: langkah kerja per tugas, nama branch, format file.
+  3. `README.md` dan `CONTRIBUTING.md`.
+- Kerjakan satu tugas (mis. A1 atau A4) per branch/PR. Jangan mengerjakan hal di luar "Ruang lingkupmu".
+- Kalau spesifikasi tidak menjawab, berhenti dan sarankan membuat issue untuk Bryan; jangan menebak.
 - Jangan pernah scraping LinkedIn, Instagram, Jobstreet, atau situs berlogin/CAPTCHA/anti-bot. Jangan menembus pembatasan apa pun.
 - Cek `robots.txt` sebelum fetch otomatis; jeda ≥ 5 detik per domain; pakai `USER_AGENT` dari `internmako_scraper`.
 - Domain baru hanya lewat PR ke `sources/sources.json` yang disetujui Bryan.
