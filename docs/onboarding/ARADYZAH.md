@@ -5,6 +5,7 @@
 **Folder kerja:** `src/internmako_scraper/`, `sources/`, `config/`, `curated/`, `notebooks/`, `tests/`
 **Label issue:** `ingestion`
 **Kontak review & merge:** Bryan
+**Spesifikasi (PRD bagianmu):** [`docs/prd/ARADYZAH.md`](../prd/ARADYZAH.md): baca dulu sebelum tugas pertama.
 
 ---
 
