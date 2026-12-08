@@ -1,0 +1,498 @@
+[
+  {
+    "id": "s1-akuntansi",
+    "name": "Akuntansi",
+    "facultyId": "ekonomi-bisnis",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-manajemen",
+    "name": "Manajemen",
+    "facultyId": "ekonomi-bisnis",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-ilmu-ekonomi",
+    "name": "Ilmu Ekonomi",
+    "facultyId": "ekonomi-bisnis",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-ilmu-hukum",
+    "name": "Ilmu Hukum",
+    "facultyId": "hukum",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-hukum-administrasi-negara",
+    "name": "Hukum Administrasi Negara",
+    "facultyId": "hukum",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-pendidikan-dokter",
+    "name": "Pendidikan Dokter",
+    "facultyId": "kedokteran",
+    "degreeLevel": "S1",
+    "cluster": "health",
+    "defaultTargetSks": 10
+  },
+  {
+    "id": "s1-kedokteran-hewan",
+    "name": "Kedokteran Hewan",
+    "facultyId": "kedokteran",
+    "degreeLevel": "S1",
+    "cluster": "health",
+    "defaultTargetSks": 10
+  },
+  {
+    "id": "s1-psikologi",
+    "name": "Psikologi",
+    "facultyId": "kedokteran",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-sipil",
+    "name": "Teknik Sipil",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-mesin",
+    "name": "Teknik Mesin",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-elektro",
+    "name": "Teknik Elektro",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-informatika",
+    "name": "Teknik Informatika",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-arsitektur",
+    "name": "Arsitektur",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-perencanaan-wilayah-dan-kota",
+    "name": "Perencanaan Wilayah dan Kota",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-geologi",
+    "name": "Teknik Geologi",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-pertambangan",
+    "name": "Teknik Pertambangan",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-industri",
+    "name": "Teknik Industri",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-lingkungan",
+    "name": "Teknik Lingkungan",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-perkapalan",
+    "name": "Teknik Perkapalan",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-sistem-perkapalan",
+    "name": "Teknik Sistem Perkapalan",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-kelautan",
+    "name": "Teknik Kelautan",
+    "facultyId": "teknik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-ilmu-komunikasi",
+    "name": "Ilmu Komunikasi",
+    "facultyId": "ilmu-sosial-politik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-ilmu-hubungan-internasional",
+    "name": "Ilmu Hubungan Internasional",
+    "facultyId": "ilmu-sosial-politik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-ilmu-politik",
+    "name": "Ilmu Politik",
+    "facultyId": "ilmu-sosial-politik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-ilmu-pemerintahan",
+    "name": "Ilmu Pemerintahan",
+    "facultyId": "ilmu-sosial-politik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-ilmu-administrasi-negara",
+    "name": "Ilmu Administrasi Negara",
+    "facultyId": "ilmu-sosial-politik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-sosiologi",
+    "name": "Sosiologi",
+    "facultyId": "ilmu-sosial-politik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-antropologi",
+    "name": "Antropologi",
+    "facultyId": "ilmu-sosial-politik",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-sastra-indonesia",
+    "name": "Sastra Indonesia",
+    "facultyId": "ilmu-budaya",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-sastra-inggris",
+    "name": "Sastra Inggris",
+    "facultyId": "ilmu-budaya",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-sastra-jepang",
+    "name": "Sastra Jepang",
+    "facultyId": "ilmu-budaya",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-sastra-prancis",
+    "name": "Sastra Prancis",
+    "facultyId": "ilmu-budaya",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-sastra-arab",
+    "name": "Sastra Arab",
+    "facultyId": "ilmu-budaya",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-sastra-daerah",
+    "name": "Sastra Daerah",
+    "facultyId": "ilmu-budaya",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-ilmu-sejarah",
+    "name": "Ilmu Sejarah",
+    "facultyId": "ilmu-budaya",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-arkeologi",
+    "name": "Arkeologi",
+    "facultyId": "ilmu-budaya",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-matematika",
+    "name": "Matematika",
+    "facultyId": "matematika-ipa",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-statistika",
+    "name": "Statistika",
+    "facultyId": "matematika-ipa",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-aktuaria",
+    "name": "Aktuaria",
+    "facultyId": "matematika-ipa",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-fisika",
+    "name": "Fisika",
+    "facultyId": "matematika-ipa",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-geofisika",
+    "name": "Geofisika",
+    "facultyId": "matematika-ipa",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-kimia",
+    "name": "Kimia",
+    "facultyId": "matematika-ipa",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-biologi",
+    "name": "Biologi",
+    "facultyId": "matematika-ipa",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-ilmu-komputer",
+    "name": "Ilmu Komputer",
+    "facultyId": "matematika-ipa",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-sistem-informasi",
+    "name": "Sistem Informasi",
+    "facultyId": "matematika-ipa",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-agroteknologi",
+    "name": "Agroteknologi",
+    "facultyId": "pertanian",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-agribisnis",
+    "name": "Agribisnis",
+    "facultyId": "pertanian",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-ilmu-dan-teknologi-pangan",
+    "name": "Ilmu dan Teknologi Pangan",
+    "facultyId": "pertanian",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknik-pertanian",
+    "name": "Teknik Pertanian",
+    "facultyId": "pertanian",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-peternakan",
+    "name": "Peternakan",
+    "facultyId": "peternakan",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-kehutanan",
+    "name": "Kehutanan",
+    "facultyId": "kehutanan",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-ilmu-kelautan",
+    "name": "Ilmu Kelautan",
+    "facultyId": "ilmu-kelautan-perikanan",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-manajemen-sumber-daya-perairan",
+    "name": "Manajemen Sumber Daya Perairan",
+    "facultyId": "ilmu-kelautan-perikanan",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-budidaya-perairan",
+    "name": "Budidaya Perairan",
+    "facultyId": "ilmu-kelautan-perikanan",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-pemanfaatan-sumberdaya-perikanan",
+    "name": "Pemanfaatan Sumberdaya Perikanan",
+    "facultyId": "ilmu-kelautan-perikanan",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-agrobisnis-perikanan",
+    "name": "Agrobisnis Perikanan",
+    "facultyId": "ilmu-kelautan-perikanan",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-teknologi-hasil-perikanan",
+    "name": "Teknologi Hasil Perikanan",
+    "facultyId": "ilmu-kelautan-perikanan",
+    "degreeLevel": "S1",
+    "cluster": "non_health",
+    "defaultTargetSks": 20
+  },
+  {
+    "id": "s1-pendidikan-dokter-gigi",
+    "name": "Pendidikan Dokter Gigi",
+    "facultyId": "kedokteran-gigi",
+    "degreeLevel": "S1",
+    "cluster": "health",
+    "defaultTargetSks": 10
+  },
+  {
+    "id": "s1-kesehatan-masyarakat",
+    "name": "Kesehatan Masyarakat",
+    "facultyId": "kesehatan-masyarakat",
+    "degreeLevel": "S1",
+    "cluster": "health",
+    "defaultTargetSks": 10
+  },
+  {
+    "id": "s1-ilmu-gizi",
+    "name": "Ilmu Gizi",
+    "facultyId": "kesehatan-masyarakat",
+    "degreeLevel": "S1",
+    "cluster": "health",
+    "defaultTargetSks": 10
+  },
+  {
+    "id": "s1-farmasi",
+    "name": "Farmasi",
+    "facultyId": "farmasi",
+    "degreeLevel": "S1",
+    "cluster": "health",
+    "defaultTargetSks": 10
+  },
+  {
+    "id": "s1-ilmu-keperawatan",
+    "name": "Ilmu Keperawatan",
+    "facultyId": "keperawatan",
+    "degreeLevel": "S1",
+    "cluster": "health",
+    "defaultTargetSks": 10
+  }
+]

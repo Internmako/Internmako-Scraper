@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Id dokumen (slug)"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 120
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "corporate",
+        "bumn",
+        "startup",
+        "research_lab",
+        "university",
+        "government",
+        "ngo"
+      ]
+    },
+    "field": {
+      "default": "",
+      "type": "string",
+      "maxLength": 80
+    },
+    "parentOrgName": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 120
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "description": {
+      "default": "",
+      "type": "string",
+      "maxLength": 2000
+    },
+    "city": {
+      "default": "",
+      "type": "string",
+      "maxLength": 80
+    },
+    "country": {
+      "default": "Indonesia",
+      "type": "string",
+      "maxLength": 80
+    },
+    "websiteUrl": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uri"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "careerUrl": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uri"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "logo": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "isVerified": {
+      "default": false,
+      "type": "boolean"
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "type",
+    "createdAt",
+    "updatedAt"
+  ],
+  "$id": "https://github.com/Internmako/Internmako-Web/contracts/organization.schema.json",
+  "title": "Organisasi (organizations/{id})"
+}

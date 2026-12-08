@@ -1,0 +1,334 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Id dokumen (slug)"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 140
+    },
+    "track": {
+      "type": "string",
+      "enum": [
+        "corporate",
+        "research",
+        "government"
+      ]
+    },
+    "roleCategory": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 60
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "descriptionMd": {
+      "default": "",
+      "type": "string",
+      "maxLength": 20000
+    },
+    "responsibilities": {
+      "default": [],
+      "maxItems": 30,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+      }
+    },
+    "qualifications": {
+      "default": [],
+      "maxItems": 30,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+      }
+    },
+    "org": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "corporate",
+            "bumn",
+            "startup",
+            "research_lab",
+            "university",
+            "government",
+            "ngo"
+          ]
+        },
+        "logo": {
+          "default": null,
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 255
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "type"
+      ]
+    },
+    "skills": {
+      "default": [],
+      "maxItems": 30,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "openToAllMajors": {
+      "default": false,
+      "type": "boolean"
+    },
+    "studyProgramIds": {
+      "default": [],
+      "maxItems": 200,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "locationCity": {
+      "default": "",
+      "type": "string",
+      "maxLength": 80
+    },
+    "locationCountry": {
+      "default": "Indonesia",
+      "type": "string",
+      "maxLength": 80
+    },
+    "region": {
+      "type": "string",
+      "enum": [
+        "makassar",
+        "indonesia_other",
+        "international"
+      ]
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "onsite",
+        "hybrid",
+        "remote"
+      ]
+    },
+    "pay": {
+      "default": "unknown",
+      "type": "string",
+      "enum": [
+        "paid",
+        "unpaid",
+        "unknown"
+      ]
+    },
+    "payNote": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 80
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "durationWeeks": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 104
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "openedAt": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "deadline": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "applicationUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "sourceUrl": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uri"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "researchMetadata": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "fundingType": {
+              "default": null,
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 80
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "piOrLab": {
+              "default": null,
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 120
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "requiredDocs": {
+              "default": [],
+              "maxItems": 20,
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "status": {
+      "default": "draft",
+      "type": "string",
+      "enum": [
+        "draft",
+        "open",
+        "closing_soon",
+        "expired",
+        "uncertain",
+        "closed"
+      ]
+    },
+    "lastVerifiedAt": {
+      "default": null,
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "fingerprint": {
+      "default": "",
+      "type": "string",
+      "maxLength": 128
+    },
+    "searchTokens": {
+      "default": [],
+      "maxItems": 300,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 40
+      }
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "track",
+    "org",
+    "region",
+    "mode",
+    "applicationUrl",
+    "createdAt",
+    "updatedAt"
+  ],
+  "$id": "https://github.com/Internmako/Internmako-Web/contracts/vacancy.schema.json",
+  "title": "Lowongan (vacancies/{id})"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "asisten-riset-genomik-lab-x-2027",
+  "title": "Asisten Riset Genomik",
+  "track": "research",
+  "roleCategory": "Riset Lab",
+  "descriptionMd": "Membantu analisis sekuensing ...",
+  "responsibilities": [
+    "Menyiapkan sampel",
+    "Menjalankan pipeline analisis"
+  ],
+  "qualifications": [
+    "Mahasiswa Biologi/Bioteknologi semester 5+",
+    "Bisa Python atau R"
+  ],
+  "org": {
+    "id": "lab-x",
+    "name": "Lab X",
+    "type": "research_lab",
+    "logo": null
+  },
+  "skills": [
+    "python",
+    "analisis-laboratorium"
+  ],
+  "openToAllMajors": false,
+  "studyProgramIds": [
+    "s1-biologi"
+  ],
+  "locationCity": "Makassar",
+  "locationCountry": "Indonesia",
+  "region": "makassar",
+  "mode": "onsite",
+  "pay": "paid",
+  "payNote": "Rp1,5 jt/bulan",
+  "durationWeeks": 16,
+  "openedAt": "2026-12-01",
+  "deadline": "2027-01-15",
+  "applicationUrl": "https://contoh-resmi.ac.id/lowongan/123",
+  "sourceUrl": "https://contoh-resmi.ac.id/lowongan/123",
+  "status": "draft",
+  "lastVerifiedAt": "2026-12-08"
+}

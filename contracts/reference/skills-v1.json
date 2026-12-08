@@ -1,0 +1,903 @@
+[
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "digital",
+    "aliases": [
+      "py"
+    ]
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "category": "digital",
+    "aliases": [
+      "js"
+    ]
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "category": "digital",
+    "aliases": [
+      "ts"
+    ]
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "category": "digital",
+    "aliases": []
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "category": "digital",
+    "aliases": []
+  },
+  {
+    "id": "sql",
+    "name": "SQL",
+    "category": "digital",
+    "aliases": [
+      "mysql",
+      "postgresql"
+    ]
+  },
+  {
+    "id": "git",
+    "name": "Git",
+    "category": "digital",
+    "aliases": [
+      "github"
+    ]
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "category": "digital",
+    "aliases": [
+      "reactjs"
+    ]
+  },
+  {
+    "id": "pengembangan-web",
+    "name": "Pengembangan web",
+    "category": "digital",
+    "aliases": [
+      "web development",
+      "web developer"
+    ]
+  },
+  {
+    "id": "pengembangan-aplikasi-mobile",
+    "name": "Pengembangan aplikasi mobile",
+    "category": "digital",
+    "aliases": [
+      "android",
+      "flutter"
+    ]
+  },
+  {
+    "id": "jaringan-komputer",
+    "name": "Jaringan komputer",
+    "category": "digital",
+    "aliases": [
+      "networking"
+    ]
+  },
+  {
+    "id": "keamanan-siber",
+    "name": "Keamanan siber",
+    "category": "digital",
+    "aliases": [
+      "cyber security",
+      "cybersecurity"
+    ]
+  },
+  {
+    "id": "cloud-computing",
+    "name": "Cloud computing",
+    "category": "digital",
+    "aliases": [
+      "aws",
+      "google cloud"
+    ]
+  },
+  {
+    "id": "microsoft-excel",
+    "name": "Microsoft Excel",
+    "category": "data",
+    "aliases": [
+      "excel",
+      "ms excel",
+      "spreadsheet"
+    ]
+  },
+  {
+    "id": "analisis-data",
+    "name": "Analisis data",
+    "category": "data",
+    "aliases": [
+      "data analysis",
+      "data analytics"
+    ]
+  },
+  {
+    "id": "visualisasi-data",
+    "name": "Visualisasi data",
+    "category": "data",
+    "aliases": [
+      "data visualization",
+      "dashboard"
+    ]
+  },
+  {
+    "id": "power-bi",
+    "name": "Power BI",
+    "category": "data",
+    "aliases": []
+  },
+  {
+    "id": "tableau",
+    "name": "Tableau",
+    "category": "data",
+    "aliases": []
+  },
+  {
+    "id": "statistika-terapan",
+    "name": "Statistika terapan",
+    "category": "data",
+    "aliases": [
+      "statistik",
+      "statistics"
+    ]
+  },
+  {
+    "id": "r",
+    "name": "R",
+    "category": "data",
+    "aliases": [
+      "r programming",
+      "rstudio"
+    ]
+  },
+  {
+    "id": "spss",
+    "name": "SPSS",
+    "category": "data",
+    "aliases": []
+  },
+  {
+    "id": "machine-learning",
+    "name": "Machine learning",
+    "category": "data",
+    "aliases": [
+      "ml"
+    ]
+  },
+  {
+    "id": "sistem-informasi-geografis",
+    "name": "Sistem informasi geografis",
+    "category": "data",
+    "aliases": [
+      "gis",
+      "arcgis",
+      "qgis"
+    ]
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "design",
+    "aliases": []
+  },
+  {
+    "id": "desain-ui-ux",
+    "name": "Desain UI/UX",
+    "category": "design",
+    "aliases": [
+      "ui ux",
+      "ui/ux",
+      "user interface"
+    ]
+  },
+  {
+    "id": "riset-pengguna",
+    "name": "Riset pengguna",
+    "category": "design",
+    "aliases": [
+      "user research",
+      "ux research"
+    ]
+  },
+  {
+    "id": "desain-grafis",
+    "name": "Desain grafis",
+    "category": "design",
+    "aliases": [
+      "graphic design"
+    ]
+  },
+  {
+    "id": "adobe-photoshop",
+    "name": "Adobe Photoshop",
+    "category": "design",
+    "aliases": [
+      "photoshop"
+    ]
+  },
+  {
+    "id": "adobe-illustrator",
+    "name": "Adobe Illustrator",
+    "category": "design",
+    "aliases": [
+      "illustrator"
+    ]
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "design",
+    "aliases": []
+  },
+  {
+    "id": "fotografi",
+    "name": "Fotografi",
+    "category": "design",
+    "aliases": [
+      "photography"
+    ]
+  },
+  {
+    "id": "editing-video",
+    "name": "Editing video",
+    "category": "design",
+    "aliases": [
+      "video editing",
+      "premiere pro",
+      "capcut"
+    ]
+  },
+  {
+    "id": "autocad",
+    "name": "AutoCAD",
+    "category": "design",
+    "aliases": [
+      "cad"
+    ]
+  },
+  {
+    "id": "manajemen-proyek",
+    "name": "Manajemen proyek",
+    "category": "business",
+    "aliases": [
+      "project management"
+    ]
+  },
+  {
+    "id": "pemasaran-digital",
+    "name": "Pemasaran digital",
+    "category": "business",
+    "aliases": [
+      "digital marketing"
+    ]
+  },
+  {
+    "id": "search-engine-optimization",
+    "name": "Search engine optimization",
+    "category": "business",
+    "aliases": [
+      "seo"
+    ]
+  },
+  {
+    "id": "akuntansi-keuangan",
+    "name": "Akuntansi keuangan",
+    "category": "business",
+    "aliases": [
+      "financial accounting"
+    ]
+  },
+  {
+    "id": "perpajakan",
+    "name": "Perpajakan",
+    "category": "business",
+    "aliases": [
+      "taxation",
+      "pajak"
+    ]
+  },
+  {
+    "id": "audit",
+    "name": "Audit",
+    "category": "business",
+    "aliases": []
+  },
+  {
+    "id": "analisis-keuangan",
+    "name": "Analisis keuangan",
+    "category": "business",
+    "aliases": [
+      "financial analysis"
+    ]
+  },
+  {
+    "id": "riset-pasar",
+    "name": "Riset pasar",
+    "category": "business",
+    "aliases": [
+      "market research"
+    ]
+  },
+  {
+    "id": "penjualan",
+    "name": "Penjualan",
+    "category": "business",
+    "aliases": [
+      "sales"
+    ]
+  },
+  {
+    "id": "manajemen-rantai-pasok",
+    "name": "Manajemen rantai pasok",
+    "category": "business",
+    "aliases": [
+      "supply chain"
+    ]
+  },
+  {
+    "id": "administrasi-perkantoran",
+    "name": "Administrasi perkantoran",
+    "category": "business",
+    "aliases": [
+      "administrasi kantor"
+    ]
+  },
+  {
+    "id": "customer-service",
+    "name": "Customer service",
+    "category": "business",
+    "aliases": [
+      "layanan pelanggan"
+    ]
+  },
+  {
+    "id": "penulisan-konten",
+    "name": "Penulisan konten",
+    "category": "communication",
+    "aliases": [
+      "content writing",
+      "copywriting"
+    ]
+  },
+  {
+    "id": "manajemen-media-sosial",
+    "name": "Manajemen media sosial",
+    "category": "communication",
+    "aliases": [
+      "social media",
+      "social media management"
+    ]
+  },
+  {
+    "id": "hubungan-masyarakat",
+    "name": "Hubungan masyarakat",
+    "category": "communication",
+    "aliases": [
+      "public relations",
+      "humas"
+    ]
+  },
+  {
+    "id": "jurnalistik",
+    "name": "Jurnalistik",
+    "category": "communication",
+    "aliases": [
+      "journalism"
+    ]
+  },
+  {
+    "id": "public-speaking",
+    "name": "Public speaking",
+    "category": "communication",
+    "aliases": [
+      "berbicara di depan umum"
+    ]
+  },
+  {
+    "id": "penulisan-ilmiah",
+    "name": "Penulisan ilmiah",
+    "category": "communication",
+    "aliases": [
+      "scientific writing",
+      "academic writing"
+    ]
+  },
+  {
+    "id": "analisis-struktur",
+    "name": "Analisis struktur",
+    "category": "engineering",
+    "aliases": [
+      "structural analysis"
+    ]
+  },
+  {
+    "id": "sap2000",
+    "name": "SAP2000",
+    "category": "engineering",
+    "aliases": [
+      "etabs"
+    ]
+  },
+  {
+    "id": "survei-dan-pemetaan",
+    "name": "Survei dan pemetaan",
+    "category": "engineering",
+    "aliases": [
+      "surveying",
+      "topografi"
+    ]
+  },
+  {
+    "id": "desain-mekanikal",
+    "name": "Desain mekanikal",
+    "category": "engineering",
+    "aliases": [
+      "mechanical design",
+      "solidworks"
+    ]
+  },
+  {
+    "id": "instalasi-listrik",
+    "name": "Instalasi listrik",
+    "category": "engineering",
+    "aliases": [
+      "electrical installation"
+    ]
+  },
+  {
+    "id": "sistem-kendali",
+    "name": "Sistem kendali",
+    "category": "engineering",
+    "aliases": [
+      "control system",
+      "plc"
+    ]
+  },
+  {
+    "id": "keselamatan-dan-kesehatan-kerja",
+    "name": "Keselamatan dan kesehatan kerja",
+    "category": "engineering",
+    "aliases": [
+      "k3",
+      "hse",
+      "occupational safety"
+    ]
+  },
+  {
+    "id": "analisis-dampak-lingkungan",
+    "name": "Analisis dampak lingkungan",
+    "category": "engineering",
+    "aliases": [
+      "amdal"
+    ]
+  },
+  {
+    "id": "pemetaan-geologi",
+    "name": "Pemetaan geologi",
+    "category": "engineering",
+    "aliases": [
+      "geological mapping"
+    ]
+  },
+  {
+    "id": "perencanaan-kota",
+    "name": "Perencanaan kota",
+    "category": "engineering",
+    "aliases": [
+      "urban planning"
+    ]
+  },
+  {
+    "id": "analisis-laboratorium",
+    "name": "Analisis laboratorium",
+    "category": "science_lab",
+    "aliases": [
+      "lab analysis"
+    ]
+  },
+  {
+    "id": "teknik-pcr",
+    "name": "Teknik PCR",
+    "category": "science_lab",
+    "aliases": [
+      "pcr"
+    ]
+  },
+  {
+    "id": "kultur-sel",
+    "name": "Kultur sel",
+    "category": "science_lab",
+    "aliases": [
+      "cell culture"
+    ]
+  },
+  {
+    "id": "mikrobiologi",
+    "name": "Mikrobiologi",
+    "category": "science_lab",
+    "aliases": [
+      "microbiology"
+    ]
+  },
+  {
+    "id": "kimia-analitik",
+    "name": "Kimia analitik",
+    "category": "science_lab",
+    "aliases": [
+      "analytical chemistry",
+      "hplc"
+    ]
+  },
+  {
+    "id": "bioinformatika",
+    "name": "Bioinformatika",
+    "category": "science_lab",
+    "aliases": [
+      "bioinformatics"
+    ]
+  },
+  {
+    "id": "pengambilan-sampel-lapangan",
+    "name": "Pengambilan sampel lapangan",
+    "category": "science_lab",
+    "aliases": [
+      "field sampling",
+      "sampling"
+    ]
+  },
+  {
+    "id": "metodologi-penelitian",
+    "name": "Metodologi penelitian",
+    "category": "science_lab",
+    "aliases": [
+      "research methodology",
+      "metode penelitian"
+    ]
+  },
+  {
+    "id": "tinjauan-pustaka",
+    "name": "Tinjauan pustaka",
+    "category": "science_lab",
+    "aliases": [
+      "literature review"
+    ]
+  },
+  {
+    "id": "pertolongan-pertama",
+    "name": "Pertolongan pertama",
+    "category": "health",
+    "aliases": [
+      "first aid",
+      "p3k"
+    ]
+  },
+  {
+    "id": "edukasi-kesehatan",
+    "name": "Edukasi kesehatan",
+    "category": "health",
+    "aliases": [
+      "health education",
+      "promosi kesehatan"
+    ]
+  },
+  {
+    "id": "epidemiologi",
+    "name": "Epidemiologi",
+    "category": "health",
+    "aliases": [
+      "epidemiology"
+    ]
+  },
+  {
+    "id": "gizi-klinis",
+    "name": "Gizi klinis",
+    "category": "health",
+    "aliases": [
+      "clinical nutrition"
+    ]
+  },
+  {
+    "id": "rekam-medis",
+    "name": "Rekam medis",
+    "category": "health",
+    "aliases": [
+      "medical records"
+    ]
+  },
+  {
+    "id": "farmakologi",
+    "name": "Farmakologi",
+    "category": "health",
+    "aliases": [
+      "pharmacology"
+    ]
+  },
+  {
+    "id": "asuhan-keperawatan",
+    "name": "Asuhan keperawatan",
+    "category": "health",
+    "aliases": [
+      "nursing care"
+    ]
+  },
+  {
+    "id": "survei-kesehatan-masyarakat",
+    "name": "Survei kesehatan masyarakat",
+    "category": "health",
+    "aliases": [
+      "public health survey"
+    ]
+  },
+  {
+    "id": "budidaya-tanaman",
+    "name": "Budidaya tanaman",
+    "category": "agri_marine",
+    "aliases": [
+      "crop cultivation"
+    ]
+  },
+  {
+    "id": "agribisnis",
+    "name": "Agribisnis",
+    "category": "agri_marine",
+    "aliases": [
+      "agribusiness"
+    ]
+  },
+  {
+    "id": "pengolahan-pangan",
+    "name": "Pengolahan pangan",
+    "category": "agri_marine",
+    "aliases": [
+      "food processing"
+    ]
+  },
+  {
+    "id": "keamanan-pangan",
+    "name": "Keamanan pangan",
+    "category": "agri_marine",
+    "aliases": [
+      "food safety",
+      "haccp"
+    ]
+  },
+  {
+    "id": "budidaya-perikanan",
+    "name": "Budidaya perikanan",
+    "category": "agri_marine",
+    "aliases": [
+      "aquaculture",
+      "akuakultur"
+    ]
+  },
+  {
+    "id": "pemetaan-sumber-daya-pesisir",
+    "name": "Pemetaan sumber daya pesisir",
+    "category": "agri_marine",
+    "aliases": [
+      "coastal mapping"
+    ]
+  },
+  {
+    "id": "inventarisasi-hutan",
+    "name": "Inventarisasi hutan",
+    "category": "agri_marine",
+    "aliases": [
+      "forest inventory"
+    ]
+  },
+  {
+    "id": "manajemen-peternakan",
+    "name": "Manajemen peternakan",
+    "category": "agri_marine",
+    "aliases": [
+      "livestock management"
+    ]
+  },
+  {
+    "id": "riset-hukum",
+    "name": "Riset hukum",
+    "category": "law_policy",
+    "aliases": [
+      "legal research"
+    ]
+  },
+  {
+    "id": "penyusunan-kontrak",
+    "name": "Penyusunan kontrak",
+    "category": "law_policy",
+    "aliases": [
+      "contract drafting",
+      "legal drafting"
+    ]
+  },
+  {
+    "id": "analisis-kebijakan-publik",
+    "name": "Analisis kebijakan publik",
+    "category": "law_policy",
+    "aliases": [
+      "policy analysis",
+      "kebijakan publik"
+    ]
+  },
+  {
+    "id": "administrasi-pemerintahan",
+    "name": "Administrasi pemerintahan",
+    "category": "law_policy",
+    "aliases": [
+      "public administration"
+    ]
+  },
+  {
+    "id": "hubungan-internasional",
+    "name": "Hubungan internasional",
+    "category": "law_policy",
+    "aliases": [
+      "international relations",
+      "diplomasi"
+    ]
+  },
+  {
+    "id": "mengajar",
+    "name": "Mengajar",
+    "category": "education_social",
+    "aliases": [
+      "teaching",
+      "tutor"
+    ]
+  },
+  {
+    "id": "pemberdayaan-masyarakat",
+    "name": "Pemberdayaan masyarakat",
+    "category": "education_social",
+    "aliases": [
+      "community development"
+    ]
+  },
+  {
+    "id": "konseling",
+    "name": "Konseling",
+    "category": "education_social",
+    "aliases": [
+      "counseling"
+    ]
+  },
+  {
+    "id": "penelitian-kualitatif",
+    "name": "Penelitian kualitatif",
+    "category": "education_social",
+    "aliases": [
+      "qualitative research",
+      "wawancara mendalam"
+    ]
+  },
+  {
+    "id": "penelitian-kuantitatif",
+    "name": "Penelitian kuantitatif",
+    "category": "education_social",
+    "aliases": [
+      "quantitative research",
+      "survei"
+    ]
+  },
+  {
+    "id": "bahasa-inggris",
+    "name": "Bahasa Inggris",
+    "category": "language",
+    "aliases": [
+      "english",
+      "toefl",
+      "ielts"
+    ]
+  },
+  {
+    "id": "bahasa-jepang",
+    "name": "Bahasa Jepang",
+    "category": "language",
+    "aliases": [
+      "japanese",
+      "jlpt"
+    ]
+  },
+  {
+    "id": "bahasa-arab",
+    "name": "Bahasa Arab",
+    "category": "language",
+    "aliases": [
+      "arabic"
+    ]
+  },
+  {
+    "id": "bahasa-prancis",
+    "name": "Bahasa Prancis",
+    "category": "language",
+    "aliases": [
+      "french"
+    ]
+  },
+  {
+    "id": "bahasa-mandarin",
+    "name": "Bahasa Mandarin",
+    "category": "language",
+    "aliases": [
+      "mandarin",
+      "chinese"
+    ]
+  },
+  {
+    "id": "penerjemahan",
+    "name": "Penerjemahan",
+    "category": "language",
+    "aliases": [
+      "translation"
+    ]
+  },
+  {
+    "id": "kerja-tim",
+    "name": "Kerja tim",
+    "category": "soft_skill",
+    "aliases": [
+      "teamwork"
+    ]
+  },
+  {
+    "id": "komunikasi",
+    "name": "Komunikasi",
+    "category": "soft_skill",
+    "aliases": [
+      "communication"
+    ]
+  },
+  {
+    "id": "kepemimpinan",
+    "name": "Kepemimpinan",
+    "category": "soft_skill",
+    "aliases": [
+      "leadership"
+    ]
+  },
+  {
+    "id": "pemecahan-masalah",
+    "name": "Pemecahan masalah",
+    "category": "soft_skill",
+    "aliases": [
+      "problem solving"
+    ]
+  },
+  {
+    "id": "manajemen-waktu",
+    "name": "Manajemen waktu",
+    "category": "soft_skill",
+    "aliases": [
+      "time management"
+    ]
+  },
+  {
+    "id": "berpikir-kritis",
+    "name": "Berpikir kritis",
+    "category": "soft_skill",
+    "aliases": [
+      "critical thinking"
+    ]
+  },
+  {
+    "id": "negosiasi",
+    "name": "Negosiasi",
+    "category": "soft_skill",
+    "aliases": [
+      "negotiation"
+    ]
+  }
+]

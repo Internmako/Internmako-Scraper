@@ -1,0 +1,16 @@
+# Ganti @BryanJericho di baris Aradyzah dengan username-nya setelah bergabung ke organisasi.
+*                         @BryanJericho
+
+# Aradyzah: konektor, normalisasi, cek tautan, kurasi
+/src/                     @BryanJericho
+/sources/                 @BryanJericho
+/config/                  @BryanJericho
+/curated/                 @BryanJericho
+/notebooks/               @BryanJericho
+/tests/                   @BryanJericho
+
+# Hanya Bryan
+/contracts/               @BryanJericho
+/scripts/                 @BryanJericho
+/.github/                 @BryanJericho
+/CLAUDE.md                @BryanJericho

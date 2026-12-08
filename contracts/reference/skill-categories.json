@@ -1,0 +1,54 @@
+[
+  {
+    "id": "digital",
+    "label": "Digital & software"
+  },
+  {
+    "id": "data",
+    "label": "Data & analitik"
+  },
+  {
+    "id": "design",
+    "label": "Desain & kreatif"
+  },
+  {
+    "id": "business",
+    "label": "Bisnis & manajemen"
+  },
+  {
+    "id": "communication",
+    "label": "Komunikasi & media"
+  },
+  {
+    "id": "engineering",
+    "label": "Teknik"
+  },
+  {
+    "id": "science_lab",
+    "label": "Sains & laboratorium"
+  },
+  {
+    "id": "health",
+    "label": "Kesehatan"
+  },
+  {
+    "id": "agri_marine",
+    "label": "Pertanian, peternakan & kelautan"
+  },
+  {
+    "id": "law_policy",
+    "label": "Hukum & kebijakan"
+  },
+  {
+    "id": "education_social",
+    "label": "Pendidikan & sosial"
+  },
+  {
+    "id": "language",
+    "label": "Bahasa"
+  },
+  {
+    "id": "soft_skill",
+    "label": "Soft skill"
+  }
+]

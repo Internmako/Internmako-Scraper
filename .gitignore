@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+*.key
+service-account*.json
+dist/
+.DS_Store
+# model & cache besar
+*.bin
+*.safetensors
+.cache/

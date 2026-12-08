@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ekonomi-bisnis",
+    "name": "Fakultas Ekonomi dan Bisnis",
+    "cluster": "non_health",
+    "sortOrder": 0
+  },
+  {
+    "id": "hukum",
+    "name": "Fakultas Hukum",
+    "cluster": "non_health",
+    "sortOrder": 1
+  },
+  {
+    "id": "kedokteran",
+    "name": "Fakultas Kedokteran",
+    "cluster": "health",
+    "sortOrder": 2
+  },
+  {
+    "id": "teknik",
+    "name": "Fakultas Teknik",
+    "cluster": "non_health",
+    "sortOrder": 3
+  },
+  {
+    "id": "ilmu-sosial-politik",
+    "name": "Fakultas Ilmu Sosial dan Ilmu Politik",
+    "cluster": "non_health",
+    "sortOrder": 4
+  },
+  {
+    "id": "ilmu-budaya",
+    "name": "Fakultas Ilmu Budaya",
+    "cluster": "non_health",
+    "sortOrder": 5
+  },
+  {
+    "id": "matematika-ipa",
+    "name": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+    "cluster": "non_health",
+    "sortOrder": 6
+  },
+  {
+    "id": "pertanian",
+    "name": "Fakultas Pertanian",
+    "cluster": "non_health",
+    "sortOrder": 7
+  },
+  {
+    "id": "peternakan",
+    "name": "Fakultas Peternakan",
+    "cluster": "non_health",
+    "sortOrder": 8
+  },
+  {
+    "id": "kehutanan",
+    "name": "Fakultas Kehutanan",
+    "cluster": "non_health",
+    "sortOrder": 9
+  },
+  {
+    "id": "ilmu-kelautan-perikanan",
+    "name": "Fakultas Ilmu Kelautan dan Perikanan",
+    "cluster": "non_health",
+    "sortOrder": 10
+  },
+  {
+    "id": "kedokteran-gigi",
+    "name": "Fakultas Kedokteran Gigi",
+    "cluster": "health",
+    "sortOrder": 11
+  },
+  {
+    "id": "kesehatan-masyarakat",
+    "name": "Fakultas Kesehatan Masyarakat",
+    "cluster": "health",
+    "sortOrder": 12
+  },
+  {
+    "id": "farmasi",
+    "name": "Fakultas Farmasi",
+    "cluster": "health",
+    "sortOrder": 13
+  },
+  {
+    "id": "keperawatan",
+    "name": "Fakultas Keperawatan",
+    "cluster": "health",
+    "sortOrder": 14
+  }
+]
