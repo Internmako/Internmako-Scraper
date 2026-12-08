@@ -12,7 +12,7 @@ Repo ini **tidak di-deploy ke server**. Nanti ia berjalan sebagai workflow GitHu
 
 ## Pemilik
 
-| Area | Pemilik | Spesifikasi (PRD) | Panduan tugas |
+| Area | Pemilik | To-do fitur | Panduan tugas |
 |---|---|---|---|
 | Sumber, konektor, normalisasi, cek tautan, kurasi | Aradyzah | [docs/prd/ARADYZAH.md](docs/prd/ARADYZAH.md) | [docs/onboarding/ARADYZAH.md](docs/onboarding/ARADYZAH.md) |
 | Kontrak data, CI, workflow terjadwal, secrets | Bryan | — | — |
