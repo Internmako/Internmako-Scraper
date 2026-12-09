@@ -1,7 +1,0 @@
-requests>=2.32
-
-[dev]
-jsonschema>=4.23
-pytest>=8.3
-ruff>=0.8
-nbstripout>=0.8
