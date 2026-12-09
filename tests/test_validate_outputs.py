@@ -75,3 +75,41 @@ def test_duplicate_ids_are_rejected(curated):
 
 def test_repo_outputs_are_valid():
     assert vo.main() == 0
+
+
+def run_sources(tmp_path, monkeypatch, items):
+    (tmp_path / "sources").mkdir()
+    (tmp_path / "sources" / "sources.json").write_text(json.dumps(items), encoding="utf-8")
+    monkeypatch.setattr(vo, "ROOT", tmp_path)
+    errors: list[str] = []
+    vo.check_sources(errors)
+    return errors
+
+
+GOOD_SOURCE = {
+    "id": "greenhouse-contoh-startup",
+    "name": "Contoh Startup (Greenhouse)",
+    "sourceType": "rss_api",
+    "baseUrl": "https://boards.greenhouse.io/contohstartup",
+    "robotsAllowed": True,
+    "crawlIntervalHours": 72,
+    "tracks": ["corporate"],
+    "regions": ["indonesia_other"],
+    "notes": "contoh",
+}
+
+
+def test_onboarding_source_example_is_valid(tmp_path, monkeypatch):
+    assert run_sources(tmp_path, monkeypatch, [GOOD_SOURCE]) == []
+
+
+def test_bad_source_tracks_and_interval_are_rejected(tmp_path, monkeypatch):
+    bad = GOOD_SOURCE | {"tracks": ["startup"], "crawlIntervalHours": 0}
+    errors = run_sources(tmp_path, monkeypatch, [bad])
+    assert any("tracks" in e for e in errors)
+    assert any("crawlIntervalHours" in e for e in errors)
+
+
+def test_object_wrapper_is_rejected(tmp_path, monkeypatch):
+    errors = run_sources(tmp_path, monkeypatch, {"version": 1, "sources": [GOOD_SOURCE]})
+    assert any("harus array" in e for e in errors)

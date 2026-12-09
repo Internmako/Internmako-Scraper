@@ -165,23 +165,21 @@ Langkah:
    - `partner_submission`: dikirim langsung oleh mitra.
 4. Isi `sources.json`:
    ```json
-   {
-     "version": 1,
-     "sources": [
-       {
-         "id": "greenhouse-contoh-startup",
-         "name": "Contoh Startup (Greenhouse)",
-         "type": "rss_api",
-         "baseUrl": "https://boards.greenhouse.io/contohstartup",
-         "robotsAllowed": true,
-         "intervalHours": 72,
-         "tracks": ["corporate"],
-         "regions": ["indonesia_other"],
-         "notes": "Pakai endpoint JSON publik papan, bukan halaman HTML"
-       }
-     ]
-   }
+   [
+     {
+       "id": "greenhouse-contoh-startup",
+       "name": "Contoh Startup (Greenhouse)",
+       "sourceType": "rss_api",
+       "baseUrl": "https://boards.greenhouse.io/contohstartup",
+       "robotsAllowed": true,
+       "crawlIntervalHours": 72,
+       "tracks": ["corporate"],
+       "regions": ["indonesia_other"],
+       "notes": "Pakai endpoint JSON publik papan, bukan halaman HTML"
+     }
+   ]
    ```
+   Tingkat teratas file adalah **array**. Field wajib: `id`, `name`, `baseUrl`, `sourceType`, `robotsAllowed`. Field opsional: `crawlIntervalHours`, `tracks` (`corporate`/`research`/`government`), `regions` (`makassar`/`indonesia_other`/`international`), `notes`.
 5. Di `SOURCES.md`, jelaskan cara kamu memilih sumber dan sumber mana yang **sengaja ditolak** beserta alasannya (misalnya butuh login atau dilarang `robots.txt`).
 
 **Selesai kalau:** ada ≥ 40 sumber, semuanya punya status `robotsAllowed`, tidak ada satu pun yang berasal dari LinkedIn atau Instagram, dan ketiga jalur terwakili.

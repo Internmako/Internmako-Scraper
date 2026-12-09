@@ -20,6 +20,8 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d
 DATE_FIELDS = ("openedAt", "deadline", "lastVerifiedAt")
 APP_COMPUTED = ("fingerprint", "searchTokens", "createdAt", "updatedAt")
 SOURCE_TYPES = {"manual_curated", "rss_api", "html_scraper", "partner_submission"}
+TRACKS = {"corporate", "research", "government"}
+REGIONS = {"makassar", "indonesia_other", "international"}
 BLOCKED_HOSTS = ("linkedin.com", "instagram.com", "jobstreet.co.id")
 PY_ONLY_REGEX = [r"\(\?P<", r"\(\?P=", r"\\A", r"\\Z", r"\(\?>", r"[*+?}]\+", r"\(\?#"]
 
@@ -130,6 +132,17 @@ def check_sources(errors: list[str]) -> int:
             errors.append(
                 f"{where}: robots.txt melarang, tidak boleh html_scraper (pakai manual_curated)"
             )
+        interval = s.get("crawlIntervalHours")
+        if interval is not None and (
+            isinstance(interval, bool) or not isinstance(interval, (int, float)) or interval <= 0
+        ):
+            errors.append(f"{where}: crawlIntervalHours harus angka > 0")
+        for key, allowed in (("tracks", TRACKS), ("regions", REGIONS)):
+            vals = s.get(key)
+            if vals is None:
+                continue
+            if not isinstance(vals, list) or any(v not in allowed for v in vals):
+                errors.append(f"{where}: {key} harus array berisi {sorted(allowed)}")
         if s.get("id") in ids:
             errors.append(f"{where}: id dobel '{s.get('id')}'")
         ids.add(s.get("id"))
