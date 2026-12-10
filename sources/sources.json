@@ -789,5 +789,176 @@
       "international"
     ],
     "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/gitlab/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "glints",
+    "name": "Glints",
+    "baseUrl": "https://glints.com/id/opportunities/jobs/explore",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kalibrr",
+    "name": "Kalibrr",
+    "baseUrl": "https://www.kalibrr.id/home",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kitalulus",
+    "name": "KitaLulus",
+    "baseUrl": "https://www.kitalulus.com/lowongan",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "dealls",
+    "name": "Dealls",
+    "baseUrl": "https://dealls.com/loker",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "karir-com",
+    "name": "Karir.com",
+    "baseUrl": "https://karir.com/search-lowongan",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Path `/jobs/` dilarang robots.txt. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "loker-id",
+    "name": "Loker.id",
+    "baseUrl": "https://www.loker.id/cari-lowongan-kerja",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "indeed-id",
+    "name": "Indeed Indonesia",
+    "baseUrl": "https://id.indeed.com/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Situs menolak akses otomatis (403/anti-bot), jadi tidak boleh diambil otomatis. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "prosple-id",
+    "name": "Prosple Indonesia",
+    "baseUrl": "https://id.prosple.com/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "disnakerja",
+    "name": "Disnakerja",
+    "baseUrl": "https://www.disnakerja.com/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Isinya unggahan ulang; wajib dicocokkan ke pengumuman resmi. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "un-careers",
+    "name": "UN Careers",
+    "baseUrl": "https://careers.un.org/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Lowongan magang PBB (internship) dari portal resmi. Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "idealist",
+    "name": "Idealist",
+    "baseUrl": "https://www.idealist.org/en/internships",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
   }
 ]

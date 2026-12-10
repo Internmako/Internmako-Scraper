@@ -99,9 +99,27 @@ Catatan per sumber di `sources.json`: isi `robots.txt` yang relevan, ToS, dan al
 | `greenhouse-cloudflare` | Cloudflare (Greenhouse) | https://boards.greenhouse.io/cloudflare | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
 | `greenhouse-gitlab` | GitLab (Greenhouse) | https://boards.greenhouse.io/gitlab | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
 
+## Portal lowongan publik
+
+Portal agregator hanya dipakai sebagai **petunjuk** lowongan. Setiap lowongan dari sini dicocokkan ke halaman resmi pemberi kerja, dan `applicationUrl` diisi dengan link lamaran resmi bila ada.
+
+| id | Nama | URL | Tipe | robots.txt | ToS | Alasan boleh dipakai |
+|---|---|---|---|---|---|---|
+| `glints` | Glints | https://glints.com/id/opportunities/jobs/explore | `manual_curated` | `User-agent: *` hanya melarang halaman akun (`*/settings`, `*/oauth2`, `*/opportunities/jobs/recommended$`, dll.) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal lowongan publik; daftar bisa dibuka tanpa login |
+| `kalibrr` | Kalibrr | https://www.kalibrr.id/home | `manual_curated` | `User-agent: *` hanya melarang `/root`, `/candidate/profile` · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal lowongan publik; daftar bisa dibuka tanpa login |
+| `kitalulus` | KitaLulus | https://www.kitalulus.com/lowongan | `manual_curated` | `User-agent: *` melarang `/auth/`, `/my/`; halaman `/lowongan` diizinkan · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal lowongan publik; daftar bisa dibuka tanpa login |
+| `dealls` | Dealls | https://dealls.com/loker | `manual_curated` | `User-agent: *` · `Allow: /` · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal lowongan & magang publik; daftar bisa dibuka tanpa login |
+| `karir-com` | Karir.com | https://karir.com/search-lowongan | `manual_curated` | `User-agent: *` melarang `/karir/`, `/jobs/`, `/klasika/`, `/php/`; halaman pencarian diizinkan · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal lowongan publik; daftar bisa dibuka tanpa login |
+| `loker-id` | Loker.id | https://www.loker.id/cari-lowongan-kerja | `manual_curated` | `User-agent: *` · `Disallow:` (kosong) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal lowongan publik; daftar bisa dibuka tanpa login |
+| `indeed-id` | Indeed Indonesia | https://id.indeed.com/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal lowongan publik |
+| `prosple-id` | Prosple Indonesia | https://id.prosple.com/ | `manual_curated` | robots.txt dijawab 403 → dianggap melarang semua · cek 2026-12-10 · **dilarang** | belum ditinjau | Portal magang & lulusan baru publik |
+| `disnakerja` | Disnakerja | https://www.disnakerja.com/ | `manual_curated` | `User-agent: *` hanya melarang `/wp-admin/` · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs info lowongan publik |
+| `un-careers` | UN Careers | https://careers.un.org/ | `manual_curated` | robots.txt dijawab 403 → dianggap melarang semua · cek 2026-12-10 · **dilarang** | belum ditinjau | Portal karier & magang resmi PBB |
+| `idealist` | Idealist | https://www.idealist.org/en/internships | `manual_curated` | `User-agent: *` melarang `/en/careers/` dan halaman login pihak ketiga; `/en/internships` diizinkan · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal magang publik organisasi nirlaba |
+
 ## Keputusan robots.txt
 
-Semua 52 sumber dicek pada **2026-12-10**. Setiap domain dicek sekali dengan `USER_AGENT` resmi, dengan jeda ≥ 5 detik per domain dan berhenti setelah 3 kali gagal beruntun. Halaman hanya dibuka kalau `robots.txt` mengizinkan.
+Semua 63 sumber dicek pada **2026-12-10**. Setiap domain dicek sekali dengan `USER_AGENT` resmi, dengan jeda ≥ 5 detik per domain dan berhenti setelah 3 kali gagal beruntun. Halaman hanya dibuka kalau `robots.txt` mengizinkan.
 
 Cara membaca hasilnya:
 
@@ -117,17 +135,18 @@ Ringkasan:
 
 | | Jumlah |
 |---|---|
-| Total sumber | 52 |
-| `robotsAllowed: true` | 43 |
-| `robotsAllowed: false` | 9: `pln`, `pelindo`, `sig-semen-indonesia`, `bni`, `astra`, `cifor-icraf`, `cern-summer-student`, `bank-indonesia`, `kemdiktisaintek-magang-berdampak` |
+| Total sumber | 63 |
+| `robotsAllowed: true` | 52 |
+| `robotsAllowed: false` | 11: `pln`, `pelindo`, `sig-semen-indonesia`, `bni`, `astra`, `cifor-icraf`, `cern-summer-student`, `bank-indonesia`, `kemdiktisaintek-magang-berdampak`, `prosple-id`, `un-careers` |
 | `rss_api` (Greenhouse/Lever) | 13 |
-| `manual_curated` | 39 |
+| `manual_curated` | 50 |
 | `html_scraper` | 0 |
 
 - Semua sumber dengan `robotsAllowed: false` bertipe `manual_curated`. Artinya admin hanya membuka halamannya secara manual; bot tidak mengambilnya.
 - Sumber halaman yang diizinkan `robots.txt` untuk sementara juga `manual_curated`. Sumber itu bisa dinaikkan ke `html_scraper` lewat PR terpisah, setelah struktur halamannya dicek (lowongan ada di HTML statis, bukan dimuat JavaScript).
-- Tiga sumber diizinkan `robots.txt` tapi memakai CAPTCHA/anti-bot: `bank-sulselbar`, `smeru`, `pemkot-makassar`. Ketiganya **tidak boleh** diambil otomatis, walaupun `robotsAllowed: true`.
-- Sebaran: jalur `corporate` 27, `research` 13, `government` 12. Region `makassar` 10, `indonesia_other` 30, `international` 23.
+- Empat sumber diizinkan `robots.txt` tapi memakai CAPTCHA/anti-bot: `bank-sulselbar`, `smeru`, `pemkot-makassar`, `indeed-id`. Keempatnya **tidak boleh** diambil otomatis, walaupun `robotsAllowed: true`.
+- Portal agregator (bagian "Portal lowongan publik") belum ditinjau ToS-nya, jadi semuanya hanya kurasi manual.
+- Sebaran: jalur `corporate` 37, `research` 13, `government` 13. Region `makassar` 16, `indonesia_other` 39, `international` 25.
 
 ## Sumber yang ditolak
 
@@ -137,8 +156,7 @@ Sumber di bawah ini sengaja **tidak** dimasukkan ke `sources.json`.
 |---|---|
 | LinkedIn (`linkedin.com`) | Dilarang aturan proyek; butuh login dan memakai perlindungan anti-bot. |
 | Instagram (`instagram.com`) | Dilarang aturan proyek; butuh login dan memakai perlindungan anti-bot. |
-| Jobstreet (`jobstreet.co.id`) | Dilarang aturan proyek. |
-| Agregator lowongan pihak ketiga (Glints, KitaLulus, Disnakerja, dan sejenisnya) | Bukan sumber resmi; lowongan diambil dari halaman resmi pemberi kerja. |
+| Jobstreet (`jobstreet.co.id`, sekarang juga `id.jobstreet.com`) | Dilarang aturan proyek (`CLAUDE.md`, onboarding §4, dan `BLOCKED_DOMAINS`). Catatan untuk Bryan: validator hanya memblokir `jobstreet.co.id`, belum `id.jobstreet.com`. |
 
 ## Kandidat yang belum dimasukkan
 
