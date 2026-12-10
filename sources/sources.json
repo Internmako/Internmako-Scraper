@@ -410,5 +410,187 @@
       "international"
     ],
     "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kemenkeu",
+    "name": "Kementerian Keuangan",
+    "baseUrl": "https://www.kemenkeu.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kemnaker-maganghub",
+    "name": "Kemnaker MagangHub",
+    "baseUrl": "https://maganghub.kemnaker.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kemlu",
+    "name": "Kementerian Luar Negeri",
+    "baseUrl": "https://kemlu.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bank-indonesia",
+    "name": "Bank Indonesia",
+    "baseUrl": "https://www.bi.go.id/id/karier/internship-program.aspx",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "ojk",
+    "name": "Otoritas Jasa Keuangan",
+    "baseUrl": "https://ojk.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bps-sulsel",
+    "name": "BPS Provinsi Sulawesi Selatan",
+    "baseUrl": "https://sulsel.bps.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "makassar"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "pemprov-sulsel",
+    "name": "Pemprov Sulawesi Selatan",
+    "baseUrl": "https://sulselprov.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "makassar"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "pemkot-makassar",
+    "name": "Pemkot Makassar",
+    "baseUrl": "https://makassarkota.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "makassar"
+    ],
+    "notes": "Situs menolak akses otomatis (403/anti-bot), jadi tidak boleh diambil otomatis. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bmkg",
+    "name": "BMKG",
+    "baseUrl": "https://www.bmkg.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kpk",
+    "name": "KPK",
+    "baseUrl": "https://www.kpk.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "komdigi",
+    "name": "Kementerian Komunikasi dan Digital",
+    "baseUrl": "https://www.komdigi.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kemdiktisaintek-magang-berdampak",
+    "name": "Kemdiktisaintek Magang Berdampak",
+    "baseUrl": "https://simbelmawa.kemdiktisaintek.go.id/magang",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
   }
 ]

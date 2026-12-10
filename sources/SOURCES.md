@@ -68,6 +68,18 @@ Catatan per sumber di `sources.json`: isi `robots.txt` yang relevan, ToS, dan al
 
 | id | Nama | URL | Tipe | robots.txt | ToS | Alasan boleh dipakai |
 |---|---|---|---|---|---|---|
+| `kemenkeu` | Kementerian Keuangan | https://www.kemenkeu.go.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi Kemenkeu |
+| `kemnaker-maganghub` | Kemnaker MagangHub | https://maganghub.kemnaker.go.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal resmi program magang nasional Kemnaker |
+| `kemlu` | Kementerian Luar Negeri | https://kemlu.go.id/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi Kemlu |
+| `bank-indonesia` | Bank Indonesia | https://www.bi.go.id/id/karier/internship-program.aspx | `manual_curated` | robots.txt gagal diambil (ConnectionError, 2x) → dianggap tidak diizinkan · cek 2026-12-10 · **dilarang** | belum ditinjau | Halaman program magang resmi BI (ada kantor perwakilan Sulsel) |
+| `ojk` | Otoritas Jasa Keuangan | https://ojk.go.id/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi OJK |
+| `bps-sulsel` | BPS Provinsi Sulawesi Selatan | https://sulsel.bps.go.id/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi BPS Sulsel di Makassar |
+| `pemprov-sulsel` | Pemprov Sulawesi Selatan | https://sulselprov.go.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi Pemprov Sulsel |
+| `pemkot-makassar` | Pemkot Makassar | https://makassarkota.go.id/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi Pemkot Makassar |
+| `bmkg` | BMKG | https://www.bmkg.go.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi BMKG |
+| `kpk` | KPK | https://www.kpk.go.id/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi KPK |
+| `komdigi` | Kementerian Komunikasi dan Digital | https://www.komdigi.go.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi Komdigi |
+| `kemdiktisaintek-magang-berdampak` | Kemdiktisaintek Magang Berdampak | https://simbelmawa.kemdiktisaintek.go.id/magang | `manual_curated` | robots.txt gagal diambil (ConnectionError, 2x) → dianggap tidak diizinkan · cek 2026-12-10 · **dilarang** | belum ditinjau | Portal resmi program Magang Berdampak |
 
 ## Papan publik Greenhouse & Lever
 
