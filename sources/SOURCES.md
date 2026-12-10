@@ -4,7 +4,7 @@ Catatan per sumber di `sources.json`: isi `robots.txt` yang relevan, ToS, dan al
 
 ## Cara memilih sumber
 
-1. **Hanya lowongan publik.** Halaman harus bisa dibuka tanpa login, tanpa CAPTCHA, dan tanpa perlindungan anti-bot.
+1. **Hanya lowongan publik.** Halaman harus bisa dibuka tanpa login. Situs yang memakai CAPTCHA atau perlindungan anti-bot hanya boleh dikurasi manual dan **tidak pernah** diambil otomatis.
 2. **Tidak pernah** LinkedIn, Instagram, atau Jobstreet (lihat `BLOCKED_DOMAINS` di `src/internmako_scraper/__init__.py`).
 3. **Cek `robots.txt`** di `https://<domain>/robots.txt` untuk path halaman lowongan, sebagai `User-agent: *` dan sebagai `USER_AGENT` resmi (`InternMakoLinkChecker/1.0`). Pengecekan dilakukan sekali per domain, dengan jeda ≥ 5 detik.
 4. **Pilih tipe sumber** sesuai urutan berikut (yang paling atas paling diutamakan):
@@ -99,6 +99,36 @@ Catatan per sumber di `sources.json`: isi `robots.txt` yang relevan, ToS, dan al
 | `greenhouse-cloudflare` | Cloudflare (Greenhouse) | https://boards.greenhouse.io/cloudflare | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
 | `greenhouse-gitlab` | GitLab (Greenhouse) | https://boards.greenhouse.io/gitlab | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
 
+## Keputusan robots.txt
+
+Semua 52 sumber dicek pada **2026-12-10**. Setiap domain dicek sekali dengan `USER_AGENT` resmi, dengan jeda ≥ 5 detik per domain dan berhenti setelah 3 kali gagal beruntun. Halaman hanya dibuka kalau `robots.txt` mengizinkan.
+
+Cara membaca hasilnya:
+
+| Hasil cek `robots.txt` | Keputusan | `robotsAllowed` |
+|---|---|---|
+| Ada, dan tidak melarang path lowongan | diizinkan | `true` |
+| Tidak ada (404) | diizinkan (tidak ada larangan) | `true` |
+| Dijawab 401/403 | dianggap melarang semua | `false` |
+| Dijawab 5xx | dianggap melarang sementara (RFC 9309) | `false` |
+| Gagal diambil (koneksi ditolak/timeout) | tidak bisa dipastikan, dianggap melarang | `false` |
+
+Ringkasan:
+
+| | Jumlah |
+|---|---|
+| Total sumber | 52 |
+| `robotsAllowed: true` | 43 |
+| `robotsAllowed: false` | 9: `pln`, `pelindo`, `sig-semen-indonesia`, `bni`, `astra`, `cifor-icraf`, `cern-summer-student`, `bank-indonesia`, `kemdiktisaintek-magang-berdampak` |
+| `rss_api` (Greenhouse/Lever) | 13 |
+| `manual_curated` | 39 |
+| `html_scraper` | 0 |
+
+- Semua sumber dengan `robotsAllowed: false` bertipe `manual_curated`. Artinya admin hanya membuka halamannya secara manual; bot tidak mengambilnya.
+- Sumber halaman yang diizinkan `robots.txt` untuk sementara juga `manual_curated`. Sumber itu bisa dinaikkan ke `html_scraper` lewat PR terpisah, setelah struktur halamannya dicek (lowongan ada di HTML statis, bukan dimuat JavaScript).
+- Tiga sumber diizinkan `robots.txt` tapi memakai CAPTCHA/anti-bot: `bank-sulselbar`, `smeru`, `pemkot-makassar`. Ketiganya **tidak boleh** diambil otomatis, walaupun `robotsAllowed: true`.
+- Sebaran: jalur `corporate` 27, `research` 13, `government` 12. Region `makassar` 10, `indonesia_other` 30, `international` 23.
+
 ## Sumber yang ditolak
 
 Sumber di bawah ini sengaja **tidak** dimasukkan ke `sources.json`.
@@ -108,3 +138,13 @@ Sumber di bawah ini sengaja **tidak** dimasukkan ke `sources.json`.
 | LinkedIn (`linkedin.com`) | Dilarang aturan proyek; butuh login dan memakai perlindungan anti-bot. |
 | Instagram (`instagram.com`) | Dilarang aturan proyek; butuh login dan memakai perlindungan anti-bot. |
 | Jobstreet (`jobstreet.co.id`) | Dilarang aturan proyek. |
+| Agregator lowongan pihak ketiga (Glints, KitaLulus, Disnakerja, dan sejenisnya) | Bukan sumber resmi; lowongan diambil dari halaman resmi pemberi kerja. |
+
+## Kandidat yang belum dimasukkan
+
+| Kandidat | Alasan |
+|---|---|
+| Bosowa Group | Halaman karier resmi tidak ditemukan (`bosowa.co.id/karir` 404); lowongannya hanya muncul di agregator. |
+| Papan Greenhouse/Lever startup Indonesia/Asia Tenggara (Kredivo, Halodoc, Mekari, Ajaib, Flip, Pintu, Glints, Akulaku, eFishery, Ruangguru, Stockbit, Amartha, Tiket, Traveloka, Gojek/GoTo, Tokopedia, Grab, ShopBack, Carousell, dan lain-lain) | Saat dicek 2026-12-10, endpoint publik Greenhouse/Lever menjawab 404, artinya tidak ada papan publik dengan nama itu. Kemungkinan mereka memakai ATS lain; perlu dicari lagi. |
+| Papan Greenhouse/Lever yang ada tapi tidak relevan saat ini (Wise, Okta, Twilio, Reddit, Dropbox, Binance) | Saat dicek 2026-12-10 tidak ada posisi magang. Bisa dicek ulang nanti. |
+| Papan Greenhouse Elastic | Papan aktif, tapi belum dipastikan apakah ada posisi magang. Ditunda ke batch berikutnya. |
