@@ -31,6 +31,20 @@ Catatan per sumber di `sources.json`: isi `robots.txt` yang relevan, ToS, dan al
 
 | id | Nama | URL | Tipe | robots.txt | ToS | Alasan boleh dipakai |
 |---|---|---|---|---|---|---|
+| `telkom-indonesia` | Telkom Indonesia | https://careers.telkom.co.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal karier resmi Telkom |
+| `pln` | PLN | https://web.pln.co.id/karier | `manual_curated` | robots.txt gagal diambil (ConnectionError, 2x) → dianggap tidak diizinkan · cek 2026-12-10 · **dilarang** | belum ditinjau | Halaman karier resmi PLN (ada UID Sulselrabar di Makassar) |
+| `pelindo` | Pelindo | https://www.pelindo.co.id/karir | `manual_curated` | robots.txt dijawab 403 → dianggap melarang semua · cek 2026-12-10 · **dilarang** | belum ditinjau | Halaman karier resmi Pelindo (Regional 4 di Makassar) |
+| `sig-semen-indonesia` | SIG (Semen Indonesia Group) | https://www.sig.id/karier | `manual_curated` | robots.txt dijawab 403 → dianggap melarang semua · cek 2026-12-10 · **dilarang** | belum ditinjau | Halaman karier resmi SIG (termasuk Semen Tonasa, Pangkep) |
+| `bank-mandiri` | Bank Mandiri | https://www.bankmandiri.co.id/web/guest/mandiri-career | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Halaman karier resmi Bank Mandiri |
+| `bri` | Bank Rakyat Indonesia | https://e-recruitment.bri.co.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal rekrutmen resmi BRI |
+| `bni` | Bank Negara Indonesia | https://e-recruitment.bni.co.id/ | `manual_curated` | robots.txt gagal diambil (ConnectionError, 2x) → dianggap tidak diizinkan · cek 2026-12-10 · **dilarang** | belum ditinjau | Portal rekrutmen resmi BNI |
+| `bca` | Bank Central Asia | https://karir.bca.co.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal karier resmi BCA (ada program magang) |
+| `bank-sulselbar` | Bank Sulselbar | https://www.banksulselbar.co.id/karir | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Halaman karier resmi bank daerah Sulsel, berkantor pusat di Makassar |
+| `kalla-group` | Kalla Group | https://kalla.co.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi grup usaha berbasis Makassar |
+| `vale-indonesia` | PT Vale Indonesia | https://www.valeindonesia.com/indonesia/career.html | `manual_curated` | `User-agent: *` hanya melarang `/*/-/categories/`, `/*/-/tags/`, `/c/portal/` · cek 2026-12-10 · **diizinkan** | belum ditinjau | Halaman karier resmi Vale Indonesia (Sorowako, Sulsel) |
+| `pertamina` | Pertamina | https://recruitment.pertamina.com/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal rekrutmen resmi Pertamina |
+| `unilever` | Unilever | https://careers.unilever.com/en | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal karier resmi Unilever (termasuk Indonesia) |
+| `astra` | Astra International | https://karir.astra.co.id/ | `manual_curated` | robots.txt gagal diambil (ConnectionError, 2x) → dianggap tidak diizinkan · cek 2026-12-10 · **dilarang** | belum ditinjau | Portal karier resmi Astra |
 
 ## Riset & kampus
 

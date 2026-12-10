@@ -1,0 +1,217 @@
+[
+  {
+    "id": "telkom-indonesia",
+    "name": "Telkom Indonesia",
+    "baseUrl": "https://careers.telkom.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "pln",
+    "name": "PLN",
+    "baseUrl": "https://web.pln.co.id/karier",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "pelindo",
+    "name": "Pelindo",
+    "baseUrl": "https://www.pelindo.co.id/karir",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "URL belum bisa diverifikasi otomatis. Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "sig-semen-indonesia",
+    "name": "SIG (Semen Indonesia Group)",
+    "baseUrl": "https://www.sig.id/karier",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "URL belum bisa diverifikasi otomatis. Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "bank-mandiri",
+    "name": "Bank Mandiri",
+    "baseUrl": "https://www.bankmandiri.co.id/web/guest/mandiri-career",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bri",
+    "name": "Bank Rakyat Indonesia",
+    "baseUrl": "https://e-recruitment.bri.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bni",
+    "name": "Bank Negara Indonesia",
+    "baseUrl": "https://e-recruitment.bni.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "bca",
+    "name": "Bank Central Asia",
+    "baseUrl": "https://karir.bca.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bank-sulselbar",
+    "name": "Bank Sulselbar",
+    "baseUrl": "https://www.banksulselbar.co.id/karir",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Halaman memuat CAPTCHA, jadi tidak boleh diambil otomatis. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kalla-group",
+    "name": "Kalla Group",
+    "baseUrl": "https://kalla.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Halaman karier khusus belum ditemukan; kurasi dari pengumuman di situs resmi. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "vale-indonesia",
+    "name": "PT Vale Indonesia",
+    "baseUrl": "https://www.valeindonesia.com/indonesia/career.html",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "pertamina",
+    "name": "Pertamina",
+    "baseUrl": "https://recruitment.pertamina.com/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "unilever",
+    "name": "Unilever",
+    "baseUrl": "https://careers.unilever.com/en",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "astra",
+    "name": "Astra International",
+    "baseUrl": "https://karir.astra.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  }
+]
