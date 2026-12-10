@@ -26,7 +26,7 @@
 
 PRD: F5.1, §21.1 · Selesai kalau: ≥ 40 sumber, semua punya keputusan `robots.txt`, validator lulus.
 
-- [ ] A1.1 `docs(sources): add sources notes template` — `sources/SOURCES.md` berisi tabel: id, nama, URL, tipe, isi `robots.txt` yang relevan, ToS, alasan boleh dipakai.
+- [x] A1.1 `docs(sources): add sources notes template` — `sources/SOURCES.md` berisi tabel: id, nama, URL, tipe, isi `robots.txt` yang relevan, ToS, alasan boleh dipakai.
 - [ ] A1.2 `data(sources): add corporate and bumn career pages` — ≥ 10 sumber, termasuk yang punya kantor di Makassar.
 - [ ] A1.3 `data(sources): add research labs and university programs` — ≥ 10 sumber (BRIN, lab kampus, summer research luar negeri).
 - [ ] A1.4 `data(sources): add government internship programs` — ≥ 8 sumber instansi pemerintah.
