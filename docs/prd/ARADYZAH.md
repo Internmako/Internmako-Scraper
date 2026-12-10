@@ -30,7 +30,7 @@ PRD: F5.1, §21.1 · Selesai kalau: ≥ 40 sumber, semua punya keputusan `robots
 - [x] A1.2 `data(sources): add corporate and bumn career pages` — ≥ 10 sumber, termasuk yang punya kantor di Makassar.
 - [x] A1.3 `data(sources): add research labs and university programs` — ≥ 10 sumber (BRIN, lab kampus, summer research luar negeri).
 - [x] A1.4 `data(sources): add government internship programs` — ≥ 8 sumber instansi pemerintah.
-- [ ] A1.5 `data(sources): add greenhouse and lever public boards` — ≥ 10 papan publik startup.
+- [x] A1.5 `data(sources): add greenhouse and lever public boards` — ≥ 10 papan publik startup.
 - [ ] A1.6 `docs(sources): record robots.txt decision for every source` — setiap sumber punya `robotsAllowed` dan catatan di `SOURCES.md`; sumber yang dilarang ditandai `manual_curated`.
 
 ## A2 — Tabel normalisasi · branch `aradyzah/normalization`

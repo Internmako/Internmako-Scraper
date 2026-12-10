@@ -85,6 +85,19 @@ Catatan per sumber di `sources.json`: isi `robots.txt` yang relevan, ToS, dan al
 
 | id | Nama | URL | Tipe | robots.txt | ToS | Alasan boleh dipakai |
 |---|---|---|---|---|---|---|
+| `greenhouse-xendit` | Xendit (Greenhouse) | https://boards.greenhouse.io/xendit | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
+| `lever-ninjavan` | Ninja Van (Lever) | https://jobs.lever.co/ninjavan | `rss_api` | `api.lever.co`: `User-agent: *` · `Allow: /` · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Lever, tanpa login |
+| `greenhouse-stripe` | Stripe (Greenhouse) | https://boards.greenhouse.io/stripe | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
+| `greenhouse-databricks` | Databricks (Greenhouse) | https://boards.greenhouse.io/databricks | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
+| `greenhouse-coinbase` | Coinbase (Greenhouse) | https://boards.greenhouse.io/coinbase | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
+| `greenhouse-datadog` | Datadog (Greenhouse) | https://boards.greenhouse.io/datadog | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
+| `greenhouse-pinterest` | Pinterest (Greenhouse) | https://boards.greenhouse.io/pinterest | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
+| `greenhouse-airbnb` | Airbnb (Greenhouse) | https://boards.greenhouse.io/airbnb | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
+| `greenhouse-mongodb` | MongoDB (Greenhouse) | https://boards.greenhouse.io/mongodb | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
+| `greenhouse-figma` | Figma (Greenhouse) | https://boards.greenhouse.io/figma | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
+| `greenhouse-duolingo` | Duolingo (Greenhouse) | https://boards.greenhouse.io/duolingo | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
+| `greenhouse-cloudflare` | Cloudflare (Greenhouse) | https://boards.greenhouse.io/cloudflare | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
+| `greenhouse-gitlab` | GitLab (Greenhouse) | https://boards.greenhouse.io/gitlab | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
 
 ## Sumber yang ditolak
 

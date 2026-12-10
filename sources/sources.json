@@ -592,5 +592,202 @@
       "indonesia_other"
     ],
     "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "greenhouse-xendit",
+    "name": "Xendit (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/xendit",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/xendit/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "lever-ninjavan",
+    "name": "Ninja Van (Lever)",
+    "baseUrl": "https://jobs.lever.co/ninjavan",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://api.lever.co/v0/postings/ninjavan?mode=json, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-stripe",
+    "name": "Stripe (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/stripe",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/stripe/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-databricks",
+    "name": "Databricks (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/databricks",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/databricks/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-coinbase",
+    "name": "Coinbase (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/coinbase",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/coinbase/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-datadog",
+    "name": "Datadog (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/datadog",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/datadog/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-pinterest",
+    "name": "Pinterest (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/pinterest",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/pinterest/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-airbnb",
+    "name": "Airbnb (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/airbnb",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/airbnb/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-mongodb",
+    "name": "MongoDB (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/mongodb",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/mongodb/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-figma",
+    "name": "Figma (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/figma",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/figma/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-duolingo",
+    "name": "Duolingo (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/duolingo",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/duolingo/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-cloudflare",
+    "name": "Cloudflare (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/cloudflare",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-gitlab",
+    "name": "GitLab (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/gitlab",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/gitlab/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
   }
 ]
