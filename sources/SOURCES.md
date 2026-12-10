@@ -50,6 +50,19 @@ Catatan per sumber di `sources.json`: isi `robots.txt` yang relevan, ToS, dan al
 
 | id | Nama | URL | Tipe | robots.txt | ToS | Alasan boleh dipakai |
 |---|---|---|---|---|---|---|
+| `brin` | BRIN | https://brin.go.id/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi Badan Riset dan Inovasi Nasional |
+| `brin-manajemen-talenta` | BRIN Manajemen Talenta | https://manajementalenta.brin.go.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal resmi program talenta & magang riset BRIN |
+| `unhas-lppm` | LPPM Universitas Hasanuddin | https://lp2m.unhas.ac.id/ | `manual_curated` | `User-agent: *` · `Disallow:` (kosong) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi lembaga riset Unhas (19 pusat riset) |
+| `cifor-icraf` | CIFOR-ICRAF | https://www.cifor-icraf.org/careers/ | `manual_curated` | robots.txt dijawab 403 → dianggap melarang semua · cek 2026-12-10 · **dilarang** | belum ditinjau | Halaman karier resmi lembaga riset kehutanan (kantor di Bogor) |
+| `smeru` | SMERU Research Institute | https://smeru.or.id/en/intership | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Halaman program magang resmi SMERU |
+| `jpal` | J-PAL | https://www.povertyactionlab.org/careers | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Halaman karier resmi J-PAL (ada kantor Asia Tenggara di Jakarta) |
+| `astar-sipga` | A*STAR SIPGA | https://www.a-star.edu.sg/Scholarships/for-undergraduate-studies/singapore-international-pre-graduate-award-sipga | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Halaman resmi program riset A*STAR untuk mahasiswa internasional |
+| `oist-research-internship` | OIST Research Internship | https://www.oist.jp/admissions/research-internship | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Halaman resmi program magang riset OIST, Jepang |
+| `utokyo-utrip` | University of Tokyo UTRIP | https://www.s.u-tokyo.ac.jp/en/utrip/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Halaman resmi program magang riset musim panas Univ. Tokyo |
+| `kaust-vsrp` | KAUST Internships (VSRP) | https://admissions.kaust.edu.sa/study/internships | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Halaman resmi program magang riset KAUST |
+| `cern-summer-student` | CERN Summer Student Programme | https://summerstudent.web.cern.ch/ | `manual_curated` | robots.txt dijawab 503 → dianggap melarang sementara · cek 2026-12-10 · **dilarang** | belum ditinjau | Situs resmi program musim panas CERN (ada jalur negara non-anggota) |
+| `epfl-summer` | Summer@EPFL | https://summer.epfl.ch/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs pendaftaran resmi program magang riset EPFL |
+| `eth-ssrf` | ETH Zurich Student Summer Research Fellowship | https://inf.ethz.ch/studies/summer-research-fellowship.html | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Halaman resmi program riset musim panas ETH Zurich |
 
 ## Pemerintah
 
