@@ -1,0 +1,964 @@
+[
+  {
+    "id": "telkom-indonesia",
+    "name": "Telkom Indonesia",
+    "baseUrl": "https://careers.telkom.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "pln",
+    "name": "PLN",
+    "baseUrl": "https://web.pln.co.id/karier",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "pelindo",
+    "name": "Pelindo",
+    "baseUrl": "https://www.pelindo.co.id/karir",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "URL belum bisa diverifikasi otomatis. Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "sig-semen-indonesia",
+    "name": "SIG (Semen Indonesia Group)",
+    "baseUrl": "https://www.sig.id/karier",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "URL belum bisa diverifikasi otomatis. Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "bank-mandiri",
+    "name": "Bank Mandiri",
+    "baseUrl": "https://www.bankmandiri.co.id/web/guest/mandiri-career",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bri",
+    "name": "Bank Rakyat Indonesia",
+    "baseUrl": "https://e-recruitment.bri.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bni",
+    "name": "Bank Negara Indonesia",
+    "baseUrl": "https://e-recruitment.bni.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "bca",
+    "name": "Bank Central Asia",
+    "baseUrl": "https://karir.bca.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bank-sulselbar",
+    "name": "Bank Sulselbar",
+    "baseUrl": "https://www.banksulselbar.co.id/karir",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Halaman memuat CAPTCHA, jadi tidak boleh diambil otomatis. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kalla-group",
+    "name": "Kalla Group",
+    "baseUrl": "https://kalla.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Halaman karier khusus belum ditemukan; kurasi dari pengumuman di situs resmi. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "vale-indonesia",
+    "name": "PT Vale Indonesia",
+    "baseUrl": "https://www.valeindonesia.com/indonesia/career.html",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "pertamina",
+    "name": "Pertamina",
+    "baseUrl": "https://recruitment.pertamina.com/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "unilever",
+    "name": "Unilever",
+    "baseUrl": "https://careers.unilever.com/en",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "astra",
+    "name": "Astra International",
+    "baseUrl": "https://karir.astra.co.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "brin",
+    "name": "BRIN",
+    "baseUrl": "https://brin.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "brin-manajemen-talenta",
+    "name": "BRIN Manajemen Talenta",
+    "baseUrl": "https://manajementalenta.brin.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "unhas-lppm",
+    "name": "LPPM Universitas Hasanuddin",
+    "baseUrl": "https://lp2m.unhas.ac.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "makassar"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "cifor-icraf",
+    "name": "CIFOR-ICRAF",
+    "baseUrl": "https://www.cifor-icraf.org/careers/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "URL belum bisa diverifikasi otomatis. Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "smeru",
+    "name": "SMERU Research Institute",
+    "baseUrl": "https://smeru.or.id/en/intership",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Formulir memuat CAPTCHA, jadi tidak boleh diambil otomatis. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "jpal",
+    "name": "J-PAL",
+    "baseUrl": "https://www.povertyactionlab.org/careers",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "astar-sipga",
+    "name": "A*STAR SIPGA",
+    "baseUrl": "https://www.a-star.edu.sg/Scholarships/for-undergraduate-studies/singapore-international-pre-graduate-award-sipga",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Cek otomatis mendapat 404 setelah redirect; buka manual untuk memastikan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "oist-research-internship",
+    "name": "OIST Research Internship",
+    "baseUrl": "https://www.oist.jp/admissions/research-internship",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "utokyo-utrip",
+    "name": "University of Tokyo UTRIP",
+    "baseUrl": "https://www.s.u-tokyo.ac.jp/en/utrip/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kaust-vsrp",
+    "name": "KAUST Internships (VSRP)",
+    "baseUrl": "https://admissions.kaust.edu.sa/study/internships",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "cern-summer-student",
+    "name": "CERN Summer Student Programme",
+    "baseUrl": "https://summerstudent.web.cern.ch/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "epfl-summer",
+    "name": "Summer@EPFL",
+    "baseUrl": "https://summer.epfl.ch/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "eth-ssrf",
+    "name": "ETH Zurich Student Summer Research Fellowship",
+    "baseUrl": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "research"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kemenkeu",
+    "name": "Kementerian Keuangan",
+    "baseUrl": "https://www.kemenkeu.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kemnaker-maganghub",
+    "name": "Kemnaker MagangHub",
+    "baseUrl": "https://maganghub.kemnaker.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kemlu",
+    "name": "Kementerian Luar Negeri",
+    "baseUrl": "https://kemlu.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bank-indonesia",
+    "name": "Bank Indonesia",
+    "baseUrl": "https://www.bi.go.id/id/karier/internship-program.aspx",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "ojk",
+    "name": "Otoritas Jasa Keuangan",
+    "baseUrl": "https://ojk.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bps-sulsel",
+    "name": "BPS Provinsi Sulawesi Selatan",
+    "baseUrl": "https://sulsel.bps.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "makassar"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "pemprov-sulsel",
+    "name": "Pemprov Sulawesi Selatan",
+    "baseUrl": "https://sulselprov.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "makassar"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "pemkot-makassar",
+    "name": "Pemkot Makassar",
+    "baseUrl": "https://makassarkota.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "makassar"
+    ],
+    "notes": "Situs menolak akses otomatis (403/anti-bot), jadi tidak boleh diambil otomatis. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "bmkg",
+    "name": "BMKG",
+    "baseUrl": "https://www.bmkg.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kpk",
+    "name": "KPK",
+    "baseUrl": "https://www.kpk.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "komdigi",
+    "name": "Kementerian Komunikasi dan Digital",
+    "baseUrl": "https://www.komdigi.go.id/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kemdiktisaintek-magang-berdampak",
+    "name": "Kemdiktisaintek Magang Berdampak",
+    "baseUrl": "https://simbelmawa.kemdiktisaintek.go.id/magang",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "greenhouse-xendit",
+    "name": "Xendit (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/xendit",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/xendit/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "lever-ninjavan",
+    "name": "Ninja Van (Lever)",
+    "baseUrl": "https://jobs.lever.co/ninjavan",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://api.lever.co/v0/postings/ninjavan?mode=json, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-stripe",
+    "name": "Stripe (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/stripe",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/stripe/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-databricks",
+    "name": "Databricks (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/databricks",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/databricks/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-coinbase",
+    "name": "Coinbase (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/coinbase",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/coinbase/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-datadog",
+    "name": "Datadog (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/datadog",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/datadog/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-pinterest",
+    "name": "Pinterest (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/pinterest",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/pinterest/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-airbnb",
+    "name": "Airbnb (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/airbnb",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/airbnb/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-mongodb",
+    "name": "MongoDB (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/mongodb",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/mongodb/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-figma",
+    "name": "Figma (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/figma",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/figma/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-duolingo",
+    "name": "Duolingo (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/duolingo",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/duolingo/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-cloudflare",
+    "name": "Cloudflare (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/cloudflare",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "greenhouse-gitlab",
+    "name": "GitLab (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/gitlab",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/gitlab/jobs, bukan halaman HTML. Papan aktif saat dicek 2026-12-10."
+  },
+  {
+    "id": "glints",
+    "name": "Glints",
+    "baseUrl": "https://glints.com/id/opportunities/jobs/explore",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kalibrr",
+    "name": "Kalibrr",
+    "baseUrl": "https://www.kalibrr.id/home",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "kitalulus",
+    "name": "KitaLulus",
+    "baseUrl": "https://www.kitalulus.com/lowongan",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "dealls",
+    "name": "Dealls",
+    "baseUrl": "https://dealls.com/loker",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "karir-com",
+    "name": "Karir.com",
+    "baseUrl": "https://karir.com/search-lowongan",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Path `/jobs/` dilarang robots.txt. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "loker-id",
+    "name": "Loker.id",
+    "baseUrl": "https://www.loker.id/cari-lowongan-kerja",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "indeed-id",
+    "name": "Indeed Indonesia",
+    "baseUrl": "https://id.indeed.com/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "makassar",
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Situs menolak akses otomatis (403/anti-bot), jadi tidak boleh diambil otomatis. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "prosple-id",
+    "name": "Prosple Indonesia",
+    "baseUrl": "https://id.prosple.com/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "disnakerja",
+    "name": "Disnakerja",
+    "baseUrl": "https://www.disnakerja.com/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Isinya unggahan ulang; wajib dicocokkan ke pengumuman resmi. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "un-careers",
+    "name": "UN Careers",
+    "baseUrl": "https://careers.un.org/",
+    "sourceType": "manual_curated",
+    "robotsAllowed": false,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "government"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Lowongan magang PBB (internship) dari portal resmi. Robots.txt tidak bisa dipastikan mengizinkan, jadi hanya kurasi manual."
+  },
+  {
+    "id": "idealist",
+    "name": "Idealist",
+    "baseUrl": "https://www.idealist.org/en/internships",
+    "sourceType": "manual_curated",
+    "robotsAllowed": true,
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "international"
+    ],
+    "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  }
+]
