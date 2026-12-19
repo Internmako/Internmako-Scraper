@@ -599,6 +599,7 @@
     "baseUrl": "https://boards.greenhouse.io/xendit",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "startup",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -615,6 +616,7 @@
     "baseUrl": "https://jobs.lever.co/ninjavan",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "startup",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -631,6 +633,7 @@
     "baseUrl": "https://boards.greenhouse.io/stripe",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "corporate",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -646,6 +649,7 @@
     "baseUrl": "https://boards.greenhouse.io/databricks",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "corporate",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -661,6 +665,7 @@
     "baseUrl": "https://boards.greenhouse.io/coinbase",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "corporate",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -676,6 +681,7 @@
     "baseUrl": "https://boards.greenhouse.io/datadog",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "corporate",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -691,6 +697,7 @@
     "baseUrl": "https://boards.greenhouse.io/pinterest",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "corporate",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -706,6 +713,7 @@
     "baseUrl": "https://boards.greenhouse.io/airbnb",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "corporate",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -721,6 +729,7 @@
     "baseUrl": "https://boards.greenhouse.io/mongodb",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "corporate",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -736,6 +745,7 @@
     "baseUrl": "https://boards.greenhouse.io/figma",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "corporate",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -751,6 +761,7 @@
     "baseUrl": "https://boards.greenhouse.io/duolingo",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "corporate",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -766,6 +777,7 @@
     "baseUrl": "https://boards.greenhouse.io/cloudflare",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "corporate",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -781,6 +793,7 @@
     "baseUrl": "https://boards.greenhouse.io/gitlab",
     "sourceType": "rss_api",
     "robotsAllowed": true,
+    "orgType": "corporate",
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"

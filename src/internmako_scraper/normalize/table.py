@@ -29,6 +29,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_TABLE_PATH = REPO_ROOT / "config" / "normalization.json"
 DEFAULT_SCHEMA_PATH = REPO_ROOT / "contracts" / "vacancy.schema.json"
+DEFAULT_PROGRAMS_PATH = REPO_ROOT / "contracts" / "reference" / "study-programs.json"
 
 # Field tabel -> field enum di kontrak lowongan.
 FIELDS = ("region", "mode", "track", "pay")
@@ -45,6 +46,11 @@ def contract_enums(schema_path: Path = DEFAULT_SCHEMA_PATH) -> dict[str, frozens
     enums = {f: frozenset(props[f]["enum"]) for f in FIELDS}
     enums["org.type"] = frozenset(props["org"]["properties"]["type"]["enum"])
     return enums
+
+
+def known_program_ids(path: Path = DEFAULT_PROGRAMS_PATH) -> frozenset[str]:
+    """Id prodi yang sah, dari `contracts/reference/study-programs.json`."""
+    return frozenset(p["id"] for p in json.loads(path.read_text(encoding="utf-8")))
 
 
 def clean_text(text: str | None) -> str:
@@ -100,10 +106,26 @@ class FieldTable:
 
 
 @dataclass(frozen=True)
+class ProgramRule:
+    keywords: tuple[str, ...]
+    programs: tuple[str, ...]
+
+
+@dataclass(frozen=True)
 class NormalizationTable:
     version: int
     fields: dict[str, FieldTable]
     track_by_org_type: dict[str, str]
+    program_rules: tuple[ProgramRule, ...] = ()
+
+    def study_programs(self, *texts: str | None) -> list[str]:
+        """Id prodi dari semua aturan yang kata kuncinya muncul di salah satu teks."""
+        cleaned = [clean_text(t) for t in texts if t]
+        out: list[str] = []
+        for rule in self.program_rules:
+            if any(contains_phrase(c, k) for c in cleaned for k in rule.keywords):
+                out.extend(p for p in rule.programs if p not in out)
+        return out
 
     def __getitem__(self, name: str) -> FieldTable:
         return self.fields[name]
@@ -169,8 +191,35 @@ def _parse_field(name: str, raw, allowed: frozenset[str]) -> FieldTable:
     return FieldTable(name=name, order=tuple(order), rules=rules, default=default)
 
 
-def parse_table(data, enums: dict[str, frozenset[str]]) -> NormalizationTable:
-    """Ubah JSON tabel jadi `NormalizationTable`, menolak nilai di luar enum kontrak."""
+def _parse_programs(raw, program_ids: frozenset[str]) -> tuple[ProgramRule, ...]:
+    if raw is None:
+        return ()
+    rules_raw = raw.get("rules") if isinstance(raw, dict) else None
+    if not isinstance(rules_raw, list):
+        raise NormalizationTableError("studyPrograms.rules: harus array")
+    rules = []
+    for i, rule in enumerate(rules_raw):
+        where = f"studyPrograms.rules[{i}]"
+        if not isinstance(rule, dict):
+            raise NormalizationTableError(f"{where}: harus objek")
+        keywords = _str_list(rule.get("keywords"), f"{where}.keywords")
+        programs = rule.get("programs")
+        if not keywords or not isinstance(programs, list) or not programs:
+            raise NormalizationTableError(f"{where}: keywords dan programs wajib diisi")
+        for prog in programs:
+            if prog not in program_ids:
+                raise NormalizationTableError(
+                    f"{where}: prodi '{prog}' tidak ada di study-programs.json"
+                )
+        rules.append(ProgramRule(keywords=keywords, programs=tuple(programs)))
+    return tuple(rules)
+
+
+def parse_table(
+    data, enums: dict[str, frozenset[str]], program_ids: frozenset[str] | None = None
+) -> NormalizationTable:
+    """Ubah JSON tabel jadi `NormalizationTable`, menolak nilai di luar enum kontrak
+    dan id prodi yang tidak ada di `contracts/reference/study-programs.json`."""
     if not isinstance(data, dict):
         raise NormalizationTableError("tabel normalisasi harus objek")
     version = data.get("version")
@@ -187,7 +236,15 @@ def parse_table(data, enums: dict[str, frozenset[str]]) -> NormalizationTable:
     for org_type, track in by_org.items():
         _check_enum(org_type, enums["org.type"], "track.orgTypes (kunci)")
         _check_enum(track, enums["track"], f"track.orgTypes.{org_type}")
-    return NormalizationTable(version=version, fields=fields, track_by_org_type=dict(by_org))
+    programs = _parse_programs(
+        data.get("studyPrograms"), program_ids if program_ids is not None else known_program_ids()
+    )
+    return NormalizationTable(
+        version=version,
+        fields=fields,
+        track_by_org_type=dict(by_org),
+        program_rules=programs,
+    )
 
 
 def load_table(

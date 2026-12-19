@@ -4,6 +4,7 @@ from internmako_scraper.normalize.fields import (
     normalize_mode,
     normalize_pay,
     normalize_region,
+    normalize_study_programs,
     normalize_track,
 )
 from internmako_scraper.normalize.table import (
@@ -23,5 +24,6 @@ __all__ = [
     "normalize_mode",
     "normalize_pay",
     "normalize_region",
+    "normalize_study_programs",
     "normalize_track",
 ]
