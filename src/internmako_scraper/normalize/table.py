@@ -116,6 +116,14 @@ class FieldTable:
 class ProgramRule:
     keywords: tuple[str, ...]
     programs: tuple[str, ...]
+    # Kata yang membatalkan aturan kalau muncul di teks yang sama (mis. "HR Technology"
+    # di judul engineer bukan lowongan SDM).
+    exclude: tuple[str, ...] = ()
+
+    def matches(self, cleaned: str) -> bool:
+        return any(contains_phrase(cleaned, k) for k in self.keywords) and not any(
+            contains_phrase(cleaned, x) for x in self.exclude
+        )
 
 
 @dataclass(frozen=True)
@@ -130,7 +138,7 @@ class NormalizationTable:
         cleaned = [clean_text(t) for t in texts if t]
         out: list[str] = []
         for rule in self.program_rules:
-            if any(contains_phrase(c, k) for c in cleaned for k in rule.keywords):
+            if any(rule.matches(c) for c in cleaned):
                 out.extend(p for p in rule.programs if p not in out)
         return out
 
@@ -226,7 +234,8 @@ def _parse_programs(raw, program_ids: frozenset[str]) -> tuple[ProgramRule, ...]
                 raise NormalizationTableError(
                     f"{where}: prodi '{prog}' tidak ada di study-programs.json"
                 )
-        rules.append(ProgramRule(keywords=keywords, programs=tuple(programs)))
+        exclude = _str_list(rule.get("exclude", []), f"{where}.exclude")
+        rules.append(ProgramRule(keywords=keywords, programs=tuple(programs), exclude=exclude))
     return tuple(rules)
 
 

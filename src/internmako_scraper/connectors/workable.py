@@ -45,6 +45,11 @@ def _location(job: dict) -> str:
     return " / ".join(places)
 
 
+def _first_place(job: dict) -> dict:
+    places = job.get("locations") or [{"city": job.get("city"), "country": job.get("country")}]
+    return places[0] or {}
+
+
 def parse_jobs(data: dict, source: dict) -> list[RawPosting]:
     if not isinstance(data, dict):
         return []
@@ -55,6 +60,7 @@ def parse_jobs(data: dict, source: dict) -> list[RawPosting]:
         if not job.get("title") or not url:
             continue
         posted = job.get("published_on") or job.get("created_at")
+        place = _first_place(job)
         postings.append(
             RawPosting(
                 source_id=source["id"],
@@ -64,6 +70,8 @@ def parse_jobs(data: dict, source: dict) -> list[RawPosting]:
                 url=url,
                 apply_url=job.get("application_url") or url,
                 location_text=_location(job),
+                city=(place.get("city") or "").strip(),
+                country=(place.get("country") or place.get("countryCode") or "").strip(),
                 workplace_text="remote" if job.get("telecommuting") else "",
                 employment_type=job.get("employment_type") or "",
                 departments=tuple(x for x in (job.get("department"), job.get("function")) if x),

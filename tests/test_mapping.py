@@ -77,7 +77,11 @@ def test_fields_are_normalized():
     assert (mkt["region"], mkt["mode"], mkt["pay"]) == ("makassar", "hybrid", "paid")
     assert mkt["org"]["type"] == "corporate"  # tanpa orgType di sumber
     assert by_title["Engineering Manager"]["region"] == "international"
-    assert by_title["Engineering Manager"]["locationCountry"] == ""
+    # Lever `country: "SG"`, lokasi "Singapore": negara tertulis, kota tidak.
+    eng = by_title["Engineering Manager"]
+    assert (eng["locationCity"], eng["locationCountry"]) == ("", "Singapore")
+    assert (data["locationCity"], data["locationCountry"]) == ("Jakarta", "Indonesia")
+    assert (mkt["locationCity"], mkt["locationCountry"]) == ("Makassar", "Indonesia")
 
 
 def test_unknown_field_is_open_to_all_majors():
@@ -98,6 +102,22 @@ def test_study_program_mapping():
     assert "s1-ilmu-hukum" in normalize_study_programs("Legal Intern")
     assert "s1-teknik-industri" in normalize_study_programs("Operations Intern", "Supply Chain")
     assert normalize_study_programs("Generalist Intern") == []
+
+
+def test_hr_and_operations_words_alone_do_not_mean_psychology():
+    fde = normalize_study_programs(
+        "Forward Deployed Engineer Intern (HR Technology)", "Internships & Emerging Talent"
+    )
+    assert "s1-psikologi" not in fde and "s1-manajemen" not in fde
+    assert "s1-teknik-informatika" in fde
+    ops = normalize_study_programs("Institutional Operations Intern")
+    assert ops == ["s1-manajemen"]
+    for title in ("HR Intern", "People Operations Intern", "Talent Acquisition Intern"):
+        assert normalize_study_programs(title) == ["s1-manajemen"], title
+    assert normalize_study_programs("Intern", "People") == []
+    assert "s1-psikologi" in normalize_study_programs("Psychology Research Intern")
+    assert "s1-psikologi" in normalize_study_programs("Organizational Development Intern")
+    assert "s1-teknik-industri" in normalize_study_programs("Supply Chain Operations Intern")
 
 
 def test_slug_and_duplicate_ids():

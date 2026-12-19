@@ -3,7 +3,9 @@
     python -m internmako_scraper.run --dry-run
     python -m internmako_scraper.run --dry-run --source greenhouse-xendit --out out/xendit.json
 
-Hanya posisi magang/intern/trainee yang disimpan (`connectors.filters`).
+Hanya posisi magang/intern/trainee di Indonesia, atau remote yang terbuka untuk pelamar
+Indonesia, yang disimpan (`connectors.filters.filter_postings`). Jumlah yang dibuang per alasan
+dicetak dan ditulis ke `<keluaran>-dropped.json`.
 Hanya mode `--dry-run` yang tersedia: hasil ditulis ke file JSON lokal (default
 `out/dry-run-YYYY-MM-DD.json`), tidak pernah ke database. Semua lowongan berstatus `draft`.
 Setiap request lewat `PoliteClient` (robots.txt, jeda >= 5 detik per domain, User-Agent resmi).
@@ -15,6 +17,7 @@ import argparse
 import json
 import logging
 import sys
+from collections import Counter
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -24,7 +27,7 @@ import requests
 from internmako_scraper import is_blocked_host
 from internmako_scraper.connectors import connector_for
 from internmako_scraper.connectors.base import RawPosting
-from internmako_scraper.connectors.filters import internships_only
+from internmako_scraper.connectors.filters import REASON_NOT_INTERNSHIP, filter_postings
 from internmako_scraper.connectors.jsonld import PageSkipped
 from internmako_scraper.ingestion.http import BlockedHostError, PoliteClient, TooManyFailures
 from internmako_scraper.ingestion.mapping import map_postings
@@ -97,8 +100,9 @@ def main(argv: list[str] | None = None, client: PoliteClient | None = None) -> i
 
     today = date.today().isoformat()
     postings, errors = collect(chosen, client or PoliteClient())
-    interns = internships_only(postings)
-    vacancies, held = map_postings(interns, {s["id"]: s for s in chosen}, today)
+    kept, dropped = filter_postings(postings)
+    vacancies, held = map_postings(kept, {s["id"]: s for s in chosen}, today)
+    counts = Counter(reason for _, reason in dropped)
 
     out = args.out or DEFAULT_OUT_DIR / f"dry-run-{today}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -109,6 +113,24 @@ def main(argv: list[str] | None = None, client: PoliteClient | None = None) -> i
             json.dumps(held, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
         )
         print(f"{len(held)} posting ditahan (lokasi tidak dikenal) -> {held_path}")
+    dropped_path = out.with_name(f"{out.stem}-dropped.json")
+    report = {
+        "counts": dict(sorted(counts.items())),
+        # Daftar per posting hanya untuk magang (yang bukan magang terlalu banyak).
+        "postings": [
+            {
+                "sourceId": p.source_id,
+                "title": p.title,
+                "location": p.location_text,
+                "url": p.url,
+                "reason": reason,
+            }
+            for p, reason in dropped
+            if reason != REASON_NOT_INTERNSHIP
+        ],
+    }
+    dropped_path.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", "utf-8")
+    print("dibuang: " + (", ".join(f"{k}={v}" for k, v in sorted(counts.items())) or "0"))
     print(
         f"{len(vacancies)} lowongan magang draft (dari {len(postings)} posting, "
         f"{len(chosen)} sumber) -> {out}"

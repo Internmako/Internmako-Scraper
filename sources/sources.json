@@ -1073,5 +1073,22 @@
       "indonesia_other"
     ],
     "notes": "Papan khusus magang; kosong saat dicek 2026-12-19, pernah memuat Data/Tech Internship. Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/dkjagointernship/jobs."
+  },
+  {
+    "id": "greenhouse-acommerce",
+    "name": "aCommerce (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/acommerce",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "orgType": "corporate",
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/acommerce/jobs. Papan ditautkan dari halaman karier resmi https://www.acommerce.asia/career/ (embed Greenhouse `for=acommerce`), dicek 2026-12-19: 80 lowongan, 2 magang (Jakarta)."
   }
 ]

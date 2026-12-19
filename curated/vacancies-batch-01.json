@@ -1,0 +1,231 @@
+[
+  {
+    "id": "business-growth-intern-ajaib-19d8ad74b2",
+    "title": "Business Growth Intern",
+    "track": "corporate",
+    "roleCategory": null,
+    "descriptionMd": "",
+    "responsibilities": [],
+    "qualifications": [],
+    "org": {
+      "id": "ajaib",
+      "name": "Ajaib",
+      "type": "startup",
+      "logo": null
+    },
+    "skills": [],
+    "openToAllMajors": false,
+    "studyProgramIds": [
+      "s1-manajemen",
+      "s1-ilmu-komunikasi"
+    ],
+    "locationCity": "Jakarta",
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": null,
+    "durationWeeks": null,
+    "openedAt": "2026-11-20",
+    "deadline": null,
+    "applicationUrl": "https://apply.workable.com/j/19D8AD74B2/apply",
+    "sourceUrl": "https://apply.workable.com/j/19D8AD74B2",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "multimedia-designer-intern-ajaib-1a67d61cea",
+    "title": "Multimedia Designer Intern",
+    "track": "corporate",
+    "roleCategory": null,
+    "descriptionMd": "",
+    "responsibilities": [],
+    "qualifications": [],
+    "org": {
+      "id": "ajaib",
+      "name": "Ajaib",
+      "type": "startup",
+      "logo": null
+    },
+    "skills": [],
+    "openToAllMajors": false,
+    "studyProgramIds": [
+      "s1-sistem-informasi",
+      "s1-teknik-informatika",
+      "s1-ilmu-komunikasi"
+    ],
+    "locationCity": "Jakarta",
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": null,
+    "durationWeeks": null,
+    "openedAt": "2026-11-20",
+    "deadline": null,
+    "applicationUrl": "https://apply.workable.com/j/1A67D61CEA/apply",
+    "sourceUrl": "https://apply.workable.com/j/1A67D61CEA",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "product-manager-internship-ajaib-f9b5cd37e4",
+    "title": "Product Manager Internship",
+    "track": "corporate",
+    "roleCategory": null,
+    "descriptionMd": "",
+    "responsibilities": [],
+    "qualifications": [],
+    "org": {
+      "id": "ajaib",
+      "name": "Ajaib",
+      "type": "startup",
+      "logo": null
+    },
+    "skills": [],
+    "openToAllMajors": false,
+    "studyProgramIds": [
+      "s1-sistem-informasi",
+      "s1-manajemen",
+      "s1-teknik-industri",
+      "s1-ilmu-komunikasi"
+    ],
+    "locationCity": "Central Jakarta",
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": null,
+    "durationWeeks": null,
+    "openedAt": "2026-10-30",
+    "deadline": null,
+    "applicationUrl": "https://apply.workable.com/j/F9B5CD37E4/apply",
+    "sourceUrl": "https://apply.workable.com/j/F9B5CD37E4",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "data-scientist-intern-kyc-goto-group-8724475c-907",
+    "title": "Data Scientist Intern - KYC",
+    "track": "corporate",
+    "roleCategory": null,
+    "descriptionMd": "About the Role We are looking for a dynamic and energetic intern eager to tackle deep learning and computer vision challenges across various business areas in GoTo Financial. As part of the KYC Data Science Team, you will attend daily standups, collaborate on live production projects, and contribute to prototype development.",
+    "responsibilities": [],
+    "qualifications": [],
+    "org": {
+      "id": "goto-group",
+      "name": "GoTo Group",
+      "type": "corporate",
+      "logo": null
+    },
+    "skills": [
+      "statistika-terapan",
+      "machine-learning",
+      "komunikasi",
+      "wireframing-prototyping"
+    ],
+    "openToAllMajors": false,
+    "studyProgramIds": [
+      "s1-statistika",
+      "s1-matematika",
+      "s1-ilmu-komputer",
+      "s1-sistem-informasi",
+      "s1-teknik-informatika"
+    ],
+    "locationCity": "Jakarta",
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": null,
+    "durationWeeks": null,
+    "openedAt": "2026-12-03",
+    "deadline": null,
+    "applicationUrl": "https://jobs.lever.co/GoToGroup/8724475c-9076-4d99-b31b-edb5f2401cab/apply",
+    "sourceUrl": "https://jobs.lever.co/GoToGroup/8724475c-9076-4d99-b31b-edb5f2401cab",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "intern-channel-partner-operations-acommerce-8358589",
+    "title": "Intern - Channel & Partner Operations",
+    "track": "corporate",
+    "roleCategory": null,
+    "descriptionMd": "About the Role We are looking for a detail-oriented and proactive E-commerce Store Operations Intern to support our operations team in managing and optimizing online stores across various marketplaces. You will work closely with internal teams, business partners, and external stakeholders to ensure smooth day-to-day store operations, accurate product listings, and effective campaign execution. Key Responsibilities Assist in coordinating with business partners, internal teams, and external …",
+    "responsibilities": [],
+    "qualifications": [],
+    "org": {
+      "id": "acommerce",
+      "name": "aCommerce",
+      "type": "corporate",
+      "logo": null
+    },
+    "skills": [
+      "microsoft-excel",
+      "komunikasi",
+      "google-sheets",
+      "e-commerce",
+      "inisiatif",
+      "ketelitian"
+    ],
+    "openToAllMajors": false,
+    "studyProgramIds": [
+      "s1-manajemen"
+    ],
+    "locationCity": "Jakarta",
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": null,
+    "durationWeeks": null,
+    "openedAt": "2026-11-14",
+    "deadline": null,
+    "applicationUrl": "https://job-boards.greenhouse.io/acommerce/jobs/8358589",
+    "sourceUrl": "https://job-boards.greenhouse.io/acommerce/jobs/8358589",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "intern-live-streaming-content-creative-acommerce-6450720",
+    "title": "Intern - Live Streaming (Content & Creative)",
+    "track": "corporate",
+    "roleCategory": null,
+    "descriptionMd": "Responsibilities Be the Host coordinator: Assisting Host daily live stream sessions across platforms (e.g., TikTok, Shopee, Instagram Live) to showcase products and drive real-time sales. Content Creation: Script, film, and edit engaging short-form video content (e.g., TikToks, Instagram Reels) that highlights our products and current trends. Product Demo & Display: Expertly handle, display, and demonstrate product samples on camera, acting as the key runner to ensure all products and props are …",
+    "responsibilities": [],
+    "qualifications": [],
+    "org": {
+      "id": "acommerce",
+      "name": "aCommerce",
+      "type": "corporate",
+      "logo": null
+    },
+    "skills": [
+      "editing-video",
+      "penjualan",
+      "manajemen-media-sosial",
+      "kerja-tim",
+      "komunikasi",
+      "penyuntingan-naskah"
+    ],
+    "openToAllMajors": false,
+    "studyProgramIds": [
+      "s1-ilmu-komunikasi",
+      "s1-sastra-indonesia",
+      "s1-sastra-inggris"
+    ],
+    "locationCity": "Jakarta",
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": null,
+    "durationWeeks": null,
+    "openedAt": "2024-12-05",
+    "deadline": null,
+    "applicationUrl": "https://job-boards.greenhouse.io/acommerce/jobs/6450720",
+    "sourceUrl": "https://job-boards.greenhouse.io/acommerce/jobs/6450720",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  }
+]

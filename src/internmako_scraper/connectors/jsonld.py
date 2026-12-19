@@ -130,6 +130,31 @@ def _location(jp: dict) -> str:
     return " / ".join(out)
 
 
+def _first_address(jp: dict) -> dict:
+    places = jp.get("jobLocation") or []
+    places = places if isinstance(places, list) else [places]
+    for place in places:
+        addr = place.get("address") if isinstance(place, dict) else None
+        if isinstance(addr, dict):
+            return addr
+    return {}
+
+
+def _description(jp: dict) -> str:
+    """Deskripsi + field terstruktur schema.org (tugas, kualifikasi, keahlian), teks polos."""
+    parts = [html_to_text(_text(jp.get("description")))]
+    for key, label in (
+        ("responsibilities", "Responsibilities"),
+        ("qualifications", "Qualifications"),
+        ("skills", "Skills"),
+        ("experienceRequirements", "Requirements"),
+    ):
+        text = html_to_text(_text(jp.get(key)))
+        if text:
+            parts.append(f"{label}:\n{text}")
+    return "\n".join(p for p in parts if p)
+
+
 def _workplace(jp: dict) -> str:
     kinds = _text(jp.get("jobLocationType")).upper()
     return "remote" if "TELECOMMUTE" in kinds else ""
@@ -162,6 +187,11 @@ def job_posting_to_raw(jp: dict, source: dict, page_url: str) -> RawPosting | No
     departments = tuple(
         x for x in (_text(jp.get("industry")), _text(jp.get("occupationalCategory"))) if x
     )
+    addr = _first_address(jp)
+    description = _description(jp)
+    country = addr.get("addressCountry")
+    if isinstance(country, dict):
+        country = country.get("name")
     return RawPosting(
         source_id=source["id"],
         external_id=ext,
@@ -170,10 +200,13 @@ def job_posting_to_raw(jp: dict, source: dict, page_url: str) -> RawPosting | No
         url=page_url,
         apply_url=url,
         location_text=_location(jp),
+        city=_text(addr.get("addressLocality")),
+        country=_text(country),
         workplace_text=_workplace(jp),
         employment_type=_text(jp.get("employmentType")),
         departments=departments,
         summary=summarize(html_to_text(_text(jp.get("description")))),
+        description=description,
         posted_at=_date(jp.get("datePosted")),
         deadline=_date(jp.get("validThrough")),
         pay_text=_salary(jp),

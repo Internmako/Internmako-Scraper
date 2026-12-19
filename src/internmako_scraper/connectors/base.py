@@ -24,10 +24,16 @@ class RawPosting:
     # Petunjuk lokasi tambahan dari sumber (mis. kantor di Greenhouse), dipakai kalau
     # `location_text` tidak dikenali.
     extra_locations: tuple[str, ...] = field(default_factory=tuple)
+    # Kota/negara dari field terstruktur sumber (Workable `locations`, Lever `country`,
+    # JSON-LD `address`); kosong kalau sumber tidak menyediakannya.
+    city: str = ""
+    country: str = ""
     workplace_text: str = ""
     employment_type: str = ""
     departments: tuple[str, ...] = field(default_factory=tuple)
     summary: str = ""
+    # Deskripsi lengkap (teks polos) untuk filter dan tag keahlian; tidak ditulis ke lowongan.
+    description: str = ""
     posted_at: str | None = None  # YYYY-MM-DD
     deadline: str | None = None  # YYYY-MM-DD
     pay_text: str = ""

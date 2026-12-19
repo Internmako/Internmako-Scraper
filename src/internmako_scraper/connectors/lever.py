@@ -9,7 +9,7 @@ from __future__ import annotations
 from datetime import UTC, datetime
 from urllib.parse import urlsplit
 
-from internmako_scraper.connectors.base import RawPosting, summarize
+from internmako_scraper.connectors.base import RawPosting, html_to_text, summarize
 from internmako_scraper.ingestion.http import PoliteClient
 
 API_HOSTS = {"jobs.lever.co": "api.lever.co", "jobs.eu.lever.co": "api.eu.lever.co"}
@@ -52,6 +52,16 @@ def _pay_text(salary: dict | None) -> str:
     return f"{cur} {lo}-{hi} {interval}".strip()
 
 
+def _description(p: dict) -> str:
+    """Deskripsi + daftar (mis. "Requirements", "What you'll do") + penutup, teks polos."""
+    parts = [p.get("descriptionPlain") or html_to_text(p.get("description"))]
+    for item in p.get("lists") or []:
+        if isinstance(item, dict):
+            parts.append(f"{item.get('text') or ''}:\n{html_to_text(item.get('content'))}")
+    parts.append(p.get("additionalPlain") or html_to_text(p.get("additional")))
+    return "\n".join(x.strip() for x in parts if x and x.strip())
+
+
 def parse_postings(data: list, source: dict) -> list[RawPosting]:
     postings = []
     for p in data if isinstance(data, list) else []:
@@ -72,10 +82,12 @@ def parse_postings(data: list, source: dict) -> list[RawPosting]:
                 url=p["hostedUrl"],
                 apply_url=p.get("applyUrl") or p["hostedUrl"],
                 location_text=location,
+                country=p.get("country") or "",
                 workplace_text=workplace,
                 employment_type=cats.get("commitment") or "",
                 departments=departments,
                 summary=summarize(p.get("descriptionPlain") or ""),
+                description=_description(p),
                 posted_at=_date_from_ms(p.get("createdAt")),
                 pay_text=_pay_text(p.get("salaryRange")),
             )

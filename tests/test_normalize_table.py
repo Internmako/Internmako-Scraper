@@ -114,3 +114,11 @@ def test_case_sensitive_regex_uses_original_text():
     table = parse_table(data, ENUMS)
     assert table["pay"].classify("PAID") == "paid"
     assert table["pay"].classify("paid") is None
+
+
+def test_program_rule_exclude():
+    from internmako_scraper.normalize.table import ProgramRule
+
+    rule = ProgramRule(keywords=("hr",), programs=("s1-manajemen",), exclude=("engineer",))
+    assert rule.matches("hr intern")
+    assert not rule.matches("engineer intern hr technology")
