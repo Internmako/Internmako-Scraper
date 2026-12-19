@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "region": {
+    "order": [],
+    "rules": {},
+    "default": "indonesia_other"
+  },
+  "mode": {
+    "order": [],
+    "rules": {},
+    "default": "onsite"
+  },
+  "track": {
+    "order": [],
+    "rules": {},
+    "orgTypes": {},
+    "default": "corporate"
+  },
+  "pay": {
+    "order": [],
+    "rules": {},
+    "default": "unknown"
+  }
+}
