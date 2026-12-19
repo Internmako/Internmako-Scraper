@@ -111,6 +111,7 @@ Hasil survei A7.1. Konektor: Workable (`connectors/workable.py`), Lever, Greenho
 | `lever-gotogroup` | GoTo Group (Lever) | https://jobs.lever.co/GoToGroup | `rss_api` | `api.lever.co`: `User-agent: *` · `Allow: /` · cek 2026-12-19 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Lever, tanpa login; Jakarta & Surabaya |
 | `greenhouse-dkatalis` | DKatalis (Greenhouse) | https://boards.greenhouse.io/dkatalislabs | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-19 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login; Jakarta |
 | `greenhouse-dkjago-internship` | DKatalis & Bank Jago (Greenhouse) | https://boards.greenhouse.io/dkjagointernship | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-19 · **diizinkan** | belum ditinjau | API papan publik Greenhouse khusus magang; kosong saat dicek, dipantau untuk periode berikutnya |
+| `greenhouse-acommerce` | aCommerce (Greenhouse) | https://boards.greenhouse.io/acommerce | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-19 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login; ditautkan dari halaman karier resmi (https://www.acommerce.asia/career/); e-commerce enabler dengan kantor Jakarta |
 
 ## Portal lowongan publik
 
@@ -160,6 +161,15 @@ Konektor Ashby dan SmartRecruiters tetap dibuat (dites dengan fixture), tapi `Po
 | DKatalis & Jago (papan magang) | Greenhouse | https://boards.greenhouse.io/dkjagointernship | 0 / 0 | Jakarta | papan khusus magang; kosong saat dicek, pernah memuat Data/Tech Internship (terlihat di hasil pencarian) |
 | Proforest | SmartRecruiters | https://jobs.smartrecruiters.com/Proforest | tidak dibuka (API dilarang robots.txt) | Jakarta | magang komunikasi Jakarta (deadline 2026-12-07, sudah lewat, menurut hasil pencarian); hanya kandidat kurasi manual |
 | Papan Ashby perusahaan Indonesia | Ashby | — | — | — | tidak ditemukan lewat pencarian; API juga dilarang robots.txt |
+
+### Papan tambahan (A3a, cek 2026-12-19)
+
+Aturan Bryan sejak 2026-12-19: papan ATS hanya didaftarkan kalau link-nya ditemukan langsung di halaman karier resmi perusahaan. Nama akun/slug ATS **tidak boleh ditebak** (itu sama dengan memindai, dan Workable sempat membatasi kita dengan 429 "too many requests for resources that do not exist" setelah percobaan menebak nama akun). Workable dilewati sampai 2026-12-20.
+
+| Perusahaan | ATS | URL papan | Bukti dari halaman karier resmi | Lowongan / magang saat dicek | Keputusan |
+|---|---|---|---|---|---|
+| aCommerce | Greenhouse | https://boards.greenhouse.io/acommerce | https://www.acommerce.asia/career/ memuat embed `boards.greenhouse.io/embed/job_board/js?for=acommerce` (dibuka lewat `PoliteClient`) | 80 / 2 (Jakarta) | **didaftarkan** (`greenhouse-acommerce`) |
+| Amartha, AMODA | Workable | — | belum dicek di halaman karier resmi | — | tidak didaftarkan; cek dulu halaman karier resminya setelah Workable boleh diakses lagi |
 
 ## Cek JobPosting JSON-LD untuk promosi ke `html_scraper` (A8.5)
 
