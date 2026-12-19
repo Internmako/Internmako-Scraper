@@ -504,5 +504,662 @@
       }
     },
     "default": "unknown"
+  },
+  "studyPrograms": {
+    "rules": [
+      {
+        "keywords": [
+          "software",
+          "software engineer",
+          "software engineering",
+          "developer",
+          "programmer",
+          "frontend",
+          "front end",
+          "backend",
+          "back end",
+          "fullstack",
+          "full stack",
+          "mobile",
+          "android",
+          "ios",
+          "web",
+          "devops",
+          "sre",
+          "site reliability",
+          "infrastructure",
+          "cloud",
+          "security",
+          "cybersecurity",
+          "cyber security",
+          "qa",
+          "quality assurance",
+          "machine learning",
+          "ai",
+          "artificial intelligence",
+          "it",
+          "teknologi informasi",
+          "sistem informasi"
+        ],
+        "programs": [
+          "s1-teknik-informatika",
+          "s1-ilmu-komputer",
+          "s1-sistem-informasi"
+        ]
+      },
+      {
+        "keywords": [
+          "data",
+          "data analyst",
+          "data science",
+          "data scientist",
+          "data engineer",
+          "analytics",
+          "business intelligence",
+          "bi",
+          "statistik",
+          "statistics",
+          "statistician",
+          "machine learning"
+        ],
+        "programs": [
+          "s1-statistika",
+          "s1-matematika",
+          "s1-ilmu-komputer",
+          "s1-sistem-informasi",
+          "s1-teknik-informatika"
+        ]
+      },
+      {
+        "keywords": [
+          "product manager",
+          "product management",
+          "product"
+        ],
+        "programs": [
+          "s1-sistem-informasi",
+          "s1-manajemen",
+          "s1-teknik-industri"
+        ]
+      },
+      {
+        "keywords": [
+          "designer",
+          "design",
+          "desain",
+          "graphic design",
+          "desain grafis",
+          "ui",
+          "ux"
+        ],
+        "programs": [
+          "s1-sistem-informasi",
+          "s1-teknik-informatika",
+          "s1-ilmu-komunikasi"
+        ]
+      },
+      {
+        "keywords": [
+          "finance",
+          "financial",
+          "accounting",
+          "akuntansi",
+          "keuangan",
+          "audit",
+          "auditor",
+          "tax",
+          "pajak",
+          "treasury",
+          "fp a",
+          "controller",
+          "investment",
+          "investasi",
+          "banking",
+          "perbankan"
+        ],
+        "programs": [
+          "s1-akuntansi",
+          "s1-manajemen",
+          "s1-ilmu-ekonomi"
+        ]
+      },
+      {
+        "keywords": [
+          "actuarial",
+          "aktuaria",
+          "risk",
+          "risiko",
+          "credit",
+          "kredit",
+          "underwriting"
+        ],
+        "programs": [
+          "s1-aktuaria",
+          "s1-statistika",
+          "s1-matematika",
+          "s1-manajemen"
+        ]
+      },
+      {
+        "keywords": [
+          "economics",
+          "economist",
+          "ekonomi",
+          "economic research"
+        ],
+        "programs": [
+          "s1-ilmu-ekonomi"
+        ]
+      },
+      {
+        "keywords": [
+          "marketing",
+          "pemasaran",
+          "growth",
+          "brand",
+          "branding",
+          "sales",
+          "penjualan",
+          "business development",
+          "bizdev",
+          "partnership",
+          "partnerships",
+          "account",
+          "customer success",
+          "e commerce",
+          "ecommerce",
+          "business"
+        ],
+        "programs": [
+          "s1-manajemen",
+          "s1-ilmu-komunikasi"
+        ]
+      },
+      {
+        "keywords": [
+          "communications",
+          "communication",
+          "komunikasi",
+          "public relations",
+          "pr",
+          "content",
+          "konten",
+          "social media",
+          "media sosial",
+          "copywriter",
+          "copywriting",
+          "journalism",
+          "jurnalis",
+          "jurnalistik",
+          "editorial"
+        ],
+        "programs": [
+          "s1-ilmu-komunikasi",
+          "s1-sastra-indonesia",
+          "s1-sastra-inggris"
+        ]
+      },
+      {
+        "keywords": [
+          "human resources",
+          "hr",
+          "hrd",
+          "people",
+          "people operations",
+          "talent",
+          "recruiting",
+          "recruitment",
+          "recruiter",
+          "rekrutmen",
+          "sdm"
+        ],
+        "programs": [
+          "s1-psikologi",
+          "s1-manajemen"
+        ]
+      },
+      {
+        "keywords": [
+          "legal",
+          "law",
+          "hukum",
+          "compliance",
+          "kepatuhan",
+          "paralegal",
+          "regulatory",
+          "litigation"
+        ],
+        "programs": [
+          "s1-ilmu-hukum",
+          "s1-hukum-administrasi-negara"
+        ]
+      },
+      {
+        "keywords": [
+          "operations",
+          "operasional",
+          "supply chain",
+          "logistics",
+          "logistik",
+          "procurement",
+          "pengadaan",
+          "warehouse",
+          "gudang",
+          "industrial engineering",
+          "teknik industri",
+          "ppic",
+          "process improvement",
+          "lean"
+        ],
+        "programs": [
+          "s1-teknik-industri",
+          "s1-manajemen"
+        ]
+      },
+      {
+        "keywords": [
+          "public policy",
+          "kebijakan publik",
+          "government relations",
+          "public affairs",
+          "administrasi negara",
+          "administrasi publik",
+          "pemerintahan"
+        ],
+        "programs": [
+          "s1-ilmu-administrasi-negara",
+          "s1-ilmu-pemerintahan",
+          "s1-ilmu-politik"
+        ]
+      },
+      {
+        "keywords": [
+          "international relations",
+          "hubungan internasional",
+          "diplomacy",
+          "diplomasi"
+        ],
+        "programs": [
+          "s1-ilmu-hubungan-internasional"
+        ]
+      },
+      {
+        "keywords": [
+          "sociology",
+          "sosiologi",
+          "anthropology",
+          "antropologi",
+          "community development",
+          "pemberdayaan masyarakat"
+        ],
+        "programs": [
+          "s1-sosiologi",
+          "s1-antropologi"
+        ]
+      },
+      {
+        "keywords": [
+          "translator",
+          "translation",
+          "penerjemah",
+          "localization",
+          "lokalisasi",
+          "english teacher",
+          "english language"
+        ],
+        "programs": [
+          "s1-sastra-inggris"
+        ]
+      },
+      {
+        "keywords": [
+          "japanese language",
+          "bahasa jepang"
+        ],
+        "programs": [
+          "s1-sastra-jepang"
+        ]
+      },
+      {
+        "keywords": [
+          "civil engineering",
+          "teknik sipil",
+          "construction",
+          "konstruksi",
+          "structural",
+          "struktur"
+        ],
+        "programs": [
+          "s1-teknik-sipil"
+        ]
+      },
+      {
+        "keywords": [
+          "mechanical",
+          "mechanical engineering",
+          "teknik mesin",
+          "maintenance"
+        ],
+        "programs": [
+          "s1-teknik-mesin"
+        ]
+      },
+      {
+        "keywords": [
+          "electrical",
+          "electrical engineering",
+          "elektro",
+          "teknik elektro",
+          "hardware",
+          "embedded",
+          "electronics",
+          "elektronika",
+          "telecommunication",
+          "telecommunications",
+          "telekomunikasi",
+          "network engineer"
+        ],
+        "programs": [
+          "s1-teknik-elektro"
+        ]
+      },
+      {
+        "keywords": [
+          "architecture",
+          "architectural",
+          "arsitek",
+          "arsitektur"
+        ],
+        "programs": [
+          "s1-arsitektur"
+        ]
+      },
+      {
+        "keywords": [
+          "urban planning",
+          "perencanaan wilayah",
+          "tata kota",
+          "tata ruang",
+          "gis"
+        ],
+        "programs": [
+          "s1-perencanaan-wilayah-dan-kota"
+        ]
+      },
+      {
+        "keywords": [
+          "geology",
+          "geologi",
+          "geologist",
+          "geoscience",
+          "geofisika",
+          "geophysics"
+        ],
+        "programs": [
+          "s1-teknik-geologi",
+          "s1-geofisika"
+        ]
+      },
+      {
+        "keywords": [
+          "mining",
+          "pertambangan",
+          "tambang"
+        ],
+        "programs": [
+          "s1-teknik-pertambangan"
+        ]
+      },
+      {
+        "keywords": [
+          "environmental",
+          "lingkungan",
+          "sustainability",
+          "keberlanjutan",
+          "esg",
+          "hse",
+          "k3"
+        ],
+        "programs": [
+          "s1-teknik-lingkungan",
+          "s1-kesehatan-masyarakat"
+        ]
+      },
+      {
+        "keywords": [
+          "maritime",
+          "maritim",
+          "kapal",
+          "perkapalan",
+          "shipping",
+          "naval",
+          "shipyard",
+          "marine engineering"
+        ],
+        "programs": [
+          "s1-teknik-perkapalan",
+          "s1-teknik-sistem-perkapalan",
+          "s1-teknik-kelautan"
+        ]
+      },
+      {
+        "keywords": [
+          "perikanan",
+          "fisheries",
+          "aquaculture",
+          "akuakultur",
+          "budidaya perairan",
+          "marine science",
+          "ilmu kelautan",
+          "oseanografi"
+        ],
+        "programs": [
+          "s1-ilmu-kelautan",
+          "s1-budidaya-perairan",
+          "s1-manajemen-sumber-daya-perairan",
+          "s1-pemanfaatan-sumberdaya-perikanan",
+          "s1-teknologi-hasil-perikanan"
+        ]
+      },
+      {
+        "keywords": [
+          "agriculture",
+          "agricultural",
+          "pertanian",
+          "agronomy",
+          "agronomi",
+          "plantation",
+          "perkebunan",
+          "agribisnis",
+          "agribusiness",
+          "agritech"
+        ],
+        "programs": [
+          "s1-agroteknologi",
+          "s1-agribisnis",
+          "s1-teknik-pertanian"
+        ]
+      },
+      {
+        "keywords": [
+          "food science",
+          "food technology",
+          "food safety",
+          "teknologi pangan",
+          "pangan"
+        ],
+        "programs": [
+          "s1-ilmu-dan-teknologi-pangan"
+        ]
+      },
+      {
+        "keywords": [
+          "nutrition",
+          "nutritionist",
+          "gizi",
+          "dietitian"
+        ],
+        "programs": [
+          "s1-ilmu-gizi"
+        ]
+      },
+      {
+        "keywords": [
+          "peternakan",
+          "livestock",
+          "animal husbandry",
+          "poultry",
+          "unggas"
+        ],
+        "programs": [
+          "s1-peternakan"
+        ]
+      },
+      {
+        "keywords": [
+          "veterinary",
+          "dokter hewan",
+          "kesehatan hewan"
+        ],
+        "programs": [
+          "s1-kedokteran-hewan"
+        ]
+      },
+      {
+        "keywords": [
+          "forestry",
+          "kehutanan",
+          "hutan"
+        ],
+        "programs": [
+          "s1-kehutanan"
+        ]
+      },
+      {
+        "keywords": [
+          "public health",
+          "kesehatan masyarakat",
+          "epidemiology",
+          "epidemiologi"
+        ],
+        "programs": [
+          "s1-kesehatan-masyarakat"
+        ]
+      },
+      {
+        "keywords": [
+          "pharmacy",
+          "farmasi",
+          "pharmaceutical",
+          "apoteker"
+        ],
+        "programs": [
+          "s1-farmasi"
+        ]
+      },
+      {
+        "keywords": [
+          "nurse",
+          "nursing",
+          "perawat",
+          "keperawatan"
+        ],
+        "programs": [
+          "s1-ilmu-keperawatan"
+        ]
+      },
+      {
+        "keywords": [
+          "dental",
+          "dentist",
+          "kedokteran gigi",
+          "dokter gigi"
+        ],
+        "programs": [
+          "s1-pendidikan-dokter-gigi"
+        ]
+      },
+      {
+        "keywords": [
+          "medical doctor",
+          "physician",
+          "dokter umum",
+          "kedokteran"
+        ],
+        "programs": [
+          "s1-pendidikan-dokter"
+        ]
+      },
+      {
+        "keywords": [
+          "chemistry",
+          "chemist",
+          "kimia"
+        ],
+        "programs": [
+          "s1-kimia"
+        ]
+      },
+      {
+        "keywords": [
+          "biology",
+          "biologi",
+          "biotech",
+          "biotechnology",
+          "bioteknologi",
+          "genomics",
+          "genomik",
+          "microbiology",
+          "mikrobiologi"
+        ],
+        "programs": [
+          "s1-biologi"
+        ]
+      },
+      {
+        "keywords": [
+          "physics",
+          "fisika"
+        ],
+        "programs": [
+          "s1-fisika"
+        ]
+      },
+      {
+        "keywords": [
+          "mathematics",
+          "matematika"
+        ],
+        "programs": [
+          "s1-matematika"
+        ]
+      },
+      {
+        "keywords": [
+          "psychology",
+          "psikologi",
+          "counselor",
+          "konselor"
+        ],
+        "programs": [
+          "s1-psikologi"
+        ]
+      },
+      {
+        "keywords": [
+          "museum",
+          "heritage",
+          "cagar budaya",
+          "history",
+          "sejarah",
+          "archaeology",
+          "arkeologi"
+        ],
+        "programs": [
+          "s1-ilmu-sejarah",
+          "s1-arkeologi"
+        ]
+      }
+    ]
   }
 }

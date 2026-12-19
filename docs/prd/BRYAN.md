@@ -46,12 +46,12 @@ PRD: F5.2, F4 · Selesai kalau: akurasi ≥ 95% per field pada contoh berlabel.
 
 PRD: F5 kanal (2), §21.1 · Selesai kalau: konektor jalan dengan fixture offline, cek robots, jeda 5 detik, hasil lolos validator.
 
-- [ ] A4.1 `feat(ingestion): add robots.txt guard` — fungsi yang menolak URL kalau `robots.txt` melarang, dengan tes fixture.
-- [ ] A4.2 `feat(ingestion): add polite http client` — jeda ≥ 5 detik per domain, `USER_AGENT` resmi, timeout, menolak domain terlarang.
-- [ ] A4.3 `feat(ingestion): add greenhouse board connector` — ambil dari API papan publik Greenhouse, tes memakai fixture JSON.
-- [ ] A4.4 `feat(ingestion): add lever board connector` — sama untuk Lever.
-- [ ] A4.5 `feat(ingestion): map connector output to vacancy drafts` — hasil dinormalisasi (A2) jadi lowongan `draft` sesuai kontrak.
-- [ ] A4.6 `feat(ingestion): add dry-run command` — `python -m internmako_scraper.run --dry-run` menulis hasil ke file JSON lokal, bukan ke database.
+- [x] A4.1 `feat(ingestion): add robots.txt guard` — fungsi yang menolak URL kalau `robots.txt` melarang, dengan tes fixture.
+- [x] A4.2 `feat(ingestion): add polite http client` — jeda ≥ 5 detik per domain, `USER_AGENT` resmi, timeout, menolak domain terlarang.
+- [x] A4.3 `feat(ingestion): add greenhouse board connector` — ambil dari API papan publik Greenhouse, tes memakai fixture JSON.
+- [x] A4.4 `feat(ingestion): add lever board connector` — sama untuk Lever.
+- [x] A4.5 `feat(ingestion): map connector output to vacancy drafts` — hasil dinormalisasi (A2) jadi lowongan `draft` sesuai kontrak.
+- [x] A4.6 `feat(ingestion): add dry-run command` — `python -m internmako_scraper.run --dry-run` menulis hasil ke file JSON lokal, bukan ke database.
 
 ## A5 — Frasa "sudah ditutup" · branch `bryan/closed-phrases`
 

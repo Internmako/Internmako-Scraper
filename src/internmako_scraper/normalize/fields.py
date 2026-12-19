@@ -52,3 +52,15 @@ def normalize_pay(text: str | None, table: NormalizationTable | None = None) -> 
     ("uang saku", "honorarium", nominal "Rp1,5 jt"). Tanpa petunjuk -> `unknown`, jangan ditebak.
     """
     return (table or default_table())["pay"].normalize(text)
+
+
+def normalize_study_programs(
+    *texts: str | None, table: NormalizationTable | None = None
+) -> list[str]:
+    """Judul/departemen -> daftar id prodi (bisa kosong kalau tidak ada yang cocok).
+
+    Contoh: "Data Analyst Intern" -> s1-statistika, s1-matematika, s1-ilmu-komputer, ...
+    Daftar kosong berarti bidangnya tidak dikenali; pemanggil memutuskan (mis. terbuka untuk
+    semua jurusan).
+    """
+    return (table or default_table()).study_programs(*texts)

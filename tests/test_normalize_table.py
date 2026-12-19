@@ -88,3 +88,10 @@ def test_keywords_match_whole_words_and_exclude_wins():
     assert table["track"].classify("Market Research Intern") is None
     assert table["track"].classify("Label Intern") is None  # "lab" bukan kata utuh
     assert table["track"].normalize("") == "corporate"
+
+
+def test_unknown_study_program_is_rejected():
+    data = base()
+    data["studyPrograms"] = {"rules": [{"keywords": ["data"], "programs": ["s1-ngarang"]}]}
+    with pytest.raises(NormalizationTableError, match="s1-ngarang"):
+        parse_table(data, ENUMS)

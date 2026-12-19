@@ -1,0 +1,72 @@
+[
+  {
+    "additionalPlain": "",
+    "additional": "",
+    "categories": {
+      "commitment": "Internship",
+      "department": "Operations",
+      "location": "Jakarta",
+      "team": "Supply Chain",
+      "allLocations": [
+        "Jakarta"
+      ]
+    },
+    "createdAt": 1764979200000,
+    "descriptionPlain": "Kamu akan membantu tim operasional memetakan rute pengiriman dan menganalisis data gudang setiap minggu.",
+    "description": "<div>Kamu akan membantu tim operasional...</div>",
+    "id": "a1b2c3d4-0001",
+    "lists": [
+      {
+        "text": "Kualifikasi",
+        "content": "<li>Mahasiswa Teknik Industri</li>"
+      }
+    ],
+    "text": "Operations Intern",
+    "country": "ID",
+    "workplaceType": "onsite",
+    "hostedUrl": "https://jobs.lever.co/contohlogistik/a1b2c3d4-0001",
+    "applyUrl": "https://jobs.lever.co/contohlogistik/a1b2c3d4-0001/apply"
+  },
+  {
+    "categories": {
+      "commitment": "Intern",
+      "department": "Marketing",
+      "location": "Makassar",
+      "team": "Growth"
+    },
+    "createdAt": 1765152000000,
+    "descriptionPlain": "Membuat konten media sosial untuk wilayah Sulawesi.",
+    "id": "a1b2c3d4-0002",
+    "text": "Marketing Intern",
+    "country": "ID",
+    "workplaceType": "hybrid",
+    "hostedUrl": "https://jobs.lever.co/contohlogistik/a1b2c3d4-0002",
+    "applyUrl": "https://jobs.lever.co/contohlogistik/a1b2c3d4-0002/apply",
+    "salaryRange": {
+      "currency": "IDR",
+      "interval": "per-month-salary",
+      "min": 2000000,
+      "max": 2500000
+    }
+  },
+  {
+    "categories": {
+      "commitment": "Full-time",
+      "department": "Engineering",
+      "location": "Singapore"
+    },
+    "createdAt": 1762000000000,
+    "descriptionPlain": "Lead the platform team.",
+    "id": "a1b2c3d4-0003",
+    "text": "Engineering Manager",
+    "country": "SG",
+    "workplaceType": "unspecified",
+    "hostedUrl": "https://jobs.lever.co/contohlogistik/a1b2c3d4-0003"
+  },
+  {
+    "categories": {},
+    "id": "a1b2c3d4-0004",
+    "text": "",
+    "hostedUrl": "https://jobs.lever.co/contohlogistik/a1b2c3d4-0004"
+  }
+]
