@@ -1,0 +1,775 @@
+[
+  {
+    "field": "region",
+    "input": "Kota Makassar",
+    "expected": "makassar"
+  },
+  {
+    "field": "region",
+    "input": "Makassar, Sulawesi Selatan",
+    "expected": "makassar"
+  },
+  {
+    "field": "region",
+    "input": "MKS",
+    "expected": "makassar"
+  },
+  {
+    "field": "region",
+    "input": "Gowa, Sulawesi Selatan",
+    "expected": "makassar"
+  },
+  {
+    "field": "region",
+    "input": "Maros",
+    "expected": "makassar"
+  },
+  {
+    "field": "region",
+    "input": "Sungguminasa",
+    "expected": "makassar"
+  },
+  {
+    "field": "region",
+    "input": "Kampus Unhas Tamalanrea",
+    "expected": "makassar"
+  },
+  {
+    "field": "region",
+    "input": "Makassar (Hybrid)",
+    "expected": "makassar"
+  },
+  {
+    "field": "region",
+    "input": "Jakarta Selatan",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Jakarta, Indonesia",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "DKI Jakarta",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Tangerang Selatan, Banten",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "BSD City",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Bandung, Jawa Barat",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Surabaya",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Yogyakarta",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Denpasar, Bali",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Balikpapan, Kalimantan Timur",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Manado",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Kendari, Sulawesi Tenggara",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Parepare",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Remote - Indonesia",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Indonesia",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Jakarta / Singapore",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Medan, Sumatera Utara",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Kantor pusat",
+    "expected": "indonesia_other"
+  },
+  {
+    "field": "region",
+    "input": "Singapore",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Singapura",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Kuala Lumpur, Malaysia",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Tokyo, Japan",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Seoul, South Korea",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "San Francisco, CA",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "New York, NY",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Remote - US",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "London, United Kingdom",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Dublin, Ireland",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Sydney, Australia",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Bengaluru, India",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Remote - EMEA",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Taipei, Taiwan",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Berlin, Germany",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Toronto, Canada",
+    "expected": "international"
+  },
+  {
+    "field": "mode",
+    "input": "Remote",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "Fully remote",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "WFH",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "Work from home",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "Remote - US",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "Daring",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "WFA (work from anywhere)",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "Online via Zoom",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "Kerja dari rumah",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "Hybrid",
+    "expected": "hybrid"
+  },
+  {
+    "field": "mode",
+    "input": "Hybrid (3 hari kantor)",
+    "expected": "hybrid"
+  },
+  {
+    "field": "mode",
+    "input": "WFO/WFH",
+    "expected": "hybrid"
+  },
+  {
+    "field": "mode",
+    "input": "Fleksibel",
+    "expected": "hybrid"
+  },
+  {
+    "field": "mode",
+    "input": "Hybrid - Jakarta",
+    "expected": "hybrid"
+  },
+  {
+    "field": "mode",
+    "input": "Flexible working arrangement",
+    "expected": "hybrid"
+  },
+  {
+    "field": "mode",
+    "input": "Daring/luring",
+    "expected": "hybrid"
+  },
+  {
+    "field": "mode",
+    "input": "Remote or hybrid",
+    "expected": "hybrid"
+  },
+  {
+    "field": "mode",
+    "input": "Onsite",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "On-site",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "WFO",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "Work from office",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "Di kantor Makassar",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "In-office, Singapore",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "Luring",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "Tatap muka",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "Jakarta Selatan",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "San Francisco, CA",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "Not remote",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "Penempatan di kantor cabang",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "In person",
+    "expected": "onsite"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Research Assistant",
+      "orgType": "research_lab",
+      "orgName": "Lab X"
+    },
+    "expected": "research"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Asisten Riset di Bank X",
+      "orgType": "corporate",
+      "orgName": "Bank X"
+    },
+    "expected": "research"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Research Intern",
+      "orgType": "corporate",
+      "orgName": "Datadog"
+    },
+    "expected": "research"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Summer Research Program",
+      "orgType": null,
+      "orgName": "NUS"
+    },
+    "expected": "research"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Asisten Laboratorium Kimia",
+      "orgType": "university",
+      "orgName": "Universitas Hasanuddin"
+    },
+    "expected": "research"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Magang Peneliti",
+      "orgType": null,
+      "orgName": "BRIN"
+    },
+    "expected": "research"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Magang Riset Genomik",
+      "orgType": "research_lab",
+      "orgName": "Lab Genomik"
+    },
+    "expected": "research"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Magang Data Analyst",
+      "orgType": "research_lab",
+      "orgName": "Pusat Riset"
+    },
+    "expected": "research"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Machine Learning Research Intern",
+      "orgType": "startup",
+      "orgName": "AI Startup"
+    },
+    "expected": "research"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Asisten Peneliti",
+      "orgType": "university",
+      "orgName": "Unhas"
+    },
+    "expected": "research"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Magang Kementerian Keuangan",
+      "orgType": null,
+      "orgName": null
+    },
+    "expected": "government"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Magang Administrasi",
+      "orgType": "government",
+      "orgName": "Pemkot Makassar"
+    },
+    "expected": "government"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Management Trainee",
+      "orgType": "bumn",
+      "orgName": "PLN"
+    },
+    "expected": "government"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Magang Statistik",
+      "orgType": null,
+      "orgName": "Badan Pusat Statistik"
+    },
+    "expected": "government"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Magang Dinas Pariwisata",
+      "orgType": null,
+      "orgName": null
+    },
+    "expected": "government"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Program Magang BUMN",
+      "orgType": "bumn",
+      "orgName": "Telkom Indonesia"
+    },
+    "expected": "government"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Magang Hukum",
+      "orgType": null,
+      "orgName": "Kejaksaan Negeri Makassar"
+    },
+    "expected": "government"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Magang Mahasiswa",
+      "orgType": null,
+      "orgName": "Bank Indonesia"
+    },
+    "expected": "government"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Public Sector Intern",
+      "orgType": "government",
+      "orgName": "Ministry of Health"
+    },
+    "expected": "government"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Magang Bappeda",
+      "orgType": null,
+      "orgName": null
+    },
+    "expected": "government"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Software Engineer Intern",
+      "orgType": "startup",
+      "orgName": "Xendit"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Software Engineer Intern",
+      "orgType": null,
+      "orgName": "Traveloka"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Marketing Intern",
+      "orgType": "corporate",
+      "orgName": "Unilever"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Market Research Intern",
+      "orgType": "corporate",
+      "orgName": "Nielsen"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "UX Research Intern",
+      "orgType": "startup",
+      "orgName": "Gojek"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Finance Intern",
+      "orgType": "corporate",
+      "orgName": "Stripe"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Data Science Intern",
+      "orgType": null,
+      "orgName": "Shopee"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Business Development Intern",
+      "orgType": "startup",
+      "orgName": "Ninja Van"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Magang Akuntansi",
+      "orgType": "corporate",
+      "orgName": "KAP ABC"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Content Creator Intern",
+      "orgType": null,
+      "orgName": "Kopi Kenangan"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "Equity Research Intern",
+      "orgType": "corporate",
+      "orgName": "Mandiri Sekuritas"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "track",
+    "input": {
+      "title": "HR Intern",
+      "orgType": "ngo",
+      "orgName": "Yayasan Y"
+    },
+    "expected": "corporate"
+  },
+  {
+    "field": "pay",
+    "input": "Uang saku Rp1,5 jt/bulan",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Paid internship",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Honorarium",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Rp 2.000.000/bulan",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "$45/hour",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Stipend provided",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Gaji kompetitif",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Mendapat uang saku dan sertifikat",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "IDR 3.000.000",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Monthly allowance",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Insentif per bulan",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Competitive salary",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Unpaid",
+    "expected": "unpaid"
+  },
+  {
+    "field": "pay",
+    "input": "Tidak dibayar",
+    "expected": "unpaid"
+  },
+  {
+    "field": "pay",
+    "input": "Tidak ada uang saku",
+    "expected": "unpaid"
+  },
+  {
+    "field": "pay",
+    "input": "Tanpa gaji",
+    "expected": "unpaid"
+  },
+  {
+    "field": "pay",
+    "input": "Sukarela (volunteer)",
+    "expected": "unpaid"
+  },
+  {
+    "field": "pay",
+    "input": "Unpaid, academic credit only",
+    "expected": "unpaid"
+  },
+  {
+    "field": "pay",
+    "input": "Tanpa honorarium",
+    "expected": "unpaid"
+  },
+  {
+    "field": "pay",
+    "input": "Relawan",
+    "expected": "unpaid"
+  },
+  {
+    "field": "pay",
+    "input": "",
+    "expected": "unknown"
+  },
+  {
+    "field": "pay",
+    "input": "Akan dijelaskan saat wawancara",
+    "expected": "unknown"
+  },
+  {
+    "field": "pay",
+    "input": "Sertifikat magang",
+    "expected": "unknown"
+  },
+  {
+    "field": "pay",
+    "input": "Benefit menarik",
+    "expected": "unknown"
+  },
+  {
+    "field": "pay",
+    "input": "Negotiable",
+    "expected": "unknown"
+  }
+]

@@ -35,12 +35,12 @@ A1 (registri 63 sumber) sudah diselesaikan Aradyzah; hasilnya ada di `sources/`.
 
 PRD: F5.2, F4 · Selesai kalau: akurasi ≥ 95% per field pada contoh berlabel.
 
-- [ ] A2.1 `feat(normalize): add normalization table loader` — `src/internmako_scraper/normalize/` memuat `config/normalization.json` dan menolak nilai di luar enum kontrak.
-- [ ] A2.2 `data(config): add region mappings` — teks bebas lokasi → `makassar` / `indonesia_other` / `international`.
-- [ ] A2.3 `data(config): add work mode and track mappings` — → `onsite`/`hybrid`/`remote` dan `corporate`/`research`/`government`.
-- [ ] A2.4 `data(config): add pay status mappings` — "uang saku", "unpaid", "honorarium" → `paid`/`unpaid`/`unknown`.
-- [ ] A2.5 `test(normalize): add labeled normalization cases` — ≥ 100 contoh berlabel di `tests/`.
-- [ ] A2.6 `feat(normalize): report accuracy per field` — skrip mencetak akurasi tiap field; semua ≥ 95%.
+- [x] A2.1 `feat(normalize): add normalization table loader` — `src/internmako_scraper/normalize/` memuat `config/normalization.json` dan menolak nilai di luar enum kontrak.
+- [x] A2.2 `data(config): add region mappings` — teks bebas lokasi → `makassar` / `indonesia_other` / `international`.
+- [x] A2.3 `data(config): add work mode and track mappings` — → `onsite`/`hybrid`/`remote` dan `corporate`/`research`/`government`.
+- [x] A2.4 `data(config): add pay status mappings` — "uang saku", "unpaid", "honorarium" → `paid`/`unpaid`/`unknown`.
+- [x] A2.5 `test(normalize): add labeled normalization cases` — ≥ 100 contoh berlabel di `tests/`.
+- [x] A2.6 `feat(normalize): report accuracy per field` — skrip mencetak akurasi tiap field; semua ≥ 95%.
 
 ## A4 — Konektor papan publik · branch `bryan/connector-greenhouse-lever`
 
