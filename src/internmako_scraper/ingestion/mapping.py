@@ -18,6 +18,7 @@ from internmako_scraper.normalize import (
     normalize_track,
 )
 from internmako_scraper.normalize.location import country_name, parse_location
+from internmako_scraper.normalize.skills import skills_for_posting
 
 DEFAULT_ORG_TYPE = "corporate"
 INDONESIA_REGIONS = frozenset({"makassar", "indonesia_other"})
@@ -104,7 +105,7 @@ def posting_to_vacancy(
             "type": org_type,
             "logo": None,
         },
-        "skills": [],
+        "skills": skills_for_posting(posting.title, posting.description),
         "openToAllMajors": not programs,
         "studyProgramIds": programs,
         "locationCity": city,

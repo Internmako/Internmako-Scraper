@@ -32,6 +32,8 @@ class RawPosting:
     employment_type: str = ""
     departments: tuple[str, ...] = field(default_factory=tuple)
     summary: str = ""
+    # Deskripsi lengkap (teks polos) untuk filter dan tag keahlian; tidak ditulis ke lowongan.
+    description: str = ""
     posted_at: str | None = None  # YYYY-MM-DD
     deadline: str | None = None  # YYYY-MM-DD
     pay_text: str = ""

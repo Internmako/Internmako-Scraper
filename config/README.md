@@ -43,3 +43,12 @@ Kode: `src/internmako_scraper/normalize/location.py` (`parse_location`, `country
 - Kode negara dua huruf hanya dibaca dari field negara terstruktur; di teks bebas ("Denver, CO", "Indianapolis, IN") itu kode negara bagian, jadi negara kosong. Pengecualian: `US`, `UK`.
 - Teks berisi daftar banyak kota (lebih dari 3 bagian, atau dua negara berbeda) dianggap bukan alamat: kota dan negara kosong. Dari beberapa tempat ("Jakarta / Kuala Lumpur") diambil yang pertama.
 - Negara di luar `countries.json` dibiarkan kosong.
+
+## Tag keahlian (A3a.2)
+
+Kode: `src/internmako_scraper/normalize/skills.py` (`tag_skills`, `job_sections`), memakai `contracts/reference/skills.json` apa adanya.
+
+- Teks yang dibaca: judul + deskripsi lengkap dari konektor (Greenhouse `content`, Lever `descriptionPlain` + `lists` + `additionalPlain`, JSON-LD `description`/`responsibilities`/`qualifications`/`skills`), tanpa bagian "About <perusahaan>", benefit, EEO/privasi. Workable widget tidak memberi deskripsi, jadi hanya judul.
+- Nama dan alias ≥ 4 karakter: kata utuh, tidak peka huruf besar/kecil.
+- Istilah ≤ 3 karakter: harus berdiri sendiri, ditulis sebagai singkatan (huruf besar, atau persis seperti nama taksonomi: `Git`, `R`, `C++`), dan untuk singkatan bermakna ganda (`R`, `TS`, `JS`, `PY`, `ML`, `EO`, `MC`, `LAS`, `KIA`, `MCH`, `DOE`, `EQ`, `PPI`, `SDM`) harus ada kata konteks di teks yang sama (`SHORT_CONTEXT`).
+- Deskripsi lengkap tidak ditulis ke lowongan; `descriptionMd` tetap ringkasan ≤ 500 karakter.

@@ -43,6 +43,7 @@ def parse_jobs(data: dict, source: dict) -> list[RawPosting]:
             continue
         location = (job.get("location") or {}).get("name") or ""
         posted = job.get("first_published") or job.get("updated_at")
+        description = html_to_text(job.get("content"))
         postings.append(
             RawPosting(
                 source_id=source["id"],
@@ -59,7 +60,8 @@ def parse_jobs(data: dict, source: dict) -> list[RawPosting]:
                 ),
                 workplace_text=location,
                 departments=tuple(d["name"] for d in job.get("departments", []) if d.get("name")),
-                summary=summarize(html_to_text(job.get("content"))),
+                summary=summarize(description),
+                description=description,
                 posted_at=posted[:10] if posted else None,
             )
         )

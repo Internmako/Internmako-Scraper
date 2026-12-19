@@ -140,6 +140,21 @@ def _first_address(jp: dict) -> dict:
     return {}
 
 
+def _description(jp: dict) -> str:
+    """Deskripsi + field terstruktur schema.org (tugas, kualifikasi, keahlian), teks polos."""
+    parts = [html_to_text(_text(jp.get("description")))]
+    for key, label in (
+        ("responsibilities", "Responsibilities"),
+        ("qualifications", "Qualifications"),
+        ("skills", "Skills"),
+        ("experienceRequirements", "Requirements"),
+    ):
+        text = html_to_text(_text(jp.get(key)))
+        if text:
+            parts.append(f"{label}:\n{text}")
+    return "\n".join(p for p in parts if p)
+
+
 def _workplace(jp: dict) -> str:
     kinds = _text(jp.get("jobLocationType")).upper()
     return "remote" if "TELECOMMUTE" in kinds else ""
@@ -173,6 +188,7 @@ def job_posting_to_raw(jp: dict, source: dict, page_url: str) -> RawPosting | No
         x for x in (_text(jp.get("industry")), _text(jp.get("occupationalCategory"))) if x
     )
     addr = _first_address(jp)
+    description = _description(jp)
     country = addr.get("addressCountry")
     if isinstance(country, dict):
         country = country.get("name")
@@ -190,6 +206,7 @@ def job_posting_to_raw(jp: dict, source: dict, page_url: str) -> RawPosting | No
         employment_type=_text(jp.get("employmentType")),
         departments=departments,
         summary=summarize(html_to_text(_text(jp.get("description")))),
+        description=description,
         posted_at=_date(jp.get("datePosted")),
         deadline=_date(jp.get("validThrough")),
         pay_text=_salary(jp),
