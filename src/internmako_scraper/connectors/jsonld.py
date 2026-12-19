@@ -130,6 +130,16 @@ def _location(jp: dict) -> str:
     return " / ".join(out)
 
 
+def _first_address(jp: dict) -> dict:
+    places = jp.get("jobLocation") or []
+    places = places if isinstance(places, list) else [places]
+    for place in places:
+        addr = place.get("address") if isinstance(place, dict) else None
+        if isinstance(addr, dict):
+            return addr
+    return {}
+
+
 def _workplace(jp: dict) -> str:
     kinds = _text(jp.get("jobLocationType")).upper()
     return "remote" if "TELECOMMUTE" in kinds else ""
@@ -162,6 +172,10 @@ def job_posting_to_raw(jp: dict, source: dict, page_url: str) -> RawPosting | No
     departments = tuple(
         x for x in (_text(jp.get("industry")), _text(jp.get("occupationalCategory"))) if x
     )
+    addr = _first_address(jp)
+    country = addr.get("addressCountry")
+    if isinstance(country, dict):
+        country = country.get("name")
     return RawPosting(
         source_id=source["id"],
         external_id=ext,
@@ -170,6 +184,8 @@ def job_posting_to_raw(jp: dict, source: dict, page_url: str) -> RawPosting | No
         url=page_url,
         apply_url=url,
         location_text=_location(jp),
+        city=_text(addr.get("addressLocality")),
+        country=_text(country),
         workplace_text=_workplace(jp),
         employment_type=_text(jp.get("employmentType")),
         departments=departments,

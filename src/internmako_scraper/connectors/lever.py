@@ -72,6 +72,7 @@ def parse_postings(data: list, source: dict) -> list[RawPosting]:
                 url=p["hostedUrl"],
                 apply_url=p.get("applyUrl") or p["hostedUrl"],
                 location_text=location,
+                country=p.get("country") or "",
                 workplace_text=workplace,
                 employment_type=cats.get("commitment") or "",
                 departments=departments,

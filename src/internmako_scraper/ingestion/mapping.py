@@ -17,8 +17,10 @@ from internmako_scraper.normalize import (
     normalize_study_programs,
     normalize_track,
 )
+from internmako_scraper.normalize.location import country_name, parse_location
 
 DEFAULT_ORG_TYPE = "corporate"
+INDONESIA_REGIONS = frozenset({"makassar", "indonesia_other"})
 TITLE_MAX = 140
 
 
@@ -45,6 +47,27 @@ def resolve_region(posting: RawPosting, table: NormalizationTable | None = None)
     return None
 
 
+def resolve_city_country(posting: RawPosting, region: str | None) -> tuple[str, str]:
+    """(kota, negara) yang tertulis di sumber; kosong kalau tidak ada, tidak ditebak.
+
+    Field terstruktur menang; sisanya dari teks lokasi, lalu kantor (kota dan negara diambil
+    dari teks yang sama supaya tidak tercampur antar-kantor). Negara "Indonesia" diisi kalau
+    region-nya sudah terbaca Indonesia dari teks yang sama (mis. "Jakarta" saja).
+    """
+    city = posting.city.strip()
+    country = country_name(posting.country, structured=True)
+    if not (city and country):
+        for text in (posting.location_text, *posting.extra_locations):
+            parsed_city, parsed_country = parse_location(text)
+            if parsed_city or parsed_country:
+                city = city or parsed_city
+                country = country or parsed_country
+                break
+    if not country and region in INDONESIA_REGIONS:
+        country = "Indonesia"
+    return city[:80], country
+
+
 def posting_to_vacancy(
     posting: RawPosting,
     source: dict,
@@ -63,6 +86,7 @@ def posting_to_vacancy(
         raise UnresolvedLocation(
             f"lokasi tidak dikenal: {posting.location_text!r} ({posting.title}, {posting.url})"
         )
+    city, country = resolve_city_country(posting, region)
     programs = normalize_study_programs(posting.title, *posting.departments, table=t)
     # Judul dicek juga: "Paid Internship", "Magang Berbayar", "uang saku" sering hanya ada di sana.
     pay_hint = " ".join(x for x in (posting.title, posting.pay_text, posting.summary) if x)
@@ -83,8 +107,8 @@ def posting_to_vacancy(
         "skills": [],
         "openToAllMajors": not programs,
         "studyProgramIds": programs,
-        "locationCity": posting.location_text[:80],
-        "locationCountry": "Indonesia" if region != "international" else "",
+        "locationCity": city,
+        "locationCountry": country,
         "region": region,
         "mode": normalize_mode(posting.workplace_text or posting.location_text, t),
         "pay": normalize_pay(pay_hint, t),

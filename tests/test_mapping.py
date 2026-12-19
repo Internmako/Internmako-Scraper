@@ -77,7 +77,11 @@ def test_fields_are_normalized():
     assert (mkt["region"], mkt["mode"], mkt["pay"]) == ("makassar", "hybrid", "paid")
     assert mkt["org"]["type"] == "corporate"  # tanpa orgType di sumber
     assert by_title["Engineering Manager"]["region"] == "international"
-    assert by_title["Engineering Manager"]["locationCountry"] == ""
+    # Lever `country: "SG"`, lokasi "Singapore": negara tertulis, kota tidak.
+    eng = by_title["Engineering Manager"]
+    assert (eng["locationCity"], eng["locationCountry"]) == ("", "Singapore")
+    assert (data["locationCity"], data["locationCountry"]) == ("Jakarta", "Indonesia")
+    assert (mkt["locationCity"], mkt["locationCountry"]) == ("Makassar", "Indonesia")
 
 
 def test_unknown_field_is_open_to_all_majors():
