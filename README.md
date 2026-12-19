@@ -14,8 +14,8 @@ Repo ini **tidak di-deploy ke server**. Nanti ia berjalan sebagai workflow GitHu
 
 | Area | Pemilik | To-do fitur | Panduan tugas |
 |---|---|---|---|
-| Sumber, konektor, normalisasi, cek tautan, kurasi | Aradyzah | [docs/prd/ARADYZAH.md](docs/prd/ARADYZAH.md) | [docs/onboarding/ARADYZAH.md](docs/onboarding/ARADYZAH.md) |
-| Konektor tambahan: Ashby, Workable, SmartRecruiters, JSON-LD (A7–A8) | Bryan | [docs/prd/BRYAN.md](docs/prd/BRYAN.md) | [docs/onboarding/ARADYZAH.md](docs/onboarding/ARADYZAH.md) |
+| Registri sumber (A1, selesai) | Aradyzah | [docs/prd/ARADYZAH.md](docs/prd/ARADYZAH.md) | [docs/onboarding/ARADYZAH.md](docs/onboarding/ARADYZAH.md) |
+| Normalisasi, konektor, cek tautan, kurasi, metrik (A2–A8) | Bryan | [docs/prd/BRYAN.md](docs/prd/BRYAN.md) | [docs/onboarding/ARADYZAH.md](docs/onboarding/ARADYZAH.md) |
 | Kontrak data, CI, workflow terjadwal, secrets | Bryan | — | — |
 
 ## Struktur
