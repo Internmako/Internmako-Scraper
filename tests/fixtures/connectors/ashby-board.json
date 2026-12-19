@@ -1,0 +1,57 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "6f1d2a3b-0001",
+      "title": "Product Design Intern",
+      "location": "Jakarta",
+      "secondaryLocations": [],
+      "department": "Design",
+      "team": "Product Design",
+      "isListed": true,
+      "isRemote": false,
+      "workplaceType": "Hybrid",
+      "descriptionPlain": "Bantu tim desain membuat prototipe dan melakukan uji kegunaan dengan pengguna di Indonesia.",
+      "descriptionHtml": "<p>Bantu tim desain ...</p>",
+      "publishedAt": "2026-12-02T03:00:00.000+00:00",
+      "employmentType": "Intern",
+      "address": {
+        "postalAddress": {
+          "addressLocality": "Jakarta",
+          "addressCountry": "Indonesia"
+        }
+      },
+      "jobUrl": "https://jobs.ashbyhq.com/contohfintech/6f1d2a3b-0001",
+      "applyUrl": "https://jobs.ashbyhq.com/contohfintech/6f1d2a3b-0001/application",
+      "compensation": {
+        "compensationTierSummary": "IDR 4M per month"
+      }
+    },
+    {
+      "id": "6f1d2a3b-0002",
+      "title": "Backend Engineer",
+      "location": "Singapore",
+      "secondaryLocations": [
+        {
+          "location": "Remote - APAC"
+        }
+      ],
+      "department": "Engineering",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": null,
+      "descriptionHtml": "<p>Build payment rails.</p>",
+      "publishedAt": "2026-11-15T03:00:00.000+00:00",
+      "employmentType": "FullTime",
+      "jobUrl": "https://jobs.ashbyhq.com/contohfintech/6f1d2a3b-0002",
+      "applyUrl": "https://jobs.ashbyhq.com/contohfintech/6f1d2a3b-0002/application"
+    },
+    {
+      "id": "6f1d2a3b-0003",
+      "title": "Hidden Role",
+      "location": "Jakarta",
+      "isListed": false,
+      "jobUrl": "https://jobs.ashbyhq.com/contohfintech/6f1d2a3b-0003"
+    }
+  ]
+}
