@@ -1,0 +1,469 @@
+[
+  {
+    "id": "program-magang-reguler-kemenkeu",
+    "title": "Program Magang Reguler Kementerian Keuangan",
+    "track": "government",
+    "roleCategory": null,
+    "descriptionMd": "Program berulang, bukan lowongan dengan tanggal pasti.\n\n**Biasanya buka:** Februari (periode I) dan Agustus (periode II). Di 2026 pendaftaran periode I dibuka 7-18 Februari, periode II 1-16 Agustus.\n\n**Pelaksanaan:** sekitar 3 bulan. Periode I sekitar Maret-Mei, periode II sekitar September-November.\n\nPenempatan di unit Kemenkeu yang tersebar di 34 provinsi. Cek daftar formasi untuk unit di Sulawesi Selatan. Satu pendaftar bisa memilih dua posisi.\n\nJadwal tiap tahun bisa bergeser. Selalu cek situs resmi sebelum mendaftar.",
+    "responsibilities": [],
+    "qualifications": [
+      "Mahasiswa aktif S1 atau D4",
+      "Surat pengantar kampus, proposal magang, transkrip nilai, pas foto"
+    ],
+    "org": {
+      "id": "kementerian-keuangan",
+      "name": "Kementerian Keuangan RI",
+      "type": "government",
+      "logo": null
+    },
+    "skills": [],
+    "openToAllMajors": true,
+    "studyProgramIds": [],
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": null,
+    "durationWeeks": 13,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://magang.kemenkeu.go.id/in/home",
+    "sourceUrl": "https://djpb.kemenkeu.go.id/kppn/tahuna/id/data-publikasi/pengumuman/2885-kesempatan-magang-di-kementerian-keuangan-tahun-2026-resmi-dibuka.html",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "program-magang-khusus-mandiri-kemenkeu",
+    "title": "Program Magang Khusus Mandiri Kementerian Keuangan",
+    "track": "government",
+    "roleCategory": null,
+    "descriptionMd": "Program berulang, bukan lowongan dengan tanggal pasti. Jalur ini terpisah dari magang reguler.\n\n**Biasanya buka:** akhir Mei sampai awal Juni (periode I) dan sekitar November (periode II). Di 2026 periode I dibuka 25 Mei-4 Juni dan mulai magang 17 Juni.\n\nPendaftaran lewat portal yang sama dengan magang reguler. Formasi tersebar di 34 provinsi.\n\nJadwal tiap tahun bisa bergeser. Selalu cek situs resmi sebelum mendaftar.",
+    "responsibilities": [],
+    "qualifications": [
+      "Mahasiswa aktif",
+      "Surat pengantar kampus, proposal magang, transkrip nilai, pas foto"
+    ],
+    "org": {
+      "id": "kementerian-keuangan",
+      "name": "Kementerian Keuangan RI",
+      "type": "government",
+      "logo": null
+    },
+    "skills": [],
+    "openToAllMajors": true,
+    "studyProgramIds": [],
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": null,
+    "durationWeeks": null,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://magang.kemenkeu.go.id/in/home",
+    "sourceUrl": "https://magang.kemenkeu.go.id/in/home",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "program-magang-mahasiswa-bank-indonesia",
+    "title": "Program Magang Pelajar dan Mahasiswa Bank Indonesia",
+    "track": "government",
+    "roleCategory": null,
+    "descriptionMd": "Program berulang per triwulan, bukan lowongan dengan tanggal pasti.\n\n**Jadwal pengajuan (menurut situs BI):**\n- Ajukan November, magang Januari-Februari\n- Ajukan Februari, magang April-Mei\n- Ajukan Mei, magang Juli-Agustus\n- Ajukan Agustus, magang Oktober-November\n\nPengajuan lewat email ke magang@bi.go.id berisi surat pengantar dan proposal individu (CV, motivation letter, bidang minat). Lama magang 1 sampai 6 bulan.\n\nKantor perwakilan BI di daerah kadang membuka batch sendiri lewat media sosialnya.",
+    "responsibilities": [],
+    "qualifications": [
+      "Mahasiswa D3, D4, atau S1 minimal semester 4",
+      "Surat pengantar kampus dan transkrip terakhir",
+      "Fotokopi KTP, NPWP, dan buku rekening tabungan pribadi"
+    ],
+    "org": {
+      "id": "bank-indonesia",
+      "name": "Bank Indonesia",
+      "type": "government",
+      "logo": null
+    },
+    "skills": [],
+    "openToAllMajors": true,
+    "studyProgramIds": [],
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": null,
+    "durationWeeks": null,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://www.bi.go.id/id/karier/internship-program.aspx",
+    "sourceUrl": "https://www.bi.go.id/id/karier/internship-program.aspx",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "program-magenta-bumn",
+    "title": "MAGENTA BUMN (Magang Generasi Bertalenta)",
+    "track": "corporate",
+    "roleCategory": null,
+    "descriptionMd": "Portal magang resmi untuk perusahaan BUMN.\n\n**Biasanya buka:** sepanjang tahun. Tiap BUMN membuka posisi sendiri sesuai kebutuhan, dan banyak yang memakai sistem batch (misalnya Pelindo, Pegadaian, Telkom). Batas daftar tiap posisi sering cuma beberapa hari, jadi cek portal tiap minggu.\n\nDurasi dan uang saku beda per perusahaan, rata-rata 2 sampai 6 bulan.",
+    "responsibilities": [],
+    "qualifications": [
+      "Mahasiswa, santri, atau lulusan baru",
+      "Syarat tambahan mengikuti tiap posisi"
+    ],
+    "org": {
+      "id": "kementerian-bumn",
+      "name": "Kementerian BUMN (portal MAGENTA)",
+      "type": "bumn",
+      "logo": null
+    },
+    "skills": [],
+    "openToAllMajors": true,
+    "studyProgramIds": [],
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": "Beda per perusahaan BUMN",
+    "durationWeeks": null,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://magenta.bumn.go.id/",
+    "sourceUrl": "https://magenta.bumn.go.id/",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "program-magang-nasional-maganghub",
+    "title": "Program Magang Nasional (MagangHub Kemnaker)",
+    "track": "government",
+    "roleCategory": null,
+    "descriptionMd": "Program pemagangan nasional dari Kementerian Ketenagakerjaan di perusahaan mitra.\n\n**Penting:** khusus lulusan baru yang sudah punya ijazah. Mahasiswa aktif belum bisa daftar. Cocok disimpan untuk mahasiswa tingkat akhir.\n\n**Biasanya buka:** beberapa gelombang per tahun. Di 2026 gelombang pertama dibuka 15-28 Juli, lalu ada batch lanjutan sampai Desember.\n\nPeserta magang sekitar 6 bulan dan mendapat uang saku.",
+    "responsibilities": [],
+    "qualifications": [
+      "WNI dengan NIK aktif",
+      "Lulusan baru D3, D4, atau S1 (maksimal sekitar satu tahun setelah lulus)",
+      "Status kelulusan tercatat di PDDikti"
+    ],
+    "org": {
+      "id": "kementerian-ketenagakerjaan",
+      "name": "Kementerian Ketenagakerjaan RI",
+      "type": "government",
+      "logo": null
+    },
+    "skills": [],
+    "openToAllMajors": true,
+    "studyProgramIds": [],
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "paid",
+    "payNote": "Uang saku dari program, cek nominal di MagangHub",
+    "durationWeeks": 26,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://maganghub.kemnaker.go.id/",
+    "sourceUrl": "https://maganghub.kemnaker.go.id/",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "program-magang-riset-non-riset-brin",
+    "title": "Program Magang BRIN (Magang Riset dan Non-Riset)",
+    "track": "research",
+    "roleCategory": null,
+    "descriptionMd": "Program berulang, dibuka dua kali setahun (semester ganjil dan genap).\n\n**Biasanya buka:** awal Juli untuk semester ganjil. Di 2026 pendaftaran 2-17 Juli, magang 18 Agustus 2026 sampai 11 Januari 2027. Semester genap biasanya mulai sekitar Februari.\n\nPendaftaran biasanya lewat PIC magang di kampus dulu, lalu lengkapi berkas di ELSA BRIN. Tanyakan PIC MBKM atau magang di fakultasmu.\n\nDurasi sekitar satu semester (6 bulan).",
+    "responsibilities": [],
+    "qualifications": [
+      "Mahasiswa aktif D4 atau S1 semester 6 sampai 8",
+      "Program studi terakreditasi dan terdaftar di PDDikti",
+      "Lulus seleksi administrasi dan seleksi oleh calon pembimbing"
+    ],
+    "org": {
+      "id": "brin",
+      "name": "Badan Riset dan Inovasi Nasional (BRIN)",
+      "type": "research_lab",
+      "logo": null
+    },
+    "skills": [
+      "metodologi-penelitian"
+    ],
+    "openToAllMajors": true,
+    "studyProgramIds": [],
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": null,
+    "durationWeeks": 22,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://elsa.brin.go.id/",
+    "sourceUrl": "https://elsatur.brin.go.id/public/uploads/layanan_file/8960/sop_layanan_8960.pdf",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "program-magang-riset-tugas-akhir-brin",
+    "title": "Magang Riset Tugas Akhir BRIN",
+    "track": "research",
+    "roleCategory": null,
+    "descriptionMd": "Skema BRIN untuk mengerjakan riset tugas akhir (skripsi, tesis, disertasi) dengan pembimbing periset BRIN.\n\n**Biasanya buka:** sepanjang tahun, dengan seleksi sekitar tiap tiga bulan (bergelombang).\n\nPelaksanaan menyesuaikan kebutuhan pembimbing dan peserta. Siapkan proposal riset yang jelas sebelum daftar.",
+    "responsibilities": [],
+    "qualifications": [
+      "Mahasiswa aktif D4, S1, S2, atau S3",
+      "Program studi terakreditasi",
+      "Punya rencana riset tugas akhir"
+    ],
+    "org": {
+      "id": "brin",
+      "name": "Badan Riset dan Inovasi Nasional (BRIN)",
+      "type": "research_lab",
+      "logo": null
+    },
+    "skills": [
+      "metodologi-penelitian",
+      "penulisan-ilmiah"
+    ],
+    "openToAllMajors": true,
+    "studyProgramIds": [],
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": null,
+    "durationWeeks": null,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://elsa.brin.go.id/",
+    "sourceUrl": "https://elsatur.brin.go.id/public/uploads/layanan_file/8960/sop_layanan_8960.pdf",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "program-magang-bakti-bca",
+    "title": "Program Magang Bakti BCA (Frontliner)",
+    "track": "corporate",
+    "roleCategory": null,
+    "descriptionMd": "Program pemagangan BCA untuk posisi frontliner (customer service, teller) dan CS pembukaan rekening online.\n\n**Penting:** untuk lulusan, bukan mahasiswa aktif.\n\n**Biasanya buka:** sepanjang tahun. Periode 2026 berjalan 23 Desember 2025 sampai 31 Desember 2026, lalu biasanya dibuka lagi untuk tahun berikutnya.\n\nPenempatan sesuai kota seleksi. Daftar hanya lewat situs karier BCA. Lamaran lewat email tidak diproses.",
+    "responsibilities": [],
+    "qualifications": [
+      "Lulusan SMA/SMK, D3, atau S1",
+      "Belum pernah ikut Magang Bakti BCA"
+    ],
+    "org": {
+      "id": "bca",
+      "name": "PT Bank Central Asia Tbk (BCA)",
+      "type": "corporate",
+      "logo": null
+    },
+    "skills": [
+      "customer-service",
+      "komunikasi"
+    ],
+    "openToAllMajors": true,
+    "studyProgramIds": [],
+    "locationCountry": "Indonesia",
+    "region": "indonesia_other",
+    "mode": "onsite",
+    "pay": "paid",
+    "payNote": "Uang saku, cek detail di situs karier BCA",
+    "durationWeeks": null,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://karir.bca.co.id/",
+    "sourceUrl": "https://karir.bca.co.id/",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "program-oist-research-internship",
+    "title": "OIST Research Internship (Okinawa, Jepang)",
+    "track": "research",
+    "roleCategory": null,
+    "descriptionMd": "Magang riset di lab OIST, Okinawa, di bawah supervisi faculty.\n\n**Biasanya buka:** dua putaran per tahun. Tenggat sekitar 15 April (magang mulai Oktober) dan 15 Oktober (magang mulai April).\n\nDurasi 4 sampai 6 bulan. Ada biaya pendaftaran yang tidak bisa dikembalikan, dan minimal satu surat rekomendasi harus masuk sebelum tenggat. OIST tidak memberi perpanjangan tenggat.",
+    "responsibilities": [],
+    "qualifications": [
+      "Mahasiswa dua tahun terakhir S1 atau mahasiswa S2, atau lulusan baru",
+      "Izin dari kampus asal",
+      "Surat rekomendasi"
+    ],
+    "org": {
+      "id": "oist",
+      "name": "Okinawa Institute of Science and Technology (OIST)",
+      "type": "university",
+      "logo": null
+    },
+    "skills": [
+      "metodologi-penelitian",
+      "bahasa-inggris"
+    ],
+    "openToAllMajors": false,
+    "studyProgramIds": [
+      "s1-matematika",
+      "s1-fisika",
+      "s1-kimia",
+      "s1-biologi",
+      "s1-geofisika",
+      "s1-ilmu-kelautan",
+      "s1-ilmu-komputer",
+      "s1-teknik-informatika",
+      "s1-teknik-elektro",
+      "s1-teknik-mesin"
+    ],
+    "locationCity": "Okinawa",
+    "locationCountry": "Jepang",
+    "region": "international",
+    "mode": "onsite",
+    "pay": "paid",
+    "payNote": "Tunjangan 2.400 JPY per hari kerja, akomodasi disediakan",
+    "durationWeeks": null,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://www.oist.jp/admissions/research-internship/apply-research-internship",
+    "sourceUrl": "https://www.oist.jp/admissions/research-internship/apply-research-internship",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "program-kaust-vsrp",
+    "title": "KAUST Visiting Student Research Program (VSRP)",
+    "track": "research",
+    "roleCategory": null,
+    "descriptionMd": "Magang riset di KAUST, Arab Saudi, di salah satu dari 100 lebih proyek STEM.\n\n**Biasanya buka:** sepanjang tahun. Tanggal mulai fleksibel, tergantung ketersediaan proyek.\n\nDurasi 3 sampai 6 bulan. Pilih proyek dulu di situs VSRP, lalu daftar ke proyek itu.",
+    "responsibilities": [],
+    "qualifications": [
+      "Mahasiswa S1 tahun ke-3 atau ke-4, atau mahasiswa S2, bidang STEM",
+      "IPK minimal 3,5 dari 4",
+      "Bahasa Inggris lisan dan tulisan yang baik"
+    ],
+    "org": {
+      "id": "kaust",
+      "name": "King Abdullah University of Science and Technology (KAUST)",
+      "type": "university",
+      "logo": null
+    },
+    "skills": [
+      "metodologi-penelitian",
+      "bahasa-inggris"
+    ],
+    "openToAllMajors": false,
+    "studyProgramIds": [
+      "s1-matematika",
+      "s1-statistika",
+      "s1-fisika",
+      "s1-kimia",
+      "s1-biologi",
+      "s1-geofisika",
+      "s1-ilmu-kelautan",
+      "s1-ilmu-komputer",
+      "s1-teknik-informatika",
+      "s1-teknik-elektro",
+      "s1-teknik-mesin",
+      "s1-teknik-sipil",
+      "s1-teknik-lingkungan",
+      "s1-teknik-industri"
+    ],
+    "locationCity": "Thuwal",
+    "locationCountry": "Arab Saudi",
+    "region": "international",
+    "mode": "onsite",
+    "pay": "paid",
+    "payNote": "Stipend bulanan, tiket, asuransi, dan kamar ditanggung",
+    "durationWeeks": null,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://vsrp.kaust.edu.sa/",
+    "sourceUrl": "https://admissions.kaust.edu.sa/study/internships",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "program-summer-at-epfl",
+    "title": "Summer@EPFL (Computer and Communication Sciences)",
+    "track": "research",
+    "roleCategory": null,
+    "descriptionMd": "Summer fellowship riset di School of Computer and Communication Sciences EPFL, Swiss, untuk mahasiswa internasional.\n\n**Biasanya buka:** sekitar Oktober, tenggat awal Desember untuk musim panas tahun berikutnya.\n\nMagang sekitar 3 bulan antara Mei dan September, waktunya disepakati dengan lab tujuan.",
+    "responsibilities": [],
+    "qualifications": [
+      "Mahasiswa S1 atau S2 bidang ilmu komputer dan komunikasi",
+      "Cek syarat lengkap dan FAQ di situs resmi"
+    ],
+    "org": {
+      "id": "epfl",
+      "name": "EPFL (École polytechnique fédérale de Lausanne)",
+      "type": "university",
+      "logo": null
+    },
+    "skills": [
+      "metodologi-penelitian",
+      "bahasa-inggris"
+    ],
+    "openToAllMajors": false,
+    "studyProgramIds": [
+      "s1-ilmu-komputer",
+      "s1-teknik-informatika",
+      "s1-sistem-informasi",
+      "s1-teknik-elektro",
+      "s1-matematika"
+    ],
+    "locationCity": "Lausanne",
+    "locationCountry": "Swiss",
+    "region": "international",
+    "mode": "onsite",
+    "pay": "paid",
+    "payNote": "Fellowship dari EPFL",
+    "durationWeeks": 13,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://summer.epfl.ch/",
+    "sourceUrl": "https://summer.epfl.ch/",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  },
+  {
+    "id": "program-utrip-university-of-tokyo",
+    "title": "UTRIP (University of Tokyo Research Internship Program)",
+    "track": "research",
+    "roleCategory": null,
+    "descriptionMd": "Magang riset musim panas 6 minggu di Graduate School of Science, University of Tokyo.\n\n**Biasanya buka:** pengumuman sekitar November, tenggat sekitar akhir Desember sampai awal Januari. Program berjalan sekitar akhir Juni sampai awal Agustus.\n\nPeserta wajib ikut penuh 6 minggu dan menulis laporan akhir. Ada halaman dukungan biaya di situs resmi.",
+    "responsibilities": [],
+    "qualifications": [
+      "Mahasiswa S1 minimal tahun kedua di kampus luar Jepang",
+      "Jurusan ilmu alam atau bidang terkait"
+    ],
+    "org": {
+      "id": "university-of-tokyo",
+      "name": "The University of Tokyo",
+      "type": "university",
+      "logo": null
+    },
+    "skills": [
+      "metodologi-penelitian",
+      "bahasa-inggris"
+    ],
+    "openToAllMajors": false,
+    "studyProgramIds": [
+      "s1-matematika",
+      "s1-statistika",
+      "s1-fisika",
+      "s1-kimia",
+      "s1-biologi",
+      "s1-geofisika",
+      "s1-teknik-geologi",
+      "s1-ilmu-komputer"
+    ],
+    "locationCity": "Tokyo",
+    "locationCountry": "Jepang",
+    "region": "international",
+    "mode": "onsite",
+    "pay": "unknown",
+    "payNote": "Ada dukungan biaya, cek halaman Financial Support",
+    "durationWeeks": 6,
+    "openedAt": null,
+    "deadline": null,
+    "applicationUrl": "https://www.s.u-tokyo.ac.jp/en/utrip",
+    "sourceUrl": "https://www.s.u-tokyo.ac.jp/en/utrip",
+    "status": "draft",
+    "lastVerifiedAt": "2026-12-19"
+  }
+]
