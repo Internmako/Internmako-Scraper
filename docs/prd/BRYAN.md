@@ -100,8 +100,18 @@ Satu branch untuk seluruh A3 (`bryan/vacancies`), satu commit per batch. Buka PR
 
 Setiap lowongan harus **nyata dan masih buka**: halaman resminya sudah dibuka dan dicek (oleh orang, atau lewat konektor/adaptor yang patuh `robots.txt`), `sourceUrl` dan `applicationUrl` mengarah ke halaman resmi pemberi kerja, dan `lastVerifiedAt` diisi tanggal pengecekan. **Dilarang** mengarang lowongan, organisasi, tanggal, atau tautan. Kalau satu field tidak tertulis di sumbernya, isi `null`/`unknown`, jangan ditebak. Hasil konektor A4/A7/A8 boleh dipakai sebagai bahan, tetap dicek per lowongan.
 
-- [x] A3.1 `data(curated): add vacancies batch 01` — 30 lowongan di `curated/vacancies-batch-01.json`.
-- [x] A3.2 `data(curated): add vacancies batch 02` — 30 lowongan, utamakan rumpun non-IT.
+**Keputusan Bryan (2026-12-19):** hanya lowongan **di Indonesia** atau **remote yang terbuka untuk pelamar dari Indonesia**. Lowongan luar negeri yang onsite/hybrid dibuang (biasanya hanya untuk mahasiswa atau pemegang izin kerja di negara itu). Riset internasional (OIST, KAUST, dll.) masuk lewat kurasi manual, bukan konektor. Jumlah per batch boleh kurang dari 30; sisanya ditambah admin secara manual di konsol Web.
+
+### A3a — Perbaikan sebelum batch dibuat ulang
+
+- [ ] A3a.1 `feat(normalize): extract location city and country` — isi `locationCity` dan `locationCountry` dari data konektor (lokasi, kantor, JSON-LD). Kalau tidak tertulis, biarkan kosong; jangan ditebak.
+- [ ] A3a.2 `feat(normalize): tag skills from taxonomy aliases` — cocokkan nama + alias dari `contracts/reference/skills.json` ke judul, kualifikasi, dan tanggung jawab (kata utuh, tidak peka huruf besar/kecil). Alias ≤ 3 huruf (`ts`, `ml`, `qa`, `mc`, …) hanya dicocokkan kalau berdiri sendiri dan konteksnya jelas. Tes dengan kasus positif dan negatif.
+- [ ] A3a.3 `feat(connectors): keep indonesia or remote roles open to indonesia` — buang posting luar negeri yang onsite/hybrid. Posting remote disimpan hanya kalau deskripsi **lengkap** (sebelum diringkas) tidak membatasi ke negara lain, atau menyebut Indonesia/Asia Tenggara/APAC/worldwide. Posting yang dibuang dicatat jumlahnya per alasan.
+- [ ] A3a.4 `fix(normalize): tighten study program mapping` — kata seperti "HR", "operations", "people" saja tidak cukup untuk memetakan ke Psikologi; tambah kasus uji untuk "Forward Deployed Engineer Intern (HR Technology)" dan "Institutional Operations Intern".
+- [ ] A3a.5 `data(curated): rebuild batches 01 and 02 with new filters` — buat ulang `vacancies-batch-01.json` dan `-02.json` dari dry-run baru, cek ulang tiap lowongan dengan detektor "sudah ditutup", `lastVerifiedAt` hari ini. Batch 01 = korporat Indonesia, batch 02 = remote terbuka untuk Indonesia + sisa korporat Indonesia.
+
+- [x] A3.1 `data(curated): add vacancies batch 01` — maks. 30 lowongan (dibuat ulang di A3a.5) di `curated/vacancies-batch-01.json`.
+- [x] A3.2 `data(curated): add vacancies batch 02` — maks. 30 lowongan (dibuat ulang di A3a.5), utamakan rumpun non-IT.
 - [ ] A3.3 `data(curated): add vacancies batch 03` — 30 lowongan, termasuk ≥ 10 jalur riset.
 - [ ] A3.4 `data(curated): add vacancies batch 04` — 30 lowongan, termasuk ≥ 10 jalur pemerintah/BUMN.
 - [ ] A3.5 `data(curated): add vacancies batch 05` — 30 lowongan, isi rumpun yang masih kurang.
