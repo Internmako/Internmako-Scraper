@@ -50,8 +50,8 @@ python -m internmako_scraper.run --dry-run                              # semua 
 python -m internmako_scraper.run --dry-run --source greenhouse-xendit   # satu sumber
 ```
 
-Konektor (Greenhouse, Lever) hanya membaca sumber `rss_api` dengan `robotsAllowed: true`, lewat klien yang cek `robots.txt`, jeda ≥ 5 detik per domain, dan berhenti setelah 3 kegagalan beruntun.
-Hasil ditulis ke `out/dry-run-YYYY-MM-DD.json` (tidak di-commit) sebagai lowongan `draft`; tidak ada yang ditulis ke database.
+Konektor (Greenhouse, Lever, Workable, Ashby, SmartRecruiters) hanya membaca sumber `rss_api` dengan `robotsAllowed: true`, lewat klien yang cek `robots.txt`, jeda ≥ 5 detik per domain, dan berhenti setelah 3 kegagalan beruntun.
+Hanya posisi magang/intern/trainee yang disimpan. Hasil ditulis ke `out/dry-run-YYYY-MM-DD.json` (tidak di-commit) sebagai lowongan `draft`; tidak ada yang ditulis ke database.
 
 ## Aturan scraping (tidak bisa ditawar)
 
