@@ -856,7 +856,11 @@
           "tanpa honorarium",
           "sukarela",
           "volunteer",
-          "relawan"
+          "relawan",
+          "unpaid internship",
+          "unpaid intern",
+          "magang tidak berbayar",
+          "magang tanpa uang saku"
         ]
       },
       "paid": {
@@ -881,7 +885,16 @@
           "competitive salary",
           "compensation",
           "wage",
-          "hourly"
+          "hourly",
+          "paid intern",
+          "paid internships",
+          "magang berbayar",
+          "magang dibayar",
+          "internship berbayar",
+          "dengan uang saku",
+          "ada uang saku",
+          "diberi uang saku",
+          "mendapat uang saku"
         ],
         "regex": [
           {
@@ -890,6 +903,17 @@
           {
             "regex": "[$€£¥]\\s?\\d"
           }
+        ],
+        "exclude": [
+          "paid social",
+          "paid media",
+          "paid search",
+          "paid ads",
+          "paid advertising",
+          "paid acquisition",
+          "paid marketing",
+          "paid channels",
+          "paid performance"
         ]
       }
     },

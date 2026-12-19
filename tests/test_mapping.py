@@ -152,3 +152,15 @@ def test_unknown_location_is_held_not_guessed():
     vacancies, held = map_postings([ok, unknown], {"s": {"id": "s"}}, "2026-12-19")
     assert [v["id"] for v in vacancies] == ["intern-o-1"]
     assert held[0]["url"] == "https://x/2" and "lokasi tidak dikenal" in held[0]["reason"]
+
+
+def test_pay_is_read_from_title():
+    p = RawPosting(
+        source_id="s",
+        external_id="9",
+        title="Human Resources Intern (Paid Internship - January 2027 Intake)",
+        org_name="O",
+        url="https://x/9",
+        location_text="Manila, Philippines",
+    )
+    assert posting_to_vacancy(p, {"id": "s"}, "2026-12-19")["pay"] == "paid"

@@ -64,7 +64,8 @@ def posting_to_vacancy(
             f"lokasi tidak dikenal: {posting.location_text!r} ({posting.title}, {posting.url})"
         )
     programs = normalize_study_programs(posting.title, *posting.departments, table=t)
-    pay_hint = " ".join(x for x in (posting.pay_text, posting.summary) if x)
+    # Judul dicek juga: "Paid Internship", "Magang Berbayar", "uang saku" sering hanya ada di sana.
+    pay_hint = " ".join(x for x in (posting.title, posting.pay_text, posting.summary) if x)
     return {
         "id": vacancy_id(posting),
         "title": title,
