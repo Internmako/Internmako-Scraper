@@ -1,6 +1,11 @@
 """Normalisasi teks bebas ke nilai baku kontrak. Tabel: `config/normalization.json`."""
 
-from internmako_scraper.normalize.fields import normalize_mode, normalize_region, normalize_track
+from internmako_scraper.normalize.fields import (
+    normalize_mode,
+    normalize_pay,
+    normalize_region,
+    normalize_track,
+)
 from internmako_scraper.normalize.table import (
     NormalizationTable,
     NormalizationTableError,
@@ -16,6 +21,7 @@ __all__ = [
     "default_table",
     "load_table",
     "normalize_mode",
+    "normalize_pay",
     "normalize_region",
     "normalize_track",
 ]

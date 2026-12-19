@@ -438,8 +438,71 @@
     "default": "corporate"
   },
   "pay": {
-    "order": [],
-    "rules": {},
+    "order": [
+      "unpaid",
+      "paid"
+    ],
+    "rules": {
+      "unpaid": {
+        "keywords": [
+          "unpaid",
+          "non paid",
+          "not paid",
+          "no pay",
+          "no stipend",
+          "no compensation",
+          "no salary",
+          "without pay",
+          "tidak dibayar",
+          "tidak berbayar",
+          "tanpa bayaran",
+          "tanpa gaji",
+          "tidak digaji",
+          "tanpa uang saku",
+          "tidak ada uang saku",
+          "tidak mendapat uang saku",
+          "tidak mendapatkan uang saku",
+          "tanpa honor",
+          "tanpa honorarium",
+          "sukarela",
+          "volunteer",
+          "relawan"
+        ]
+      },
+      "paid": {
+        "keywords": [
+          "paid",
+          "paid internship",
+          "berbayar",
+          "dibayar",
+          "digaji",
+          "uang saku",
+          "honorarium",
+          "honor",
+          "gaji",
+          "stipend",
+          "allowance",
+          "living allowance",
+          "insentif",
+          "tunjangan",
+          "uang transport",
+          "bantuan biaya hidup",
+          "salary",
+          "competitive salary",
+          "compensation",
+          "wage",
+          "hourly"
+        ],
+        "regex": [
+          {
+            "regex": "\\b(rp|idr|usd|sgd|eur|jpy)\\.?\\s?\\d"
+          },
+          {
+            "regex": "[$€£¥]\\s?\\d"
+          }
+        ]
+      }
+    },
     "default": "unknown"
   }
 }

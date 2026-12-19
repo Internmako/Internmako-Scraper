@@ -43,3 +43,12 @@ def normalize_track(
         return t.track_by_org_type[org_type]
     text = title if org_type else " ".join(x for x in (title, org_name) if x)
     return field.normalize(text)
+
+
+def normalize_pay(text: str | None, table: NormalizationTable | None = None) -> str:
+    """Teks kompensasi bebas -> `paid` / `unpaid` / `unknown`.
+
+    Penanda tidak dibayar dicek dulu ("tidak ada uang saku" -> unpaid), lalu penanda dibayar
+    ("uang saku", "honorarium", nominal "Rp1,5 jt"). Tanpa petunjuk -> `unknown`, jangan ditebak.
+    """
+    return (table or default_table())["pay"].normalize(text)
