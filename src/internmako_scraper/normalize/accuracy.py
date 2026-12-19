@@ -1,6 +1,9 @@
 """Akurasi normalisasi per field pada contoh berlabel.
 
 Jalankan:  python -m internmako_scraper.normalize.accuracy [path-contoh.json]
+Set held-out (posting nyata, tidak dipakai saat menulis aturan):
+           python -m internmako_scraper.normalize.accuracy tests/fixtures/normalization-heldout.json
+Field `internship` mengukur filter magang (`connectors.filters`), label `yes`/`no`.
 Keluar dengan kode 1 kalau ada field di bawah ambang (default 95%).
 """
 
@@ -22,6 +25,7 @@ from internmako_scraper.normalize.fields import (
 from internmako_scraper.normalize.table import REPO_ROOT
 
 DEFAULT_LABELED_PATH = REPO_ROOT / "tests" / "fixtures" / "normalization-labeled.json"
+HELDOUT_PATH = REPO_ROOT / "tests" / "fixtures" / "normalization-heldout.json"
 THRESHOLD = 0.95
 # Label untuk "tidak dikenal" (fungsi normalisasi mengembalikan None).
 UNKNOWN = "unknown"
@@ -30,6 +34,10 @@ UNKNOWN = "unknown"
 def predict(case: dict) -> str:
     """Keluaran normalisasi untuk satu contoh `{field, input, expected}`; None -> "unknown"."""
     inp = case["input"]
+    if case["field"] == "internship":
+        from internmako_scraper.connectors.filters import is_internship
+
+        return "yes" if is_internship(inp["title"], inp.get("employmentType")) else "no"
     if case["field"] == "track":
         return normalize_track(inp["title"], inp.get("orgType"), inp.get("orgName"))
     fn = {"region": normalize_region, "mode": normalize_mode, "pay": normalize_pay}

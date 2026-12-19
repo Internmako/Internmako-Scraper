@@ -33,3 +33,14 @@ def test_report_fails_below_threshold(tmp_path, capsys):
     )
     assert main([str(bad)]) == 1
     assert "KURANG" in capsys.readouterr().out
+
+
+def test_heldout_set_from_real_postings():
+    from internmako_scraper.normalize.accuracy import HELDOUT_PATH
+
+    heldout = json.loads(HELDOUT_PATH.read_text(encoding="utf-8"))
+    assert len(heldout) >= 60
+    old_inputs = {json.dumps(c["input"], sort_keys=True) for c in cases()}
+    assert not any(json.dumps(c["input"], sort_keys=True) in old_inputs for c in heldout)
+    for name, r in evaluate(heldout).items():
+        assert r.accuracy >= THRESHOLD, f"held-out {name}: {r.accuracy:.0%} salah: {r.misses}"

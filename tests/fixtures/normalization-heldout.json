@@ -1,0 +1,450 @@
+[
+  {
+    "field": "region",
+    "input": "Pahang, Malaysia",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Terengganu, Malaysia",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Teluk Intan, Perak, Malaysia",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Melaka, Malaysia",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Hong Kong; Shanghai, China; Taipei, Taiwan",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Negeri Sembilan, Malaysia",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Manila, Philippines",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Selangor, Malaysia",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Bangkok, Thailand",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Cairo, Egypt",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Hong Kong; Singapore, Singapore",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Johor, Malaysia",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Chicago, New York",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Remote, Canada; Remote, India; Remote, United States",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "SF, NY, SEA, Remote-US",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "San Francisco, Seattle, Chicago or Remote",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Sunnyvale, California",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Brisbane",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "New Jersey",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "SF, SEA, NYC",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Palo Alto, CA; US;  San Francisco, CA, US",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "MX- Mexico City",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Heredia, Costa Rica",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Remote, Canada; Remote, Poland; Remote, United Kingdom; Remote, United States",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Montréal, Canada / Toronto, Canada",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "New York, San Francisco, Chicago, Seattle",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Seattle, WA",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "California, USA, Remote",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Remote, United States",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Germany ",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Remote, Mexico",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Berlin; Frankfurt; Munich",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "na",
+    "expected": "unknown"
+  },
+  {
+    "field": "region",
+    "input": "Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Alberta; British Columbia; Manitoba; Quebec; Toronto",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Remote - Luxembourg",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "San Francisco, Seattle, New York, Chicago, Remote in the US",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Brazil - Remote",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "District of Columbia, USA, Remote; North Carolina, USA, Remote",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Remote - Bangalore, India",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Remote Ireland; Remote, United Kingdom",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "NYC, Chicago, Seattle, San Francisco",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "San Francisco, New York, Seattle, US - Remote",
+    "expected": "international"
+  },
+  {
+    "field": "region",
+    "input": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada",
+    "expected": "international"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Staff Experience Designer, International",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "International People Risk & Compliance Lead",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Staff Software Engineer - Database Engine Internals",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Internal Audit Manager",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Associate Manager, SOX and Internal Controls",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Compliance, International Investigations Associate",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Lead Internal Auditor - Lending",
+      "employmentType": "Permanent"
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Manager, Internal Product Analytics",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "International Expansion Operations Associate",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Backend Engineer, Internationalisation",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "SDC Recruiter",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Sr. Client Account Manager, Luxury Fashion",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Engineering Manager, Terminal",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Design Recruiter",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Technical Services Engineer",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "internship",
+    "input": {
+      "title": "Senior Territory Account Executive, iGaming (Philippines)",
+      "employmentType": ""
+    },
+    "expected": "no"
+  },
+  {
+    "field": "mode",
+    "input": "Chicago, Atlanta, US-Remote, Toro",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "Auckland, New Zealand",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "SF, SEA, NYC, Chicago, Toronto",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "United States",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "Remote - USA",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "SEA",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "Remote, United States",
+    "expected": "remote"
+  },
+  {
+    "field": "mode",
+    "input": "United States",
+    "expected": "onsite"
+  },
+  {
+    "field": "mode",
+    "input": "Distributed",
+    "expected": "remote"
+  },
+  {
+    "field": "pay",
+    "input": "Associate, Cross Border Operations (First Mile) 跨境物流专员（国内运输） CNY 6000-8000 per-month-salary",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Hybrid Rider - Petaling Jaya, Selangor (Full- Time) MYR 1700-2400 per-month-salary",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Fleet Assistant - Kulai MYR 2050-2300 per-month-salary",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Fleet Assistant (Sentul) MYR 2050-2300 per-month-salary",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "Admin, Last Mile MYR 2000-2200 per-month-salary",
+    "expected": "paid"
+  },
+  {
+    "field": "pay",
+    "input": "VP of Technical & Executive Hiring",
+    "expected": "unknown"
+  },
+  {
+    "field": "pay",
+    "input": "Senior Director, Growth Marketing",
+    "expected": "unknown"
+  },
+  {
+    "field": "pay",
+    "input": "Senior Customer Engineer, Enterprise - North Central",
+    "expected": "unknown"
+  },
+  {
+    "field": "pay",
+    "input": "Delivery Solutions Architect",
+    "expected": "unknown"
+  },
+  {
+    "field": "pay",
+    "input": "Staff Engineer, Compute Foundation",
+    "expected": "unknown"
+  }
+]
