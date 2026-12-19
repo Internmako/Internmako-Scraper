@@ -69,7 +69,7 @@ PRD: F5 kanal (2), §21.1 · Selesai kalau: ketiga konektor jalan dengan fixture
 - [x] A7.1 `docs(sources): survey ats used by indonesian companies` — di `sources/SOURCES.md`, catat perusahaan/startup Indonesia yang memakai Ashby, Workable, SmartRecruiters, atau ATS publik lain, beserta URL papannya dan hasil cek `robots.txt`.
 - [x] A7.2 `feat(connectors): add ashby job board connector` — API papan publik Ashby, tes dengan fixture JSON.
 - [x] A7.3 `feat(connectors): add workable job board connector` — sama untuk Workable.
-- [ ] A7.4 `feat(connectors): add smartrecruiters job board connector` — sama untuk SmartRecruiters.
+- [x] A7.4 `feat(connectors): add smartrecruiters job board connector` — sama untuk SmartRecruiters.
 - [ ] A7.5 `feat(connectors): filter internship postings` — hanya posisi magang/intern/trainee (judul + jenis kerja), dengan tes kasus positif dan negatif dalam bahasa Indonesia dan Inggris.
 - [ ] A7.6 `data(sources): register ats boards` — papan nyata hasil A7.1 masuk `sources/sources.json` sebagai `rss_api`.
 
