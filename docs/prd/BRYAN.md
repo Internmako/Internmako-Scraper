@@ -46,7 +46,7 @@ PRD: F5.2, F4 · Selesai kalau: akurasi ≥ 95% per field pada contoh berlabel.
 
 PRD: F5 kanal (2), §21.1 · Selesai kalau: konektor jalan dengan fixture offline, cek robots, jeda 5 detik, hasil lolos validator.
 
-- [ ] A4.1 `feat(ingestion): add robots.txt guard` — fungsi yang menolak URL kalau `robots.txt` melarang, dengan tes fixture.
+- [x] A4.1 `feat(ingestion): add robots.txt guard` — fungsi yang menolak URL kalau `robots.txt` melarang, dengan tes fixture.
 - [ ] A4.2 `feat(ingestion): add polite http client` — jeda ≥ 5 detik per domain, `USER_AGENT` resmi, timeout, menolak domain terlarang.
 - [ ] A4.3 `feat(ingestion): add greenhouse board connector` — ambil dari API papan publik Greenhouse, tes memakai fixture JSON.
 - [ ] A4.4 `feat(ingestion): add lever board connector` — sama untuk Lever.

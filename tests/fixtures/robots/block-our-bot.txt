@@ -1,0 +1,5 @@
+User-agent: InternMakoLinkChecker
+Disallow: /
+
+User-agent: *
+Allow: /
