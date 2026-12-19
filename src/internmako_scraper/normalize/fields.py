@@ -12,3 +12,34 @@ def normalize_region(text: str | None, table: NormalizationTable | None = None) 
     "Jakarta atau Singapura" jadi `indonesia_other`. Tanpa petunjuk -> default tabel.
     """
     return (table or default_table())["region"].normalize(text)
+
+
+def normalize_mode(text: str | None, table: NormalizationTable | None = None) -> str:
+    """Teks mode kerja bebas -> `onsite` / `hybrid` / `remote`.
+
+    Hybrid dicek dulu (mis. "WFO/WFH"), lalu remote, lalu onsite. Tanpa petunjuk -> default
+    tabel (`onsite`, karena papan lowongan biasanya hanya menandai yang remote/hybrid).
+    """
+    return (table or default_table())["mode"].normalize(text)
+
+
+def normalize_track(
+    title: str | None,
+    org_type: str | None = None,
+    org_name: str | None = None,
+    table: NormalizationTable | None = None,
+) -> str:
+    """Judul + tipe organisasi -> `corporate` / `research` / `government`.
+
+    Urutan: kata riset di judul menang ("Asisten Riset di Bank X" -> research), lalu
+    `org.type` (`research_lab`/`university` -> research, `government`/`bumn` -> government),
+    lalu kata pemerintah di judul (atau di nama organisasi kalau `org_type` tidak diketahui).
+    """
+    t = table or default_table()
+    field = t["track"]
+    if field.classify(title) == "research":
+        return "research"
+    if org_type in t.track_by_org_type:
+        return t.track_by_org_type[org_type]
+    text = title if org_type else " ".join(x for x in (title, org_name) if x)
+    return field.normalize(text)

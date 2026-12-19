@@ -268,14 +268,173 @@
     "default": "indonesia_other"
   },
   "mode": {
-    "order": [],
-    "rules": {},
+    "order": [
+      "hybrid",
+      "remote",
+      "onsite"
+    ],
+    "rules": {
+      "hybrid": {
+        "keywords": [
+          "hybrid",
+          "hibrida",
+          "hybrid remote",
+          "wfo wfh",
+          "wfh wfo",
+          "wfo dan wfh",
+          "wfh dan wfo",
+          "fleksibel",
+          "flexible",
+          "flexible working",
+          "partly remote",
+          "sebagian remote",
+          "online offline",
+          "offline online",
+          "daring luring",
+          "luring daring",
+          "blended"
+        ]
+      },
+      "remote": {
+        "keywords": [
+          "remote",
+          "fully remote",
+          "full remote",
+          "wfh",
+          "work from home",
+          "wfa",
+          "work from anywhere",
+          "dari rumah",
+          "dari mana saja",
+          "daring",
+          "online",
+          "jarak jauh",
+          "telecommute",
+          "telecommuting",
+          "virtual",
+          "distributed",
+          "anywhere"
+        ],
+        "exclude": [
+          "no remote",
+          "not remote",
+          "non remote",
+          "tidak remote",
+          "bukan remote",
+          "remote not available"
+        ]
+      },
+      "onsite": {
+        "keywords": [
+          "onsite",
+          "on site",
+          "wfo",
+          "work from office",
+          "in office",
+          "in person",
+          "di kantor",
+          "luring",
+          "offline",
+          "tatap muka",
+          "kantor",
+          "office"
+        ]
+      }
+    },
     "default": "onsite"
   },
   "track": {
-    "order": [],
-    "rules": {},
-    "orgTypes": {},
+    "order": [
+      "research",
+      "government"
+    ],
+    "rules": {
+      "research": {
+        "keywords": [
+          "research",
+          "researcher",
+          "research assistant",
+          "research intern",
+          "summer research",
+          "riset",
+          "asisten riset",
+          "peneliti",
+          "asisten peneliti",
+          "penelitian",
+          "laboratorium",
+          "laboratory",
+          "lab",
+          "asisten laboratorium",
+          "brin",
+          "lipi",
+          "reu"
+        ],
+        "exclude": [
+          "market research",
+          "user research",
+          "ux research",
+          "design research",
+          "riset pasar",
+          "riset pengguna",
+          "research and development",
+          "r d",
+          "equity research",
+          "research operations"
+        ]
+      },
+      "government": {
+        "keywords": [
+          "government",
+          "public sector",
+          "ministry",
+          "pemerintah",
+          "pemerintahan",
+          "kementerian",
+          "kementrian",
+          "kemenkeu",
+          "kominfo",
+          "komdigi",
+          "kemenaker",
+          "kemendikbud",
+          "kemendikbudristek",
+          "kemdiktisaintek",
+          "bappenas",
+          "bappeda",
+          "dinas",
+          "badan",
+          "balai",
+          "pemkot",
+          "pemkab",
+          "pemprov",
+          "kanwil",
+          "kantor wilayah",
+          "sekretariat",
+          "dprd",
+          "ojk",
+          "otoritas jasa keuangan",
+          "bank indonesia",
+          "bps",
+          "bpk",
+          "bpjs",
+          "kpk",
+          "kejaksaan",
+          "pengadilan",
+          "mahkamah",
+          "rsud",
+          "puskesmas",
+          "bumn",
+          "magang bumn",
+          "pns",
+          "asn"
+        ]
+      }
+    },
+    "orgTypes": {
+      "research_lab": "research",
+      "university": "research",
+      "government": "government",
+      "bumn": "government"
+    },
     "default": "corporate"
   },
   "pay": {
