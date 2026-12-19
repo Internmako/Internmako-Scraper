@@ -19,3 +19,6 @@ dist/
 # hasil pip install -e .
 *.egg-info/
 build/
+
+# hasil --dry-run konektor (lokal, jangan di-commit)
+out/

@@ -43,6 +43,16 @@ python scripts/validate_outputs.py
 pytest -q
 ```
 
+## Menjalankan konektor (dry-run)
+
+```bash
+python -m internmako_scraper.run --dry-run                              # semua sumber rss_api
+python -m internmako_scraper.run --dry-run --source greenhouse-xendit   # satu sumber
+```
+
+Konektor (Greenhouse, Lever) hanya membaca sumber `rss_api` dengan `robotsAllowed: true`, lewat klien yang cek `robots.txt`, jeda ≥ 5 detik per domain, dan berhenti setelah 3 kegagalan beruntun.
+Hasil ditulis ke `out/dry-run-YYYY-MM-DD.json` (tidak di-commit) sebagai lowongan `draft`; tidak ada yang ditulis ke database.
+
 ## Aturan scraping (tidak bisa ditawar)
 
 - **Tidak pernah** scraping LinkedIn, Instagram, Jobstreet, atau situs yang butuh login, punya CAPTCHA, atau anti-bot.
