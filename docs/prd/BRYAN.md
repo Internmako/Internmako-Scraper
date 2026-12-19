@@ -101,7 +101,7 @@ Satu branch untuk seluruh A3 (`bryan/vacancies`), satu commit per batch. Buka PR
 Setiap lowongan harus **nyata dan masih buka**: halaman resminya sudah dibuka dan dicek (oleh orang, atau lewat konektor/adaptor yang patuh `robots.txt`), `sourceUrl` dan `applicationUrl` mengarah ke halaman resmi pemberi kerja, dan `lastVerifiedAt` diisi tanggal pengecekan. **Dilarang** mengarang lowongan, organisasi, tanggal, atau tautan. Kalau satu field tidak tertulis di sumbernya, isi `null`/`unknown`, jangan ditebak. Hasil konektor A4/A7/A8 boleh dipakai sebagai bahan, tetap dicek per lowongan.
 
 - [x] A3.1 `data(curated): add vacancies batch 01` — 30 lowongan di `curated/vacancies-batch-01.json`.
-- [ ] A3.2 `data(curated): add vacancies batch 02` — 30 lowongan, utamakan rumpun non-IT.
+- [x] A3.2 `data(curated): add vacancies batch 02` — 30 lowongan, utamakan rumpun non-IT.
 - [ ] A3.3 `data(curated): add vacancies batch 03` — 30 lowongan, termasuk ≥ 10 jalur riset.
 - [ ] A3.4 `data(curated): add vacancies batch 04` — 30 lowongan, termasuk ≥ 10 jalur pemerintah/BUMN.
 - [ ] A3.5 `data(curated): add vacancies batch 05` — 30 lowongan, isi rumpun yang masih kurang.
