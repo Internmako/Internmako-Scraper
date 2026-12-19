@@ -59,7 +59,7 @@ PRD: F5.4, §21.2 · Selesai kalau: frasa ID & EN tercakup, kasus Google Forms t
 
 - [x] A5.1 `data(config): add closed phrases list` — `config/closed-phrases.json`, bahasa Indonesia & Inggris.
 - [x] A5.2 `feat(linkcheck): detect closed vacancy pages` — fungsi yang membaca status HTTP + isi halaman → `open` / `uncertain` / `closed`.
-- [ ] A5.3 `test(linkcheck): cover google forms and 404 cases` — termasuk "is no longer accepting responses", 404/410, 403/5xx.
+- [x] A5.3 `test(linkcheck): cover google forms and 404 cases` — termasuk "is no longer accepting responses", 404/410, 403/5xx.
 - [ ] A5.4 `feat(linkcheck): require two consecutive closed checks` — baru `closed` setelah 2 pemeriksaan beruntun (PRD F5.4).
 
 ## A7 — Konektor Ashby, Workable & SmartRecruiters · branch `bryan/connector-ats`
