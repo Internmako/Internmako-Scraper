@@ -75,10 +75,12 @@ def test_dry_run_writes_local_json(tmp_path, make_client, capsys):
     )
     assert code == 0
     items = json.loads(out.read_text(encoding="utf-8"))
-    assert len(items) == 6
+    # Fixture berisi 6 posting; 2 bukan magang (Senior Product Manager, Engineering Manager).
+    assert len(items) == 4
     assert all(v["status"] == "draft" for v in items)
+    assert all("Manager" not in v["title"] for v in items)
     assert not any("dilarang" in c["url"] or "x.example" in c["url"] for c in session.calls)
-    assert "6 lowongan draft" in capsys.readouterr().out
+    assert "4 lowongan magang draft (dari 6 posting" in capsys.readouterr().out
 
 
 def test_single_source_and_errors_do_not_stop_run(tmp_path, make_client):

@@ -3,6 +3,7 @@
     python -m internmako_scraper.run --dry-run
     python -m internmako_scraper.run --dry-run --source greenhouse-xendit --out out/xendit.json
 
+Hanya posisi magang/intern/trainee yang disimpan (`connectors.filters`).
 Hanya mode `--dry-run` yang tersedia: hasil ditulis ke file JSON lokal (default
 `out/dry-run-YYYY-MM-DD.json`), tidak pernah ke database. Semua lowongan berstatus `draft`.
 Setiap request lewat `PoliteClient` (robots.txt, jeda >= 5 detik per domain, User-Agent resmi).
@@ -23,6 +24,7 @@ import requests
 from internmako_scraper import is_blocked_host
 from internmako_scraper.connectors import connector_for
 from internmako_scraper.connectors.base import RawPosting
+from internmako_scraper.connectors.filters import internships_only
 from internmako_scraper.ingestion.http import BlockedHostError, PoliteClient, TooManyFailures
 from internmako_scraper.ingestion.mapping import postings_to_vacancies
 from internmako_scraper.ingestion.robots import RobotsDisallowed
@@ -88,12 +90,16 @@ def main(argv: list[str] | None = None, client: PoliteClient | None = None) -> i
 
     today = date.today().isoformat()
     postings, errors = collect(chosen, client or PoliteClient())
-    vacancies = postings_to_vacancies(postings, {s["id"]: s for s in chosen}, today)
+    interns = internships_only(postings)
+    vacancies = postings_to_vacancies(interns, {s["id"]: s for s in chosen}, today)
 
     out = args.out or DEFAULT_OUT_DIR / f"dry-run-{today}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(vacancies, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"{len(vacancies)} lowongan draft dari {len(chosen)} sumber -> {out}")
+    print(
+        f"{len(vacancies)} lowongan magang draft (dari {len(postings)} posting, "
+        f"{len(chosen)} sumber) -> {out}"
+    )
     for e in errors:
         print(f"  error: {e}")
     return 0

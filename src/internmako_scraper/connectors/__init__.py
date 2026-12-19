@@ -6,12 +6,15 @@ from collections.abc import Callable
 from types import ModuleType
 from urllib.parse import urlsplit
 
-from internmako_scraper.connectors import greenhouse, lever
+from internmako_scraper.connectors import ashby, greenhouse, lever, smartrecruiters, workable
 
 # host baseUrl -> modul konektor (punya fetch(client, source) -> list[RawPosting])
 CONNECTORS: dict[str, ModuleType] = {
     **{h: greenhouse for h in greenhouse.BOARD_HOSTS},
     **{h: lever for h in lever.API_HOSTS},
+    **{h: ashby for h in ashby.BOARD_HOSTS},
+    **{h: workable for h in workable.BOARD_HOSTS},
+    **{h: smartrecruiters for h in smartrecruiters.BOARD_HOSTS},
 }
 
 

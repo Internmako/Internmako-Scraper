@@ -1,0 +1,70 @@
+{
+  "offset": 0,
+  "limit": 100,
+  "totalFound": 3,
+  "content": [
+    {
+      "id": "744000099990001",
+      "name": "Communications Intern",
+      "uuid": "0b1c-0001",
+      "refNumber": "REF1",
+      "company": {
+        "identifier": "ContohNGO",
+        "name": "Contoh NGO"
+      },
+      "releasedDate": "2026-12-03T08:15:00.000Z",
+      "location": {
+        "city": "Jakarta",
+        "region": "Jakarta",
+        "country": "id",
+        "remote": false,
+        "hybrid": true
+      },
+      "industry": {
+        "id": "non_profit",
+        "label": "Non-profit Organization Management"
+      },
+      "department": {
+        "id": "1",
+        "label": "Communications"
+      },
+      "function": {
+        "id": "marketing",
+        "label": "Marketing"
+      },
+      "typeOfEmployment": {
+        "id": "intern",
+        "label": "Internship"
+      },
+      "experienceLevel": {
+        "id": "internship",
+        "label": "Internship"
+      },
+      "ref": "https://api.smartrecruiters.com/v1/companies/ContohNGO/postings/744000099990001"
+    },
+    {
+      "id": "744000099990002",
+      "name": "Sustainability Analyst",
+      "company": {
+        "identifier": "ContohNGO",
+        "name": "Contoh NGO"
+      },
+      "releasedDate": "2026-11-10T08:15:00.000Z",
+      "location": {
+        "city": "Kuala Lumpur",
+        "country": "my",
+        "remote": true
+      },
+      "typeOfEmployment": {
+        "label": "Full-time"
+      },
+      "department": {
+        "label": "Programs"
+      }
+    },
+    {
+      "id": "",
+      "name": "Rusak"
+    }
+  ]
+}
