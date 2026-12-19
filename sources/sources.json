@@ -973,5 +973,105 @@
       "international"
     ],
     "notes": "Agregator: tiap lowongan diverifikasi ke halaman resmi pemberi kerja dan memakai link lamaran resmi bila ada. ToS belum ditinjau, jadi jangan diotomatiskan. Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+  },
+  {
+    "id": "workable-ajaib",
+    "name": "Ajaib (Workable)",
+    "baseUrl": "https://apply.workable.com/ajaib/",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "orgType": "startup",
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://apply.workable.com/api/v1/widget/accounts/ajaib. Papan aktif saat dicek 2026-12-19 (survei A7.1)."
+  },
+  {
+    "id": "workable-intrepid-asia",
+    "name": "Intrepid Asia (Workable)",
+    "baseUrl": "https://apply.workable.com/intrepid-asia/",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "orgType": "startup",
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://apply.workable.com/api/v1/widget/accounts/intrepid-asia. Papan aktif saat dicek 2026-12-19 (survei A7.1)."
+  },
+  {
+    "id": "workable-midplaza",
+    "name": "Midplaza Holding (Workable)",
+    "baseUrl": "https://apply.workable.com/midplaza/",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "orgType": "corporate",
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Pakai endpoint JSON publik https://apply.workable.com/api/v1/widget/accounts/midplaza. Papan aktif saat dicek 2026-12-19 (survei A7.1)."
+  },
+  {
+    "id": "lever-gotogroup",
+    "name": "GoTo Group (Lever)",
+    "baseUrl": "https://jobs.lever.co/GoToGroup",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "orgType": "corporate",
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://api.lever.co/v0/postings/GoToGroup?mode=json. Papan aktif saat dicek 2026-12-19 (survei A7.1)."
+  },
+  {
+    "id": "greenhouse-dkatalis",
+    "name": "DKatalis (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/dkatalislabs",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "orgType": "startup",
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other",
+      "international"
+    ],
+    "notes": "Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/dkatalislabs/jobs. Papan aktif saat dicek 2026-12-19 (survei A7.1)."
+  },
+  {
+    "id": "greenhouse-dkjago-internship",
+    "name": "DKatalis & Bank Jago (Greenhouse)",
+    "baseUrl": "https://boards.greenhouse.io/dkjagointernship",
+    "sourceType": "rss_api",
+    "robotsAllowed": true,
+    "orgType": "startup",
+    "crawlIntervalHours": 72,
+    "tracks": [
+      "corporate"
+    ],
+    "regions": [
+      "indonesia_other"
+    ],
+    "notes": "Papan khusus magang; kosong saat dicek 2026-12-19, pernah memuat Data/Tech Internship. Pakai endpoint JSON publik https://boards-api.greenhouse.io/v1/boards/dkjagointernship/jobs."
   }
 ]

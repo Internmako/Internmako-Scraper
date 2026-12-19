@@ -71,7 +71,7 @@ PRD: F5 kanal (2), §21.1 · Selesai kalau: ketiga konektor jalan dengan fixture
 - [x] A7.3 `feat(connectors): add workable job board connector` — sama untuk Workable.
 - [x] A7.4 `feat(connectors): add smartrecruiters job board connector` — sama untuk SmartRecruiters.
 - [x] A7.5 `feat(connectors): filter internship postings` — hanya posisi magang/intern/trainee (judul + jenis kerja), dengan tes kasus positif dan negatif dalam bahasa Indonesia dan Inggris.
-- [ ] A7.6 `data(sources): register ats boards` — papan nyata hasil A7.1 masuk `sources/sources.json` sebagai `rss_api`.
+- [x] A7.6 `data(sources): register ats boards` — papan nyata hasil A7.1 masuk `sources/sources.json` sebagai `rss_api`.
 
 ## A8 — Adaptor JobPosting JSON-LD · branch `bryan/jsonld-adapter`
 

@@ -99,6 +99,19 @@ Catatan per sumber di `sources.json`: isi `robots.txt` yang relevan, ToS, dan al
 | `greenhouse-cloudflare` | Cloudflare (Greenhouse) | https://boards.greenhouse.io/cloudflare | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
 | `greenhouse-gitlab` | GitLab (Greenhouse) | https://boards.greenhouse.io/gitlab | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-10 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login |
 
+## Papan ATS perusahaan Indonesia (A7)
+
+Hasil survei A7.1. Konektor: Workable (`connectors/workable.py`), Lever, Greenhouse.
+
+| id | Nama | URL | Tipe | robots.txt | ToS | Alasan boleh dipakai |
+|---|---|---|---|---|---|---|
+| `workable-ajaib` | Ajaib (Workable) | https://apply.workable.com/ajaib/ | `rss_api` | `apply.workable.com`: `User-agent: *` · `Disallow:` (kosong) · cek 2026-12-19 · **diizinkan** | belum ditinjau | API widget publik Workable, tanpa login; fintech Indonesia (Jakarta) |
+| `workable-intrepid-asia` | Intrepid Asia (Workable) | https://apply.workable.com/intrepid-asia/ | `rss_api` | `apply.workable.com`: `User-agent: *` · `Disallow:` (kosong) · cek 2026-12-19 · **diizinkan** | belum ditinjau | API widget publik Workable, tanpa login; ada magang berbayar di Jakarta |
+| `workable-midplaza` | Midplaza Holding (Workable) | https://apply.workable.com/midplaza/ | `rss_api` | `apply.workable.com`: `User-agent: *` · `Disallow:` (kosong) · cek 2026-12-19 · **diizinkan** | belum ditinjau | API widget publik Workable, tanpa login; korporat Jakarta & Bali |
+| `lever-gotogroup` | GoTo Group (Lever) | https://jobs.lever.co/GoToGroup | `rss_api` | `api.lever.co`: `User-agent: *` · `Allow: /` · cek 2026-12-19 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Lever, tanpa login; Jakarta & Surabaya |
+| `greenhouse-dkatalis` | DKatalis (Greenhouse) | https://boards.greenhouse.io/dkatalislabs | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-19 · **diizinkan** | belum ditinjau | API papan lowongan publik resmi Greenhouse, tanpa login; Jakarta |
+| `greenhouse-dkjago-internship` | DKatalis & Bank Jago (Greenhouse) | https://boards.greenhouse.io/dkjagointernship | `rss_api` | `boards-api.greenhouse.io`: `User-agent: *` · `Disallow: /embed/` saja · cek 2026-12-19 · **diizinkan** | belum ditinjau | API papan publik Greenhouse khusus magang; kosong saat dicek, dipantau untuk periode berikutnya |
+
 ## Portal lowongan publik
 
 Portal agregator hanya dipakai sebagai **petunjuk** lowongan. Setiap lowongan dari sini dicocokkan ke halaman resmi pemberi kerja, dan `applicationUrl` diisi dengan link lamaran resmi bila ada.
@@ -150,7 +163,7 @@ Konektor Ashby dan SmartRecruiters tetap dibuat (dites dengan fixture), tapi `Po
 
 ## Keputusan robots.txt
 
-Semua 63 sumber dicek pada **2026-12-10**. Setiap domain dicek sekali dengan `USER_AGENT` resmi, dengan jeda ≥ 5 detik per domain dan berhenti setelah 3 kali gagal beruntun. Halaman hanya dibuka kalau `robots.txt` mengizinkan.
+63 sumber awal dicek pada **2026-12-10**; 6 papan ATS (A7) dicek pada **2026-12-19**. Setiap domain dicek sekali dengan `USER_AGENT` resmi, dengan jeda ≥ 5 detik per domain dan berhenti setelah 3 kali gagal beruntun. Halaman hanya dibuka kalau `robots.txt` mengizinkan.
 
 Cara membaca hasilnya:
 
@@ -166,10 +179,10 @@ Ringkasan:
 
 | | Jumlah |
 |---|---|
-| Total sumber | 63 |
-| `robotsAllowed: true` | 52 |
+| Total sumber | 69 |
+| `robotsAllowed: true` | 58 |
 | `robotsAllowed: false` | 11: `pln`, `pelindo`, `sig-semen-indonesia`, `bni`, `astra`, `cifor-icraf`, `cern-summer-student`, `bank-indonesia`, `kemdiktisaintek-magang-berdampak`, `prosple-id`, `un-careers` |
-| `rss_api` (Greenhouse/Lever) | 13 |
+| `rss_api` (Greenhouse/Lever/Workable) | 19 |
 | `manual_curated` | 50 |
 | `html_scraper` | 0 |
 
@@ -177,7 +190,7 @@ Ringkasan:
 - Sumber halaman yang diizinkan `robots.txt` untuk sementara juga `manual_curated`. Sumber itu bisa dinaikkan ke `html_scraper` lewat PR terpisah, setelah struktur halamannya dicek (lowongan ada di HTML statis, bukan dimuat JavaScript).
 - Empat sumber diizinkan `robots.txt` tapi memakai CAPTCHA/anti-bot: `bank-sulselbar`, `smeru`, `pemkot-makassar`, `indeed-id`. Keempatnya **tidak boleh** diambil otomatis, walaupun `robotsAllowed: true`.
 - Portal agregator (bagian "Portal lowongan publik") belum ditinjau ToS-nya, jadi semuanya hanya kurasi manual.
-- Sebaran: jalur `corporate` 37, `research` 13, `government` 13. Region `makassar` 16, `indonesia_other` 39, `international` 25.
+- Sebaran: jalur `corporate` 43, `research` 13, `government` 13. Region `makassar` 16, `indonesia_other` 45, `international` 29. (Diperbarui 2026-12-19 setelah 6 papan ATS A7 ditambahkan.)
 
 ## Sumber yang ditolak
 
