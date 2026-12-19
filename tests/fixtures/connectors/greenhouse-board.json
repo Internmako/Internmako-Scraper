@@ -1,0 +1,86 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://boards.greenhouse.io/contohstartup/jobs/4001001",
+      "data_compliance": [],
+      "internal_job_id": 3001,
+      "location": {
+        "name": "Jakarta, Indonesia"
+      },
+      "metadata": null,
+      "id": 4001001,
+      "updated_at": "2026-12-05T09:12:44-05:00",
+      "requisition_id": "REQ-1",
+      "title": "Data Analyst Intern",
+      "company_name": "Contoh Startup",
+      "first_published": "2026-12-01T08:00:00-05:00",
+      "content": "&lt;p&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Bantu tim data membangun dashboard dan analisis eksperimen produk pembayaran.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;SQL dan Python&lt;/li&gt;&lt;li&gt;Mahasiswa tingkat akhir&lt;/li&gt;&lt;/ul&gt;",
+      "departments": [
+        {
+          "id": 11,
+          "name": "Data",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "offices": [
+        {
+          "id": 21,
+          "name": "Jakarta",
+          "location": "Jakarta, Indonesia",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ]
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/contohstartup/jobs/4001002",
+      "internal_job_id": 3002,
+      "location": {
+        "name": "Remote - Indonesia"
+      },
+      "metadata": null,
+      "id": 4001002,
+      "updated_at": "2026-12-03T10:00:00-05:00",
+      "requisition_id": "REQ-2",
+      "title": "Software Engineer Intern (Backend)",
+      "content": "&lt;p&gt;Membangun layanan API.&lt;/p&gt;",
+      "departments": [
+        {
+          "id": 12,
+          "name": "Engineering",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "offices": []
+    },
+    {
+      "absolute_url": "https://boards.greenhouse.io/contohstartup/jobs/4001003",
+      "internal_job_id": 3003,
+      "location": {
+        "name": "Singapore"
+      },
+      "metadata": null,
+      "id": 4001003,
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "requisition_id": "REQ-3",
+      "title": "Senior Product Manager",
+      "content": "&lt;p&gt;Lead product.&lt;/p&gt;",
+      "departments": [],
+      "offices": []
+    },
+    {
+      "absolute_url": "",
+      "id": 4001004,
+      "title": "Rusak tanpa URL",
+      "location": {
+        "name": "Jakarta"
+      },
+      "updated_at": "2026-11-20T10:00:00-05:00"
+    }
+  ],
+  "meta": {
+    "total": 4
+  }
+}
