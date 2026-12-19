@@ -51,7 +51,7 @@ python -m internmako_scraper.run --dry-run --source greenhouse-xendit   # satu s
 ```
 
 Konektor (Greenhouse, Lever, Workable, Ashby, SmartRecruiters) hanya membaca sumber `rss_api` dengan `robotsAllowed: true`, lewat klien yang cek `robots.txt`, jeda ≥ 5 detik per domain, dan berhenti setelah 3 kegagalan beruntun.
-Sumber `html_scraper` dibaca lewat adaptor JobPosting JSON-LD, dan dilewati kalau halamannya 401/403 atau berisi formulir login/CAPTCHA. Hanya posisi magang/intern/trainee yang disimpan. Hasil ditulis ke `out/dry-run-YYYY-MM-DD.json` (tidak di-commit) sebagai lowongan `draft`; tidak ada yang ditulis ke database. Posting yang lokasinya tidak dikenali ditahan di `out/<nama>-unresolved.json`.
+Sumber `html_scraper` dibaca lewat adaptor JobPosting JSON-LD, dan dilewati kalau halamannya 401/403 atau berisi formulir login/CAPTCHA. Hanya posisi magang/intern/trainee yang disimpan, dan hanya yang berlokasi di Indonesia atau remote dan terbuka untuk pelamar Indonesia (luar negeri onsite/hybrid dibuang; remote dibuang kalau lokasi atau deskripsi lengkapnya membatasi ke negara lain dan tidak menyebut Indonesia/Asia Tenggara/APAC). Jumlah yang dibuang per alasan dicetak dan ditulis ke `out/<nama>-dropped.json`. Hasil ditulis ke `out/dry-run-YYYY-MM-DD.json` (tidak di-commit) sebagai lowongan `draft`; tidak ada yang ditulis ke database. Posting yang lokasinya tidak dikenali (termasuk remote tanpa negara, mis. "Remote - APAC") ditahan di `out/<nama>-unresolved.json`.
 
 ## Aturan scraping (tidak bisa ditawar)
 

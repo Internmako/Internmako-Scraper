@@ -80,7 +80,11 @@ def test_dry_run_writes_local_json(tmp_path, make_client, capsys):
     assert all(v["status"] == "draft" for v in items)
     assert all("Manager" not in v["title"] for v in items)
     assert not any("dilarang" in c["url"] or "x.example" in c["url"] for c in session.calls)
-    assert "4 lowongan magang draft (dari 6 posting" in capsys.readouterr().out
+    printed = capsys.readouterr().out
+    assert "4 lowongan magang draft (dari 6 posting" in printed
+    assert "bukan_magang=2" in printed
+    report = json.loads((out.parent / "hasil-dropped.json").read_text(encoding="utf-8"))
+    assert report["counts"] == {"bukan_magang": 2} and report["postings"] == []
 
 
 def test_single_source_and_errors_do_not_stop_run(tmp_path, make_client):
