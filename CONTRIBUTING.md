@@ -16,7 +16,7 @@ Tujuannya: beberapa orang bisa bekerja bersamaan **tanpa conflict** dan tanpa me
 - Satu tugas = satu issue = satu branch = satu PR (boleh dipecah jadi beberapa PR kecil). PR kecil lebih cepat di-review.
 - Pesan commit pakai format `jenis(area): ringkasan` dalam bahasa Inggris huruf kecil:
   - jenis: `feat`, `fix`, `data`, `test`, `docs`, `refactor`, `chore`
-  - area: `ingestion`, `sources`, `curated`, `linkcheck`
+  - area: `sources`, `config`, `normalize`, `curated`, `ingestion`, `connectors`, `linkcheck`, `metrics`
   - contoh: `feat(ingestion): add greenhouse board connector`, `data(curated): add vacancies batch 01`
 
 ## Sinkron dengan main

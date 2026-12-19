@@ -113,3 +113,13 @@ def test_bad_source_tracks_and_interval_are_rejected(tmp_path, monkeypatch):
 def test_object_wrapper_is_rejected(tmp_path, monkeypatch):
     errors = run_sources(tmp_path, monkeypatch, {"version": 1, "sources": [GOOD_SOURCE]})
     assert any("harus array" in e for e in errors)
+
+
+def test_blocked_hosts_cover_subdomains():
+    from internmako_scraper import is_blocked_host
+
+    for host in ["id.jobstreet.com", "www.linkedin.com", "lnkd.in", "WWW.INSTAGRAM.COM"]:
+        assert is_blocked_host(host), host
+    for host in ["boards.greenhouse.io", "jobs.lever.co", "notlinkedin.com"]:
+        assert not is_blocked_host(host), host
+    assert vo.blocked("https://id.jobstreet.com/id/job/123")

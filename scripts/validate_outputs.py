@@ -22,7 +22,7 @@ APP_COMPUTED = ("fingerprint", "searchTokens", "createdAt", "updatedAt")
 SOURCE_TYPES = {"manual_curated", "rss_api", "html_scraper", "partner_submission"}
 TRACKS = {"corporate", "research", "government"}
 REGIONS = {"makassar", "indonesia_other", "international"}
-BLOCKED_HOSTS = ("linkedin.com", "instagram.com", "jobstreet.co.id")
+BLOCKED_HOSTS = ("linkedin.com", "lnkd.in", "instagram.com", "jobstreet.co.id", "jobstreet.com")
 PY_ONLY_REGEX = [r"\(\?P<", r"\(\?P=", r"\\A", r"\\Z", r"\(\?>", r"[*+?}]\+", r"\(\?#"]
 
 
