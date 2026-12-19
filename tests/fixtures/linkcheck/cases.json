@@ -1,0 +1,127 @@
+[
+  {
+    "file": "gforms-closed-en.html",
+    "status": 200,
+    "expected": "closed"
+  },
+  {
+    "file": "gforms-closed-id.html",
+    "status": 200,
+    "expected": "closed"
+  },
+  {
+    "file": "greenhouse-closed.html",
+    "status": 200,
+    "expected": "closed"
+  },
+  {
+    "file": "lever-closed.html",
+    "status": 200,
+    "expected": "closed"
+  },
+  {
+    "file": "workable-closed.html",
+    "status": 200,
+    "expected": "closed"
+  },
+  {
+    "file": "karier-bumn-closed.html",
+    "status": 200,
+    "expected": "closed"
+  },
+  {
+    "file": "kampus-kuota.html",
+    "status": 200,
+    "expected": "closed"
+  },
+  {
+    "file": "dinas-berakhir.html",
+    "status": 200,
+    "expected": "closed"
+  },
+  {
+    "file": "startup-filled.html",
+    "status": 200,
+    "expected": "closed"
+  },
+  {
+    "file": "en-applications-closed.html",
+    "status": 200,
+    "expected": "closed"
+  },
+  {
+    "file": "id-lowongan-tidak-tersedia.html",
+    "status": 200,
+    "expected": "closed"
+  },
+  {
+    "file": "gone-404.html",
+    "status": 404,
+    "expected": "closed"
+  },
+  {
+    "file": "gone-410.html",
+    "status": 410,
+    "expected": "closed"
+  },
+  {
+    "file": "open-greenhouse.html",
+    "status": 200,
+    "expected": "open"
+  },
+  {
+    "file": "open-lever.html",
+    "status": 200,
+    "expected": "open"
+  },
+  {
+    "file": "open-gforms.html",
+    "status": 200,
+    "expected": "open"
+  },
+  {
+    "file": "open-deadline-id.html",
+    "status": 200,
+    "expected": "open"
+  },
+  {
+    "file": "open-deadline-en.html",
+    "status": 200,
+    "expected": "open"
+  },
+  {
+    "file": "open-mentions-other-closed.html",
+    "status": 200,
+    "expected": "open"
+  },
+  {
+    "file": "open-script-phrase.html",
+    "status": 200,
+    "expected": "open"
+  },
+  {
+    "file": "open-kampus.html",
+    "status": 200,
+    "expected": "open"
+  },
+  {
+    "file": "login-403.html",
+    "status": 403,
+    "expected": "uncertain"
+  },
+  {
+    "file": "server-503.html",
+    "status": 503,
+    "expected": "uncertain"
+  },
+  {
+    "file": "server-500.html",
+    "status": 500,
+    "expected": "uncertain"
+  },
+  {
+    "file": "rate-429.html",
+    "status": 429,
+    "expected": "uncertain"
+  }
+]
