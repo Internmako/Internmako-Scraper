@@ -1,8 +1,10 @@
-# To-do fitur · Bryan (Konektor tambahan)
+# To-do fitur · Bryan (Data Pasokan Lowongan)
 
 **Repo:** `Internmako/Internmako-Scraper` · **Rujukan PRD utama:** `docs/PRD.md` di `Internmako-Web` (F5 kanal 2, §21)
 
-Tugas ini melengkapi konektor Greenhouse/Lever (A4) milik Aradyzah. Pakai format dan aturan yang sama dengan [`ARADYZAH.md`](ARADYZAH.md).
+A1 (registri 63 sumber) sudah diselesaikan Aradyzah; hasilnya ada di `sources/`. Sejak Des 2026, A2–A8 dikerjakan Bryan.
+
+**Urutan kerja:** A2 → A4 → A5 → A7 → A8 → A3 → A6. Konektor dibuat dulu supaya batch lowongan (A3) bisa memakai hasil `--dry-run` sebagai bahan, lalu metrik (A6) dihitung dari data yang sudah ada.
 
 ## Cara memakai daftar ini
 
@@ -14,8 +16,9 @@ Tugas ini melengkapi konektor Greenhouse/Lever (A4) milik Aradyzah. Pakai format
 
 ## Ketergantungan
 
-- **Pakai ulang, jangan duplikasi.** Penjaga `robots.txt` (A4.1), klien HTTP sopan (A4.2), dan pemetaan ke lowongan `draft` (A4.5) adalah milik A4. Kalau sudah ada di `main`, pakai itu. Kalau belum, mulai A7 setelah A4.1 dan A4.2 di-merge, atau sepakati dulu dengan Aradyzah siapa yang mengerjakannya.
-- Normalisasi teks bebas (region, mode, jalur, pembayaran) memakai hasil A2 (`config/normalization.json`). Sebelum A2 di-merge, konektor cukup menyimpan teks aslinya; jangan membuat tabel normalisasi kedua.
+- A4.5, A7, dan A8 memetakan teks bebas lewat normalisasi A2 (`config/normalization.json`). Jangan membuat tabel normalisasi kedua.
+- A7 dan A8 memakai penjaga `robots.txt` (A4.1), klien HTTP sopan (A4.2), dan pemetaan ke lowongan `draft` (A4.5). Jangan menduplikasi.
+- Skill pakai slug dari `contracts/reference/skills-v1.json` atau `contracts/reference/skills.json` (241 skill v2 dari `Internmako-ML`, rilis taksonomi Zizah). Prodi pakai `contracts/reference/study-programs.json`.
 
 ## Aturan wajib (berlaku untuk semua item)
 
@@ -27,6 +30,37 @@ Tugas ini melengkapi konektor Greenhouse/Lever (A4) milik Aradyzah. Pakai format
 - Sumber baru masuk lewat PR ke `sources/sources.json` beserta catatan di `sources/SOURCES.md`.
 
 ---
+
+## A2 — Tabel normalisasi · branch `bryan/normalization`
+
+PRD: F5.2, F4 · Selesai kalau: akurasi ≥ 95% per field pada contoh berlabel.
+
+- [ ] A2.1 `feat(normalize): add normalization table loader` — `src/internmako_scraper/normalize/` memuat `config/normalization.json` dan menolak nilai di luar enum kontrak.
+- [ ] A2.2 `data(config): add region mappings` — teks bebas lokasi → `makassar` / `indonesia_other` / `international`.
+- [ ] A2.3 `data(config): add work mode and track mappings` — → `onsite`/`hybrid`/`remote` dan `corporate`/`research`/`government`.
+- [ ] A2.4 `data(config): add pay status mappings` — "uang saku", "unpaid", "honorarium" → `paid`/`unpaid`/`unknown`.
+- [ ] A2.5 `test(normalize): add labeled normalization cases` — ≥ 100 contoh berlabel di `tests/`.
+- [ ] A2.6 `feat(normalize): report accuracy per field` — skrip mencetak akurasi tiap field; semua ≥ 95%.
+
+## A4 — Konektor papan publik · branch `bryan/connector-greenhouse-lever`
+
+PRD: F5 kanal (2), §21.1 · Selesai kalau: konektor jalan dengan fixture offline, cek robots, jeda 5 detik, hasil lolos validator.
+
+- [ ] A4.1 `feat(ingestion): add robots.txt guard` — fungsi yang menolak URL kalau `robots.txt` melarang, dengan tes fixture.
+- [ ] A4.2 `feat(ingestion): add polite http client` — jeda ≥ 5 detik per domain, `USER_AGENT` resmi, timeout, menolak domain terlarang.
+- [ ] A4.3 `feat(ingestion): add greenhouse board connector` — ambil dari API papan publik Greenhouse, tes memakai fixture JSON.
+- [ ] A4.4 `feat(ingestion): add lever board connector` — sama untuk Lever.
+- [ ] A4.5 `feat(ingestion): map connector output to vacancy drafts` — hasil dinormalisasi (A2) jadi lowongan `draft` sesuai kontrak.
+- [ ] A4.6 `feat(ingestion): add dry-run command` — `python -m internmako_scraper.run --dry-run` menulis hasil ke file JSON lokal, bukan ke database.
+
+## A5 — Frasa "sudah ditutup" · branch `bryan/closed-phrases`
+
+PRD: F5.4, §21.2 · Selesai kalau: frasa ID & EN tercakup, kasus Google Forms tertangani, tes lulus.
+
+- [ ] A5.1 `data(config): add closed phrases list` — `config/closed-phrases.json`, bahasa Indonesia & Inggris.
+- [ ] A5.2 `feat(linkcheck): detect closed vacancy pages` — fungsi yang membaca status HTTP + isi halaman → `open` / `uncertain` / `closed`.
+- [ ] A5.3 `test(linkcheck): cover google forms and 404 cases` — termasuk "is no longer accepting responses", 404/410, 403/5xx.
+- [ ] A5.4 `feat(linkcheck): require two consecutive closed checks` — baru `closed` setelah 2 pemeriksaan beruntun (PRD F5.4).
 
 ## A7 — Konektor Ashby, Workable & SmartRecruiters · branch `bryan/connector-ats`
 
@@ -48,3 +82,24 @@ PRD: F5 kanal (3), §21.1 · Selesai kalau: adaptor membaca `JobPosting` schema.
 - [ ] A8.3 `test(connectors): add jsonld fixtures from varied sites` — minimal 5 fixture HTML dengan bentuk berbeda (objek tunggal, array, `@graph`, tanggal tanpa jam, tanpa `validThrough`).
 - [ ] A8.4 `feat(connectors): skip pages disallowed by robots or behind login` — tolak kalau `robots.txt` melarang, respons 401/403, atau halaman berisi formulir login/CAPTCHA.
 - [ ] A8.5 `data(sources): promote verified career pages to jsonld` — sumber `manual_curated` yang terbukti punya `JobPosting` dan diizinkan `robots.txt` dinaikkan jadi `html_scraper`, dengan alasan di `SOURCES.md`.
+
+## A3 — Batch lowongan nyata · branch `bryan/vacancies-batch-XX`
+
+PRD: F4, F12, §25 · Selesai kalau: ≥ 150 lowongan total, tersebar di ≥ 8 rumpun jurusan, validator lulus.
+
+Setiap lowongan harus **nyata dan masih buka**: halaman resminya sudah dibuka dan dicek (oleh orang, atau lewat konektor/adaptor yang patuh `robots.txt`), `sourceUrl` dan `applicationUrl` mengarah ke halaman resmi pemberi kerja, dan `lastVerifiedAt` diisi tanggal pengecekan. **Dilarang** mengarang lowongan, organisasi, tanggal, atau tautan. Kalau satu field tidak tertulis di sumbernya, isi `null`/`unknown`, jangan ditebak. Hasil konektor A4/A7/A8 boleh dipakai sebagai bahan, tetap dicek per lowongan.
+
+- [ ] A3.1 `data(curated): add vacancies batch 01` — 30 lowongan di `curated/vacancies-batch-01.json`.
+- [ ] A3.2 `data(curated): add vacancies batch 02` — 30 lowongan, utamakan rumpun non-IT.
+- [ ] A3.3 `data(curated): add vacancies batch 03` — 30 lowongan, termasuk ≥ 10 jalur riset.
+- [ ] A3.4 `data(curated): add vacancies batch 04` — 30 lowongan, termasuk ≥ 10 jalur pemerintah/BUMN.
+- [ ] A3.5 `data(curated): add vacancies batch 05` — 30 lowongan, isi rumpun yang masih kurang.
+- [ ] A3.6 `docs(curated): add coverage summary per major cluster` — tabel jumlah lowongan per rumpun di `curated/README.md`.
+
+## A6 — Metrik kualitas pasokan · branch `bryan/supply-metrics`
+
+PRD: §25, F4 · Selesai kalau: notebook dan ringkasan menjawab keempat metrik.
+
+- [ ] A6.1 `feat(metrics): add supply quality notebook` — `notebooks/supply-quality.ipynb` (tanpa output saat commit).
+- [ ] A6.2 `docs(metrics): report active count and major coverage` — jumlah lowongan aktif dan sebaran per rumpun (target ≥ 150 dan ≥ 8 rumpun).
+- [ ] A6.3 `docs(metrics): report broken links and verification age` — persentase link rusak (target < 3%) dan median umur verifikasi (target < 4 hari).
