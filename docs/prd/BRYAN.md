@@ -79,7 +79,7 @@ PRD: F5 kanal (3), §21.1 · Selesai kalau: adaptor membaca `JobPosting` schema.
 
 - [x] A8.1 `feat(connectors): parse jobposting json-ld from html` — ambil semua `<script type="application/ld+json">` berisi `JobPosting` (termasuk di dalam `@graph` dan array), abaikan JSON rusak tanpa crash.
 - [x] A8.2 `feat(connectors): map jobposting fields to vacancy drafts` — `title`, `hiringOrganization`, `jobLocation`, `jobLocationType` (TELECOMMUTE → remote), `employmentType` (INTERN), `validThrough` → `deadline`, `datePosted` → `openedAt`, `url` → `applicationUrl`.
-- [ ] A8.3 `test(connectors): add jsonld fixtures from varied sites` — minimal 5 fixture HTML dengan bentuk berbeda (objek tunggal, array, `@graph`, tanggal tanpa jam, tanpa `validThrough`).
+- [x] A8.3 `test(connectors): add jsonld fixtures from varied sites` — minimal 5 fixture HTML dengan bentuk berbeda (objek tunggal, array, `@graph`, tanggal tanpa jam, tanpa `validThrough`).
 - [ ] A8.4 `feat(connectors): skip pages disallowed by robots or behind login` — tolak kalau `robots.txt` melarang, respons 401/403, atau halaman berisi formulir login/CAPTCHA.
 - [ ] A8.5 `data(sources): promote verified career pages to jsonld` — sumber `manual_curated` yang terbukti punya `JobPosting` dan diizinkan `robots.txt` dinaikkan jadi `html_scraper`, dengan alasan di `SOURCES.md`.
 

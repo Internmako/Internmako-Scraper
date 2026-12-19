@@ -1,0 +1,63 @@
+{
+  "single-object.html": [
+    {
+      "title": "Magang Akuntansi",
+      "region": "makassar",
+      "mode": "onsite",
+      "deadline": "2027-01-15",
+      "openedAt": "2026-12-01"
+    }
+  ],
+  "array.html": [
+    {
+      "title": "Magang Teller",
+      "region": "indonesia_other",
+      "mode": "onsite",
+      "deadline": "2027-01-31",
+      "openedAt": "2026-12-05"
+    },
+    {
+      "title": "Magang Analis Kredit",
+      "region": "makassar",
+      "mode": "onsite",
+      "deadline": "2027-01-31",
+      "openedAt": "2026-12-05"
+    }
+  ],
+  "graph.html": [
+    {
+      "title": "Research Intern - Genomics",
+      "region": "international",
+      "mode": "onsite",
+      "deadline": "2027-02-28",
+      "openedAt": "2026-11-28"
+    }
+  ],
+  "date-only.html": [
+    {
+      "title": "Magang Humas",
+      "region": "makassar",
+      "mode": "onsite",
+      "deadline": "2027-01-10",
+      "openedAt": "2026-12-10"
+    }
+  ],
+  "no-valid-through.html": [
+    {
+      "title": "Remote Content Intern",
+      "region": "indonesia_other",
+      "mode": "remote",
+      "deadline": null,
+      "openedAt": "2026-12-12"
+    }
+  ],
+  "broken-and-valid.html": [
+    {
+      "title": "Magang Operasional",
+      "region": "indonesia_other",
+      "mode": "onsite",
+      "deadline": null,
+      "openedAt": "2026-12-03"
+    }
+  ]
+}
