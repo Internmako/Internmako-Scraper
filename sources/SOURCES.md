@@ -117,6 +117,37 @@ Portal agregator hanya dipakai sebagai **petunjuk** lowongan. Setiap lowongan da
 | `un-careers` | UN Careers | https://careers.un.org/ | `manual_curated` | robots.txt dijawab 403 → dianggap melarang semua · cek 2026-12-10 · **dilarang** | belum ditinjau | Portal karier & magang resmi PBB |
 | `idealist` | Idealist | https://www.idealist.org/en/internships | `manual_curated` | `User-agent: *` melarang `/en/careers/` dan halaman login pihak ketiga; `/en/internships` diizinkan · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal magang publik organisasi nirlaba |
 
+## Survei ATS perusahaan Indonesia (A7.1)
+
+Dicek **2026-12-19**. Kandidat dicari lewat mesin pencari (kata kunci domain ATS + Jakarta/Indonesia/intern), lalu tiap papan dibuka lewat endpoint JSON publiknya memakai `PoliteClient` (`robots.txt` dicek, jeda ≥ 5 detik per domain, `USER_AGENT` resmi). Jumlah lowongan = isi papan saat dicek; "magang" = judul berisi intern/internship/magang/trainee sebagai kata utuh.
+
+### robots.txt host API ATS
+
+| ATS | Host API | robots.txt (cek 2026-12-19) | Keputusan |
+|---|---|---|---|
+| Workable | `apply.workable.com` (`/api/v1/widget/accounts/{akun}`) | `User-agent: *` · `Disallow:` (kosong) | **diizinkan** |
+| Ashby | `api.ashbyhq.com` (`/posting-api/job-board/{papan}`) | robots.txt dijawab **401** → dianggap melarang semua. Halaman `jobs.ashbyhq.com` juga `Disallow: /api/` | **dilarang** |
+| SmartRecruiters | `api.smartrecruiters.com` (`/v1/companies/{id}/postings`) | `User-agent: LinkedInBot` `Allow: /v1/companies/`; `User-agent: *` `Disallow: /` | **dilarang** |
+| Greenhouse | `boards-api.greenhouse.io` | `Disallow: /embed/` saja (lihat tabel Greenhouse & Lever) | diizinkan |
+| Lever | `api.lever.co` | `Allow: /` (lihat tabel Greenhouse & Lever) | diizinkan |
+
+Konektor Ashby dan SmartRecruiters tetap dibuat (dites dengan fixture), tapi `PoliteClient` akan menolak request-nya selama robots.txt di atas tidak berubah. Papan Ashby/SmartRecruiters hanya boleh lewat kurasi manual.
+
+### Papan yang ditemukan
+
+| Perusahaan | ATS | URL papan | Lowongan / magang saat dicek | Lokasi utama | Catatan |
+|---|---|---|---|---|---|
+| Ajaib | Workable | https://apply.workable.com/ajaib/ | 107 / 3 | Jakarta (juga Bangkok, Manila, Bengaluru) | fintech; ada magang (Business Growth, Multimedia Designer, Product Manager) |
+| Intrepid Asia | Workable | https://apply.workable.com/intrepid-asia/ | 89 / 5 | Jakarta, Kuala Lumpur, Manila, Bangkok, Ho Chi Minh City | e-commerce enabler Asia Tenggara; magang berbayar |
+| Midplaza Holding | Workable | https://apply.workable.com/midplaza/ | 10 / 0 | Jakarta Pusat, Bali | korporat; belum ada magang |
+| DVI Solution | Workable | https://apply.workable.com/dvi-solution/ | 8 / 0 | Jakarta, Manila, Singapura | tidak didaftarkan: tidak ada magang dan bukan perusahaan Indonesia |
+| Kartu Prakerja | Workable | https://apply.workable.com/kartu-prakerja/ | 0 / 0 | Jakarta Pusat | tidak didaftarkan: papan kosong saat dicek |
+| GoTo Group | Lever | https://jobs.lever.co/GoToGroup | 29 / 1 (Data Scientist Intern) | Jakarta, Surabaya, Singapura | papan `gotogroup` dengan nama ini ada (catatan A1 sebelumnya mengecek nama lain) |
+| DKatalis | Greenhouse | https://boards.greenhouse.io/dkatalislabs | 13 / 0 | Jakarta, Singapura | perusahaan teknologi di balik Bank Jago |
+| DKatalis & Jago (papan magang) | Greenhouse | https://boards.greenhouse.io/dkjagointernship | 0 / 0 | Jakarta | papan khusus magang; kosong saat dicek, pernah memuat Data/Tech Internship (terlihat di hasil pencarian) |
+| Proforest | SmartRecruiters | https://jobs.smartrecruiters.com/Proforest | tidak dibuka (API dilarang robots.txt) | Jakarta | magang komunikasi Jakarta (deadline 2026-12-07, sudah lewat, menurut hasil pencarian); hanya kandidat kurasi manual |
+| Papan Ashby perusahaan Indonesia | Ashby | — | — | — | tidak ditemukan lewat pencarian; API juga dilarang robots.txt |
+
 ## Keputusan robots.txt
 
 Semua 63 sumber dicek pada **2026-12-10**. Setiap domain dicek sekali dengan `USER_AGENT` resmi, dengan jeda ≥ 5 detik per domain dan berhenti setelah 3 kali gagal beruntun. Halaman hanya dibuka kalau `robots.txt` mengizinkan.

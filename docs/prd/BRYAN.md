@@ -66,7 +66,7 @@ PRD: F5.4, §21.2 · Selesai kalau: frasa ID & EN tercakup, kasus Google Forms t
 
 PRD: F5 kanal (2), §21.1 · Selesai kalau: ketiga konektor jalan dengan fixture offline, hasilnya lolos validator, dan minimal 5 papan nyata baru terdaftar di `sources.json`.
 
-- [ ] A7.1 `docs(sources): survey ats used by indonesian companies` — di `sources/SOURCES.md`, catat perusahaan/startup Indonesia yang memakai Ashby, Workable, SmartRecruiters, atau ATS publik lain, beserta URL papannya dan hasil cek `robots.txt`.
+- [x] A7.1 `docs(sources): survey ats used by indonesian companies` — di `sources/SOURCES.md`, catat perusahaan/startup Indonesia yang memakai Ashby, Workable, SmartRecruiters, atau ATS publik lain, beserta URL papannya dan hasil cek `robots.txt`.
 - [ ] A7.2 `feat(connectors): add ashby job board connector` — API papan publik Ashby, tes dengan fixture JSON.
 - [ ] A7.3 `feat(connectors): add workable job board connector` — sama untuk Workable.
 - [ ] A7.4 `feat(connectors): add smartrecruiters job board connector` — sama untuk SmartRecruiters.
