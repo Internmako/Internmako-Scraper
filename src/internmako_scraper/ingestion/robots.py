@@ -16,7 +16,8 @@ from urllib.robotparser import RobotFileParser
 
 from internmako_scraper import USER_AGENT
 
-# fetch(url) -> (status HTTP, isi teks). Boleh melempar exception kalau gagal.
+# fetch(url) -> (status HTTP, isi teks). Error jaringan dilempar sebagai OSError
+# (termasuk requests.RequestException); exception lain diteruskan ke pemanggil.
 RobotsFetcher = Callable[[str], tuple[int, str]]
 
 
@@ -49,7 +50,7 @@ class RobotsGuard:
         if key not in self._cache:
             try:
                 status, text = self._fetch(key)
-            except Exception:
+            except OSError:
                 self._cache[key] = False
             else:
                 if status in (404, 410):
