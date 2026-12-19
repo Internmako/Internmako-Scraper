@@ -161,6 +161,44 @@ Konektor Ashby dan SmartRecruiters tetap dibuat (dites dengan fixture), tapi `Po
 | Proforest | SmartRecruiters | https://jobs.smartrecruiters.com/Proforest | tidak dibuka (API dilarang robots.txt) | Jakarta | magang komunikasi Jakarta (deadline 2026-12-07, sudah lewat, menurut hasil pencarian); hanya kandidat kurasi manual |
 | Papan Ashby perusahaan Indonesia | Ashby | — | — | — | tidak ditemukan lewat pencarian; API juga dilarang robots.txt |
 
+## Cek JobPosting JSON-LD untuk promosi ke `html_scraper` (A8.5)
+
+Dicek **2026-12-19** dengan adaptor `connectors/jsonld.py` (`fetch_page`: robots.txt, jeda ≥ 5 detik, tolak 401/403, formulir login, dan CAPTCHA). Yang dicek: `baseUrl` semua sumber `manual_curated` dengan `robotsAllowed: true`, kecuali 4 sumber ber-CAPTCHA (`bank-sulselbar`, `smeru`, `pemkot-makassar`, `indeed-id`) dan portal agregator yang ToS-nya belum ditinjau.
+
+**Hasil: 0 sumber dipromosikan.** Tidak ada `baseUrl` yang memuat `JobPosting`. Halaman landing karier biasanya hanya berisi daftar/tautan; `JobPosting` (kalau ada) ada di halaman detail per lowongan, yang belum dibaca adaptor. Semua sumber tetap `manual_curated`.
+
+| id | Hasil cek 2026-12-19 |
+|---|---|
+| `telkom-indonesia` | robots.txt sekarang melarang `https://careers.telkom.co.id/` untuk `USER_AGENT` kita (berbeda dari cek 2026-12-10) |
+| `bank-mandiri` | halaman berisi formulir login → dilewati |
+| `bri` | terbuka, 0 `JobPosting` (halaman 212 byte, konten dimuat JavaScript) |
+| `bca` | terbuka, 0 `JobPosting` |
+| `kalla-group` | koneksi diputus server (ConnectionError) |
+| `vale-indonesia` | terbuka, 0 `JobPosting` |
+| `pertamina` | terbuka, 0 `JobPosting` (konten dimuat JavaScript) |
+| `unilever` | terbuka, 0 `JobPosting` di halaman landing |
+| `brin` | terbuka, 0 `JobPosting` |
+| `brin-manajemen-talenta` | terbuka, 0 `JobPosting` |
+| `unhas-lppm` | terbuka, 0 `JobPosting` |
+| `jpal` | terbuka, 0 `JobPosting` |
+| `astar-sipga` | `baseUrl` menjawab 404 (halaman pindah) |
+| `oist-research-internship` | terbuka, 0 `JobPosting` |
+| `utokyo-utrip` | terbuka, 0 `JobPosting` |
+| `kaust-vsrp` | terbuka, 0 `JobPosting` |
+| `epfl-summer` | terbuka, 0 `JobPosting` |
+| `eth-ssrf` | terbuka, 0 `JobPosting` |
+| `kemenkeu` | terbuka, 0 `JobPosting` |
+| `kemnaker-maganghub` | robots.txt sekarang melarang untuk `USER_AGENT` kita (berbeda dari cek 2026-12-10) |
+| `kemlu` | terbuka, 0 `JobPosting` |
+| `ojk` | terbuka, 0 `JobPosting` |
+| `bps-sulsel` | robots.txt sekarang melarang untuk `USER_AGENT` kita (berbeda dari cek 2026-12-10) |
+| `pemprov-sulsel` | robots.txt sekarang melarang untuk `USER_AGENT` kita (berbeda dari cek 2026-12-10) |
+| `bmkg` | challenge anti-bot Cloudflare (`/cdn-cgi/challenge-platform`) → dilewati |
+| `kpk` | terbuka, 0 `JobPosting` |
+| `komdigi` | terbuka, 0 `JobPosting` |
+
+Empat sumber yang robots.txt-nya kini melarang (`telkom-indonesia`, `kemnaker-maganghub`, `bps-sulsel`, `pemprov-sulsel`) masih tercatat `robotsAllowed: true` di `sources.json`; perlu diperbarui lewat PR terpisah.
+
 ## Keputusan robots.txt
 
 63 sumber awal dicek pada **2026-12-10**; 6 papan ATS (A7) dicek pada **2026-12-19**. Setiap domain dicek sekali dengan `USER_AGENT` resmi, dengan jeda ≥ 5 detik per domain dan berhenti setelah 3 kali gagal beruntun. Halaman hanya dibuka kalau `robots.txt` mengizinkan.

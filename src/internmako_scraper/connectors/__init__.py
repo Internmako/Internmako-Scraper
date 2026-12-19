@@ -6,7 +6,14 @@ from collections.abc import Callable
 from types import ModuleType
 from urllib.parse import urlsplit
 
-from internmako_scraper.connectors import ashby, greenhouse, lever, smartrecruiters, workable
+from internmako_scraper.connectors import (
+    ashby,
+    greenhouse,
+    jsonld,
+    lever,
+    smartrecruiters,
+    workable,
+)
 
 # host baseUrl -> modul konektor (punya fetch(client, source) -> list[RawPosting])
 CONNECTORS: dict[str, ModuleType] = {
@@ -19,7 +26,12 @@ CONNECTORS: dict[str, ModuleType] = {
 
 
 def connector_for(source: dict) -> Callable | None:
-    """Fungsi `fetch` untuk sumber ini, atau None kalau belum ada konektornya."""
+    """Fungsi `fetch` untuk sumber ini, atau None kalau belum ada konektornya.
+
+    Sumber `html_scraper` dibaca lewat adaptor JobPosting JSON-LD (`connectors.jsonld`).
+    """
+    if source.get("sourceType") == "html_scraper":
+        return jsonld.fetch
     host = (urlsplit(source.get("baseUrl", "")).hostname or "").lower()
     module = CONNECTORS.get(host)
     return module.fetch if module else None
