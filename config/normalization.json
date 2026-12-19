@@ -925,6 +925,7 @@
         "keywords": [
           "software",
           "software engineer",
+          "forward deployed engineer",
           "software engineering",
           "developer",
           "programmer",
@@ -1118,17 +1119,31 @@
           "human resources",
           "hr",
           "hrd",
-          "people",
+          "hrga",
           "people operations",
-          "talent",
+          "people partner",
+          "people and culture",
+          "talent acquisition",
+          "talent management",
           "recruiting",
           "recruitment",
           "recruiter",
           "rekrutmen",
           "sdm"
         ],
+        "exclude": [
+          "engineer",
+          "engineering",
+          "technology",
+          "tech",
+          "software",
+          "developer",
+          "platform",
+          "product",
+          "data",
+          "analytics"
+        ],
         "programs": [
-          "s1-psikologi",
           "s1-manajemen"
         ]
       },
@@ -1150,8 +1165,6 @@
       },
       {
         "keywords": [
-          "operations",
-          "operasional",
           "supply chain",
           "logistics",
           "logistik",
@@ -1167,6 +1180,16 @@
         ],
         "programs": [
           "s1-teknik-industri",
+          "s1-manajemen"
+        ]
+      },
+      {
+        "keywords": [
+          "operations",
+          "operasional",
+          "business operations"
+        ],
+        "programs": [
           "s1-manajemen"
         ]
       },
@@ -1551,6 +1574,15 @@
       {
         "keywords": [
           "psychology",
+          "organizational development",
+          "organisational development",
+          "industrial organizational",
+          "psychometric",
+          "psikometri",
+          "psikotes",
+          "assessment center",
+          "counseling",
+          "konseling",
           "psikologi",
           "counselor",
           "konselor"

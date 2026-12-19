@@ -52,3 +52,7 @@ Kode: `src/internmako_scraper/normalize/skills.py` (`tag_skills`, `job_sections`
 - Nama dan alias ≥ 4 karakter: kata utuh, tidak peka huruf besar/kecil.
 - Istilah ≤ 3 karakter: harus berdiri sendiri, ditulis sebagai singkatan (huruf besar, atau persis seperti nama taksonomi: `Git`, `R`, `C++`), dan untuk singkatan bermakna ganda (`R`, `TS`, `JS`, `PY`, `ML`, `EO`, `MC`, `LAS`, `KIA`, `MCH`, `DOE`, `EQ`, `PPI`, `SDM`) harus ada kata konteks di teks yang sama (`SHORT_CONTEXT`).
 - Deskripsi lengkap tidak ditulis ke lowongan; `descriptionMd` tetap ringkasan ≤ 500 karakter.
+
+## Prodi (A2, diperketat di A3a.4)
+
+`studyPrograms.rules[]`: `keywords` (kata utuh di judul/departemen) -> `programs`; `exclude` opsional membatalkan aturan kalau ada di teks yang sama. Kata SDM umum ("HR", "people operations", "recruiting") hanya memetakan ke Manajemen, dan dibatalkan di konteks teknologi ("HR Technology" pada judul engineer). Psikologi hanya dari kata yang khas ("psychology", "organizational development", "psikotes", ...). "Operations" saja -> Manajemen; Teknik Industri butuh kata seperti "supply chain", "logistics", "warehouse".

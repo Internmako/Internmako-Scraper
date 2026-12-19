@@ -104,6 +104,22 @@ def test_study_program_mapping():
     assert normalize_study_programs("Generalist Intern") == []
 
 
+def test_hr_and_operations_words_alone_do_not_mean_psychology():
+    fde = normalize_study_programs(
+        "Forward Deployed Engineer Intern (HR Technology)", "Internships & Emerging Talent"
+    )
+    assert "s1-psikologi" not in fde and "s1-manajemen" not in fde
+    assert "s1-teknik-informatika" in fde
+    ops = normalize_study_programs("Institutional Operations Intern")
+    assert ops == ["s1-manajemen"]
+    for title in ("HR Intern", "People Operations Intern", "Talent Acquisition Intern"):
+        assert normalize_study_programs(title) == ["s1-manajemen"], title
+    assert normalize_study_programs("Intern", "People") == []
+    assert "s1-psikologi" in normalize_study_programs("Psychology Research Intern")
+    assert "s1-psikologi" in normalize_study_programs("Organizational Development Intern")
+    assert "s1-teknik-industri" in normalize_study_programs("Supply Chain Operations Intern")
+
+
 def test_slug_and_duplicate_ids():
     assert slugify("Software Engineer Intern (Backend)") == "software-engineer-intern-backend"
     p = RawPosting(
