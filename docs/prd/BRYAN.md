@@ -57,7 +57,7 @@ PRD: F5 kanal (2), §21.1 · Selesai kalau: konektor jalan dengan fixture offlin
 
 PRD: F5.4, §21.2 · Selesai kalau: frasa ID & EN tercakup, kasus Google Forms tertangani, tes lulus.
 
-- [ ] A5.1 `data(config): add closed phrases list` — `config/closed-phrases.json`, bahasa Indonesia & Inggris.
+- [x] A5.1 `data(config): add closed phrases list` — `config/closed-phrases.json`, bahasa Indonesia & Inggris.
 - [ ] A5.2 `feat(linkcheck): detect closed vacancy pages` — fungsi yang membaca status HTTP + isi halaman → `open` / `uncertain` / `closed`.
 - [ ] A5.3 `test(linkcheck): cover google forms and 404 cases` — termasuk "is no longer accepting responses", 404/410, 403/5xx.
 - [ ] A5.4 `feat(linkcheck): require two consecutive closed checks` — baru `closed` setelah 2 pemeriksaan beruntun (PRD F5.4).
