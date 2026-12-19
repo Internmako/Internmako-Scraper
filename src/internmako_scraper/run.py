@@ -1,4 +1,4 @@
-"""Jalankan konektor untuk sumber `rss_api` di `sources/sources.json`.
+"""Jalankan konektor untuk sumber `rss_api` dan `html_scraper` di `sources/sources.json`.
 
     python -m internmako_scraper.run --dry-run
     python -m internmako_scraper.run --dry-run --source greenhouse-xendit --out out/xendit.json
@@ -25,6 +25,7 @@ from internmako_scraper import is_blocked_host
 from internmako_scraper.connectors import connector_for
 from internmako_scraper.connectors.base import RawPosting
 from internmako_scraper.connectors.filters import internships_only
+from internmako_scraper.connectors.jsonld import PageSkipped
 from internmako_scraper.ingestion.http import BlockedHostError, PoliteClient, TooManyFailures
 from internmako_scraper.ingestion.mapping import postings_to_vacancies
 from internmako_scraper.ingestion.robots import RobotsDisallowed
@@ -38,7 +39,7 @@ DEFAULT_OUT_DIR = Path("out")
 def eligible(source: dict) -> bool:
     host = urlsplit(source.get("baseUrl", "")).hostname or ""
     return (
-        source.get("sourceType") == "rss_api"
+        source.get("sourceType") in ("rss_api", "html_scraper")
         and source.get("robotsAllowed") is True
         and not is_blocked_host(host)
         and connector_for(source) is not None
@@ -57,7 +58,13 @@ def collect(sources: list[dict], client: PoliteClient) -> tuple[list[RawPosting]
             errors.append(f"{source['id']}: {e}")
             log.error("berhenti: %s", e)
             break
-        except (RobotsDisallowed, BlockedHostError, requests.RequestException, ValueError) as e:
+        except (
+            RobotsDisallowed,
+            BlockedHostError,
+            PageSkipped,
+            requests.RequestException,
+            ValueError,
+        ) as e:
             errors.append(f"{source['id']}: {type(e).__name__}: {e}")
             log.warning("lewati %s: %s", source["id"], e)
             continue

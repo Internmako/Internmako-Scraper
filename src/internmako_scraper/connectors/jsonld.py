@@ -11,6 +11,7 @@ import re
 from html.parser import HTMLParser
 
 from internmako_scraper.connectors.base import RawPosting, html_to_text, summarize
+from internmako_scraper.ingestion.http import PoliteClient
 
 
 class _LdJsonScripts(HTMLParser):
@@ -181,3 +182,72 @@ def job_posting_to_raw(jp: dict, source: dict, page_url: str) -> RawPosting | No
 
 def job_postings_to_raw(jps: list[dict], source: dict, page_url: str) -> list[RawPosting]:
     return [r for r in (job_posting_to_raw(jp, source, page_url) for jp in jps) if r]
+
+
+# --- Pengambilan halaman yang patuh aturan ---
+
+LOGIN_FORM_ACTION = re.compile(r"(login|log-in|signin|sign-in|sign_in|masuk|auth|sso)", re.I)
+CAPTCHA_MARKERS = (
+    "g-recaptcha",
+    "grecaptcha",
+    "h-captcha",
+    "hcaptcha.com",
+    "cf-turnstile",
+    "challenges.cloudflare.com",
+    "/cdn-cgi/challenge-platform",
+    "cf_chl_",
+    "captcha",
+)
+
+
+class PageSkipped(PermissionError):
+    """Halaman tidak boleh/tidak bisa diambil otomatis (login, CAPTCHA, 401/403)."""
+
+
+class _FormInspector(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.password_input = False
+        self.login_form = False
+
+    def handle_starttag(self, tag, attrs):
+        a = {k: (v or "") for k, v in attrs}
+        if tag == "input" and a.get("type", "").lower() == "password":
+            self.password_input = True
+        if tag == "form" and LOGIN_FORM_ACTION.search(a.get("action", "") + " " + a.get("id", "")):
+            self.login_form = True
+
+
+def login_or_captcha(html: str) -> str | None:
+    """Alasan kalau halaman berisi formulir login atau CAPTCHA/anti-bot, selain itu None."""
+    lowered = (html or "").lower()
+    for marker in CAPTCHA_MARKERS:
+        if marker in lowered:
+            return f"CAPTCHA/anti-bot ({marker})"
+    inspector = _FormInspector()
+    inspector.feed(html or "")
+    inspector.close()
+    if inspector.password_input:
+        return "formulir login (input password)"
+    if inspector.login_form:
+        return "formulir login"
+    return None
+
+
+def fetch_page(client: PoliteClient, url: str) -> str:
+    """HTML halaman karier. `RobotsDisallowed` kalau robots.txt melarang; `PageSkipped`
+    kalau 401/403 atau halaman berisi login/CAPTCHA."""
+    resp = client.get(url)
+    if resp.status_code in (401, 403):
+        raise PageSkipped(f"HTTP {resp.status_code}: butuh login atau ditolak ({url})")
+    resp.raise_for_status()
+    reason = login_or_captcha(resp.text)
+    if reason:
+        raise PageSkipped(f"{reason} di {url}")
+    return resp.text
+
+
+def fetch(client: PoliteClient, source: dict) -> list[RawPosting]:
+    """Ambil `JobPosting` dari `baseUrl` sumber `html_scraper`."""
+    url = source["baseUrl"]
+    return job_postings_to_raw(extract_job_postings(fetch_page(client, url)), source, url)
