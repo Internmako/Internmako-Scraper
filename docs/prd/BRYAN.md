@@ -40,7 +40,7 @@ PRD: F5.2, F4 · Selesai kalau: akurasi ≥ 95% per field pada contoh berlabel.
 - [x] A2.3 `data(config): add work mode and track mappings` — → `onsite`/`hybrid`/`remote` dan `corporate`/`research`/`government`.
 - [x] A2.4 `data(config): add pay status mappings` — "uang saku", "unpaid", "honorarium" → `paid`/`unpaid`/`unknown`.
 - [x] A2.5 `test(normalize): add labeled normalization cases` — ≥ 100 contoh berlabel di `tests/`.
-- [ ] A2.6 `feat(normalize): report accuracy per field` — skrip mencetak akurasi tiap field; semua ≥ 95%.
+- [x] A2.6 `feat(normalize): report accuracy per field` — skrip mencetak akurasi tiap field; semua ≥ 95%.
 
 ## A4 — Konektor papan publik · branch `bryan/connector-greenhouse-lever`
 
