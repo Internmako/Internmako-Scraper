@@ -31,7 +31,7 @@ Catatan per sumber di `sources.json`: isi `robots.txt` yang relevan, ToS, dan al
 
 | id | Nama | URL | Tipe | robots.txt | ToS | Alasan boleh dipakai |
 |---|---|---|---|---|---|---|
-| `telkom-indonesia` | Telkom Indonesia | https://careers.telkom.co.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal karier resmi Telkom |
+| `telkom-indonesia` | Telkom Indonesia | https://careers.telkom.co.id/ | `manual_curated` | dicek ulang 2026-12-19: robots.txt melarang `USER_AGENT` kita · **dilarang** (kurasi manual saja) | belum ditinjau | Portal karier resmi Telkom |
 | `pln` | PLN | https://web.pln.co.id/karier | `manual_curated` | robots.txt gagal diambil (ConnectionError, 2x) → dianggap tidak diizinkan · cek 2026-12-10 · **dilarang** | belum ditinjau | Halaman karier resmi PLN (ada UID Sulselrabar di Makassar) |
 | `pelindo` | Pelindo | https://www.pelindo.co.id/karir | `manual_curated` | robots.txt dijawab 403 → dianggap melarang semua · cek 2026-12-10 · **dilarang** | belum ditinjau | Halaman karier resmi Pelindo (Regional 4 di Makassar) |
 | `sig-semen-indonesia` | SIG (Semen Indonesia Group) | https://www.sig.id/karier | `manual_curated` | robots.txt dijawab 403 → dianggap melarang semua · cek 2026-12-10 · **dilarang** | belum ditinjau | Halaman karier resmi SIG (termasuk Semen Tonasa, Pangkep) |
@@ -69,12 +69,12 @@ Catatan per sumber di `sources.json`: isi `robots.txt` yang relevan, ToS, dan al
 | id | Nama | URL | Tipe | robots.txt | ToS | Alasan boleh dipakai |
 |---|---|---|---|---|---|---|
 | `kemenkeu` | Kementerian Keuangan | https://www.kemenkeu.go.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi Kemenkeu |
-| `kemnaker-maganghub` | Kemnaker MagangHub | https://maganghub.kemnaker.go.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Portal resmi program magang nasional Kemnaker |
+| `kemnaker-maganghub` | Kemnaker MagangHub | https://maganghub.kemnaker.go.id/ | `manual_curated` | dicek ulang 2026-12-19: robots.txt melarang `USER_AGENT` kita · **dilarang** (kurasi manual saja) | belum ditinjau | Portal resmi program magang nasional Kemnaker |
 | `kemlu` | Kementerian Luar Negeri | https://kemlu.go.id/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi Kemlu |
 | `bank-indonesia` | Bank Indonesia | https://www.bi.go.id/id/karier/internship-program.aspx | `manual_curated` | robots.txt gagal diambil (ConnectionError, 2x) → dianggap tidak diizinkan · cek 2026-12-10 · **dilarang** | belum ditinjau | Halaman program magang resmi BI (ada kantor perwakilan Sulsel) |
 | `ojk` | Otoritas Jasa Keuangan | https://ojk.go.id/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi OJK |
-| `bps-sulsel` | BPS Provinsi Sulawesi Selatan | https://sulsel.bps.go.id/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi BPS Sulsel di Makassar |
-| `pemprov-sulsel` | Pemprov Sulawesi Selatan | https://sulselprov.go.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi Pemprov Sulsel |
+| `bps-sulsel` | BPS Provinsi Sulawesi Selatan | https://sulsel.bps.go.id/ | `manual_curated` | dicek ulang 2026-12-19: robots.txt melarang `USER_AGENT` kita · **dilarang** (kurasi manual saja) | belum ditinjau | Situs resmi BPS Sulsel di Makassar |
+| `pemprov-sulsel` | Pemprov Sulawesi Selatan | https://sulselprov.go.id/ | `manual_curated` | dicek ulang 2026-12-19: robots.txt melarang `USER_AGENT` kita · **dilarang** (kurasi manual saja) | belum ditinjau | Situs resmi Pemprov Sulsel |
 | `pemkot-makassar` | Pemkot Makassar | https://makassarkota.go.id/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi Pemkot Makassar |
 | `bmkg` | BMKG | https://www.bmkg.go.id/ | `manual_curated` | `User-agent: *` tanpa larangan untuk path ini · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi BMKG |
 | `kpk` | KPK | https://www.kpk.go.id/ | `manual_curated` | tidak ada robots.txt (404) · cek 2026-12-10 · **diizinkan** | belum ditinjau | Situs resmi KPK |
@@ -197,7 +197,7 @@ Dicek **2026-12-19** dengan adaptor `connectors/jsonld.py` (`fetch_page`: robots
 | `kpk` | terbuka, 0 `JobPosting` |
 | `komdigi` | terbuka, 0 `JobPosting` |
 
-Empat sumber yang robots.txt-nya kini melarang (`telkom-indonesia`, `kemnaker-maganghub`, `bps-sulsel`, `pemprov-sulsel`) masih tercatat `robotsAllowed: true` di `sources.json`; perlu diperbarui lewat PR terpisah.
+Empat sumber yang robots.txt-nya kini melarang (`telkom-indonesia`, `kemnaker-maganghub`, `bps-sulsel`, `pemprov-sulsel`) sudah diperbarui jadi `robotsAllowed: false` di `sources.json` (2026-12-19).
 
 ## Keputusan robots.txt
 

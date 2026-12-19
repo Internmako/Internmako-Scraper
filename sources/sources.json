@@ -4,7 +4,7 @@
     "name": "Telkom Indonesia",
     "baseUrl": "https://careers.telkom.co.id/",
     "sourceType": "manual_curated",
-    "robotsAllowed": true,
+    "robotsAllowed": false,
     "crawlIntervalHours": 72,
     "tracks": [
       "corporate"
@@ -12,7 +12,7 @@
     "regions": [
       "indonesia_other"
     ],
-    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+    "notes": "robots.txt melarang USER_AGENT kita (cek ulang 2026-12-19). Hanya kurasi manual oleh orang."
   },
   {
     "id": "pln",
@@ -431,7 +431,7 @@
     "name": "Kemnaker MagangHub",
     "baseUrl": "https://maganghub.kemnaker.go.id/",
     "sourceType": "manual_curated",
-    "robotsAllowed": true,
+    "robotsAllowed": false,
     "crawlIntervalHours": 72,
     "tracks": [
       "government"
@@ -440,7 +440,7 @@
       "makassar",
       "indonesia_other"
     ],
-    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+    "notes": "robots.txt melarang USER_AGENT kita (cek ulang 2026-12-19). Hanya kurasi manual oleh orang."
   },
   {
     "id": "kemlu",
@@ -493,7 +493,7 @@
     "name": "BPS Provinsi Sulawesi Selatan",
     "baseUrl": "https://sulsel.bps.go.id/",
     "sourceType": "manual_curated",
-    "robotsAllowed": true,
+    "robotsAllowed": false,
     "crawlIntervalHours": 72,
     "tracks": [
       "government"
@@ -501,14 +501,14 @@
     "regions": [
       "makassar"
     ],
-    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+    "notes": "robots.txt melarang USER_AGENT kita (cek ulang 2026-12-19). Hanya kurasi manual oleh orang."
   },
   {
     "id": "pemprov-sulsel",
     "name": "Pemprov Sulawesi Selatan",
     "baseUrl": "https://sulselprov.go.id/",
     "sourceType": "manual_curated",
-    "robotsAllowed": true,
+    "robotsAllowed": false,
     "crawlIntervalHours": 72,
     "tracks": [
       "government"
@@ -516,7 +516,7 @@
     "regions": [
       "makassar"
     ],
-    "notes": "Diizinkan robots.txt, tapi dikurasi manual dulu sampai struktur halaman dicek."
+    "notes": "robots.txt melarang USER_AGENT kita (cek ulang 2026-12-19). Hanya kurasi manual oleh orang."
   },
   {
     "id": "pemkot-makassar",

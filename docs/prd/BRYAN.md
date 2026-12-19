@@ -4,7 +4,7 @@
 
 A1 (registri 63 sumber) sudah diselesaikan Aradyzah; hasilnya ada di `sources/`. Sejak Des 2026, A2–A8 dikerjakan Bryan.
 
-**Urutan kerja:** A2 → A4 → A5 → A7 → A8 → A3 → A6. Konektor dibuat dulu supaya batch lowongan (A3) bisa memakai hasil `--dry-run` sebagai bahan, lalu metrik (A6) dihitung dari data yang sudah ada.
+**Urutan kerja:** A2 → A4 → A5 → A7 → A8 → A2b → A3 → A6. Konektor dibuat dulu supaya batch lowongan (A3) bisa memakai hasil `--dry-run` sebagai bahan, lalu metrik (A6) dihitung dari data yang sudah ada.
 
 ## Cara memakai daftar ini
 
@@ -41,6 +41,15 @@ PRD: F5.2, F4 · Selesai kalau: akurasi ≥ 95% per field pada contoh berlabel.
 - [x] A2.4 `data(config): add pay status mappings` — "uang saku", "unpaid", "honorarium" → `paid`/`unpaid`/`unknown`.
 - [x] A2.5 `test(normalize): add labeled normalization cases` — ≥ 100 contoh berlabel di `tests/`.
 - [x] A2.6 `feat(normalize): report accuracy per field` — skrip mencetak akurasi tiap field; semua ≥ 95%.
+
+### A2b — Perbaikan normalisasi dari data nyata · branch `bryan/normalization-fixes`
+
+Dikerjakan **sebelum A3**. Konektor jalan berulang, jadi koreksi harus di tabel/aturan, bukan per lowongan di file batch (koreksi per lowongan akan tertimpa di jalan berikutnya).
+
+- [ ] A2.7 `fix(normalize): map foreign locations to international` — kota/negara di luar Indonesia (mis. Bucharest, Belgrade, Detroit) jadi `international`. Kenali nama negara dan kota besar dunia, serta pola "Kota, Negara"; yang tidak dikenal jatuh ke `unknown`, bukan `indonesia_other`.
+- [ ] A2.8 `fix(connectors): exclude staff roles that mention intern` — "Intern Program Manager", "Internship Coordinator", "Internal …" bukan posisi magang. Kata intern/magang/trainee harus menjadi peran, bukan objek yang dikelola.
+- [ ] A2.9 `fix(normalize): read paid status from titles` — "Paid Internship", "Magang Berbayar", "uang saku" di judul → `paid`.
+- [ ] A2.10 `test(normalize): add held-out cases from real postings` — ≥ 60 contoh dari hasil `--dry-run` nyata yang **tidak** dipakai saat menulis aturan, dilabeli manual; laporkan akurasi di set ini terpisah dari set lama.
 
 ## A4 — Konektor papan publik · branch `bryan/connector-greenhouse-lever`
 
@@ -83,9 +92,11 @@ PRD: F5 kanal (3), §21.1 · Selesai kalau: adaptor membaca `JobPosting` schema.
 - [x] A8.4 `feat(connectors): skip pages disallowed by robots or behind login` — tolak kalau `robots.txt` melarang, respons 401/403, atau halaman berisi formulir login/CAPTCHA.
 - [x] A8.5 `data(sources): promote verified career pages to jsonld` — sumber `manual_curated` yang terbukti punya `JobPosting` dan diizinkan `robots.txt` dinaikkan jadi `html_scraper`, dengan alasan di `SOURCES.md`.
 
-## A3 — Batch lowongan nyata · branch `bryan/vacancies-batch-XX`
+## A3 — Batch lowongan nyata · branch `bryan/vacancies`
 
 PRD: F4, F12, §25 · Selesai kalau: ≥ 150 lowongan total, tersebar di ≥ 8 rumpun jurusan, validator lulus.
+
+Satu branch untuk seluruh A3 (`bryan/vacancies`), satu commit per batch. Buka PR setelah A3.6.
 
 Setiap lowongan harus **nyata dan masih buka**: halaman resminya sudah dibuka dan dicek (oleh orang, atau lewat konektor/adaptor yang patuh `robots.txt`), `sourceUrl` dan `applicationUrl` mengarah ke halaman resmi pemberi kerja, dan `lastVerifiedAt` diisi tanggal pengecekan. **Dilarang** mengarang lowongan, organisasi, tanggal, atau tautan. Kalau satu field tidak tertulis di sumbernya, isi `null`/`unknown`, jangan ditebak. Hasil konektor A4/A7/A8 boleh dipakai sebagai bahan, tetap dicek per lowongan.
 
