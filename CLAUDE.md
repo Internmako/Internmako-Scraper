@@ -12,6 +12,8 @@ Kalau kamu (Claude Code atau asisten AI lain) membantu di repo ini, ikuti aturan
 - Cek `robots.txt` sebelum fetch otomatis; jeda ≥ 5 detik per domain; pakai `USER_AGENT` dan `is_blocked_host()` dari `internmako_scraper`.
 - Jangan mengerjakan item milik orang lain. Kalau butuh kode dari tugas orang lain yang belum ada di `main`, berhenti dan sarankan koordinasi.
 - Domain baru hanya lewat PR ke `sources/sources.json` yang disetujui Bryan.
+- **Jangan pernah menebak URL, slug akun, atau id** (mis. mencoba `apply.workable.com/api/.../accounts/<nama>` untuk banyak nama). Itu dianggap memindai dan membuat kita diblokir. Papan ATS hanya didaftarkan kalau tautannya ditemukan langsung di halaman karier resmi perusahaan.
+- Kalau sebuah host menjawab 429 atau 403 berulang, **berhenti memakai host itu untuk sisa sesi**, catat di laporan, dan lanjutkan dengan sumber lain. Jangan menunggu lalu mencoba ulang berkali-kali.
 - Tes tidak boleh memakai internet: pakai fixture di `tests/fixtures/`.
 - Repo ini public: jangan pernah menulis kredensial, service account, atau data pribadi ke file mana pun.
 - Lowongan yang ditulis selalu `status: "draft"`. Jangan pernah menerbitkan (`open`) dari sini.
