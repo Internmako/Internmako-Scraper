@@ -19,6 +19,12 @@ from internmako_scraper.connectors.filters import internships_only, is_internshi
         ("Product Design", "Intern"),
         ("Asisten Laboratorium", "Magang"),
         ("Summer Interns - Research", ""),
+        ("Product Manager Intern (2027) - Austin, TX", ""),
+        ("Associate Product Manager Intern", ""),
+        ("Intern Admin & Ops Support - Last Mile", ""),
+        ("Intern - Retail Network Management", ""),
+        ("People Team Intern, EMEA Employment Compliance & Manager Enablement", ""),
+        ("Staf Magang Keuangan", ""),
     ],
 )
 def test_positive_cases(title, employment_type):
@@ -38,6 +44,16 @@ def test_positive_cases(title, employment_type):
         ("Internet Infrastructure Engineer", ""),
         ("Business Development Executive", "Full-time"),
         ("Pengajar Internasional", ""),
+        ("Intern Program Manager (12 month contract)", "Contract"),
+        ("Intern Program Manager", "Intern"),  # jenis kerja "Intern" tidak menyelamatkan
+        ("Internship Coordinator", "Full-time"),
+        ("University Recruiter, Internships", "Full-time"),
+        ("Recruiter - Early Careers & Internships", ""),
+        ("Manager of Interns", ""),
+        ("Intern Recruiter", ""),
+        ("Pembimbing Program Magang", ""),
+        ("PIC Magang", ""),
+        ("Internal Communications Specialist", "Full-time"),
     ],
 )
 def test_negative_cases(title, employment_type):

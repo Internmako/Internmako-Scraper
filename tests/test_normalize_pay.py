@@ -14,6 +14,13 @@ from internmako_scraper.normalize import normalize_pay
         ("Tidak ada uang saku", "unpaid"),
         ("Sukarela", "unpaid"),
         ("Akan dijelaskan saat wawancara", "unknown"),
+        ("Graphic Design Intern (Affiliates, Paid Internship)", "paid"),
+        ("Human Resources Intern (Paid Internship - January 2027 Intake)", "paid"),
+        ("Magang Berbayar Divisi Keuangan", "paid"),
+        ("Magang Administrasi (ada uang saku)", "paid"),
+        ("Unpaid Internship - Communications", "unpaid"),
+        ("Paid Social Intern", "unknown"),
+        ("Paid Media Marketing Intern", "unknown"),
         (None, "unknown"),
     ],
 )

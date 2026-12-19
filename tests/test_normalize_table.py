@@ -23,7 +23,8 @@ def test_repo_table_loads():
     table = load_table()
     assert table.version >= 1
     for name in ("region", "mode", "track", "pay"):
-        assert table[name].default in ENUMS[name]
+        assert table[name].default is None or table[name].default in ENUMS[name]
+    assert table["region"].default is None  # lokasi tak dikenal tidak ditebak (A2.7)
 
 
 def test_clean_text_strips_accents_and_punctuation():
@@ -95,3 +96,21 @@ def test_unknown_study_program_is_rejected():
     data["studyPrograms"] = {"rules": [{"keywords": ["data"], "programs": ["s1-ngarang"]}]}
     with pytest.raises(NormalizationTableError, match="s1-ngarang"):
         parse_table(data, ENUMS)
+
+
+def test_null_default_means_unknown_and_missing_default_is_rejected():
+    data = base()
+    data["mode"]["default"] = None
+    assert parse_table(data, ENUMS)["mode"].normalize("tanpa petunjuk") is None
+    del data["mode"]["default"]
+    with pytest.raises(NormalizationTableError, match="mode.default"):
+        parse_table(data, ENUMS)
+
+
+def test_case_sensitive_regex_uses_original_text():
+    data = base()
+    data["pay"]["rules"] = {"paid": {"regex": [{"regex": "\\bPAID\\b", "caseSensitive": True}]}}
+    data["pay"]["order"] = ["paid"]
+    table = parse_table(data, ENUMS)
+    assert table["pay"].classify("PAID") == "paid"
+    assert table["pay"].classify("paid") is None

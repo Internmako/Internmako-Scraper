@@ -21,6 +21,9 @@ class RawPosting:
     url: str
     apply_url: str | None = None
     location_text: str = ""
+    # Petunjuk lokasi tambahan dari sumber (mis. kantor di Greenhouse), dipakai kalau
+    # `location_text` tidak dikenali.
+    extra_locations: tuple[str, ...] = field(default_factory=tuple)
     workplace_text: str = ""
     employment_type: str = ""
     departments: tuple[str, ...] = field(default_factory=tuple)

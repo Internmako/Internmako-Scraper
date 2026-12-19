@@ -5,11 +5,13 @@ from __future__ import annotations
 from internmako_scraper.normalize.table import NormalizationTable, default_table
 
 
-def normalize_region(text: str | None, table: NormalizationTable | None = None) -> str:
-    """Teks lokasi bebas -> `makassar` / `indonesia_other` / `international`.
+def normalize_region(text: str | None, table: NormalizationTable | None = None) -> str | None:
+    """Teks lokasi bebas -> `makassar` / `indonesia_other` / `international`, atau None.
 
-    Urutan: Makassar raya dulu, lalu kota/provinsi Indonesia, lalu negara/kota luar negeri.
-    "Jakarta atau Singapura" jadi `indonesia_other`. Tanpa petunjuk -> default tabel.
+    Urutan: Makassar raya dulu, lalu kota/provinsi Indonesia, lalu negara/kota/negara bagian
+    luar negeri dan pola "Kota, XX" (kode wilayah selain ID). "Jakarta atau Singapura" jadi
+    `indonesia_other`. Lokasi yang tidak dikenal (mis. "Remote", "Kantor pusat") -> None:
+    jangan ditebak.
     """
     return (table or default_table())["region"].normalize(text)
 

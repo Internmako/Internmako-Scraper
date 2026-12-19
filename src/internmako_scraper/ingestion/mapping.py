@@ -32,6 +32,19 @@ def vacancy_id(posting: RawPosting) -> str:
     return f"{slugify(posting.title, 60)}-{slugify(posting.org_name, 40)}-{ext}"
 
 
+class UnresolvedLocation(ValueError):
+    """Region lowongan tidak bisa ditentukan dari lokasi, judul, maupun kantor di sumber."""
+
+
+def resolve_region(posting: RawPosting, table: NormalizationTable | None = None) -> str | None:
+    """Region dari `location_text`; kalau tidak dikenal, dari judul, lalu kantor di sumber."""
+    for text in (posting.location_text, posting.title, *posting.extra_locations):
+        region = normalize_region(text, table)
+        if region:
+            return region
+    return None
+
+
 def posting_to_vacancy(
     posting: RawPosting,
     source: dict,
@@ -45,9 +58,14 @@ def posting_to_vacancy(
     t = table or default_table()
     org_type = source.get("orgType") or DEFAULT_ORG_TYPE
     title = posting.title[:TITLE_MAX].strip()
-    region = normalize_region(posting.location_text, t)
+    region = resolve_region(posting, t)
+    if region is None:
+        raise UnresolvedLocation(
+            f"lokasi tidak dikenal: {posting.location_text!r} ({posting.title}, {posting.url})"
+        )
     programs = normalize_study_programs(posting.title, *posting.departments, table=t)
-    pay_hint = " ".join(x for x in (posting.pay_text, posting.summary) if x)
+    # Judul dicek juga: "Paid Internship", "Magang Berbayar", "uang saku" sering hanya ada di sana.
+    pay_hint = " ".join(x for x in (posting.title, posting.pay_text, posting.summary) if x)
     return {
         "id": vacancy_id(posting),
         "title": title,
@@ -81,15 +99,39 @@ def posting_to_vacancy(
     }
 
 
-def postings_to_vacancies(
+def map_postings(
     postings: list[RawPosting], sources: dict[str, dict], verified_on: str
-) -> list[dict]:
-    """Petakan banyak posting; id dobel (posting sama muncul dua kali) dibuang."""
+) -> tuple[list[dict], list[dict]]:
+    """Petakan banyak posting -> (lowongan draft, posting yang ditahan beserta alasannya).
+
+    Posting ditahan kalau region-nya tidak bisa ditentukan; kurator melengkapinya dari
+    halaman resmi. Id dobel (posting sama muncul dua kali) dibuang.
+    """
     seen: set[str] = set()
-    out = []
+    out: list[dict] = []
+    held: list[dict] = []
     for p in postings:
-        v = posting_to_vacancy(p, sources[p.source_id], verified_on)
+        try:
+            v = posting_to_vacancy(p, sources[p.source_id], verified_on)
+        except UnresolvedLocation as e:
+            held.append(
+                {
+                    "sourceId": p.source_id,
+                    "title": p.title,
+                    "location": p.location_text,
+                    "url": p.url,
+                    "reason": str(e),
+                }
+            )
+            continue
         if v["id"] not in seen:
             seen.add(v["id"])
             out.append(v)
-    return out
+    return out, held
+
+
+def postings_to_vacancies(
+    postings: list[RawPosting], sources: dict[str, dict], verified_on: str
+) -> list[dict]:
+    """Seperti `map_postings`, hanya lowongan draft (posting yang ditahan dibuang)."""
+    return map_postings(postings, sources, verified_on)[0]

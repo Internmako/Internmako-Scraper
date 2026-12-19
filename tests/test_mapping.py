@@ -87,6 +87,7 @@ def test_unknown_field_is_open_to_all_majors():
         title="Generalist Intern",
         org_name="Org",
         url="https://x.example/1",
+        location_text="Jakarta",
     )
     v = posting_to_vacancy(p, {"id": "s"}, "2026-12-19")
     assert v["openToAllMajors"] is True and v["studyProgramIds"] == []
@@ -102,7 +103,64 @@ def test_study_program_mapping():
 def test_slug_and_duplicate_ids():
     assert slugify("Software Engineer Intern (Backend)") == "software-engineer-intern-backend"
     p = RawPosting(
-        source_id="s", external_id="A-1", title="Intern", org_name="Org", url="https://x.example/1"
+        source_id="s",
+        external_id="A-1",
+        title="Intern",
+        org_name="Org",
+        url="https://x.example/1",
+        location_text="Jakarta",
     )
     out = postings_to_vacancies([p, p], {"s": {"id": "s"}}, "2026-12-19")
     assert len(out) == 1 and out[0]["id"] == "intern-org-a-1"
+
+
+def test_region_falls_back_to_title_then_offices():
+    from internmako_scraper.ingestion.mapping import resolve_region
+
+    def p(**kw):
+        base = dict(source_id="s", external_id="1", title="Intern", org_name="O", url="https://x/1")
+        return RawPosting(**(base | kw))
+
+    assert resolve_region(p(location_text="In-Office", title="PM Intern - Austin, TX")) == (
+        "international"
+    )
+    assert resolve_region(p(location_text="Hybrid", extra_locations=("Lisbon, Portugal",))) == (
+        "international"
+    )
+    assert resolve_region(p(location_text="Remote")) is None
+
+
+def test_unknown_location_is_held_not_guessed():
+    from internmako_scraper.ingestion.mapping import map_postings
+
+    ok = RawPosting(
+        source_id="s",
+        external_id="1",
+        title="Intern",
+        org_name="O",
+        url="https://x/1",
+        location_text="Jakarta",
+    )
+    unknown = RawPosting(
+        source_id="s",
+        external_id="2",
+        title="Intern",
+        org_name="O",
+        url="https://x/2",
+        location_text="Remote",
+    )
+    vacancies, held = map_postings([ok, unknown], {"s": {"id": "s"}}, "2026-12-19")
+    assert [v["id"] for v in vacancies] == ["intern-o-1"]
+    assert held[0]["url"] == "https://x/2" and "lokasi tidak dikenal" in held[0]["reason"]
+
+
+def test_pay_is_read_from_title():
+    p = RawPosting(
+        source_id="s",
+        external_id="9",
+        title="Human Resources Intern (Paid Internship - January 2027 Intake)",
+        org_name="O",
+        url="https://x/9",
+        location_text="Manila, Philippines",
+    )
+    assert posting_to_vacancy(p, {"id": "s"}, "2026-12-19")["pay"] == "paid"

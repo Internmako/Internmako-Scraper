@@ -14,11 +14,21 @@ Cek akurasi pada contoh berlabel (`tests/fixtures/normalization-labeled.json`, 1
 python -m internmako_scraper.normalize.accuracy
 ```
 
-Hasil saat ini: region 100% (42), mode 100% (30), track 100% (32), pay 100% (25).
+Hasil saat ini: region 100% (42), mode 100% (30), track 100% (32), pay 100% (25). Label "Kantor pusat" diubah ke `unknown` sejak A2.7.
+
+Set held-out (`tests/fixtures/normalization-heldout.json`, 80 contoh): diambil acak (seed 20261219) dari 4.261 posting nyata hasil konektor pada 2026-12-19, **sebelum** aturan A2.7–A2.9 ditulis, tanpa input yang pernah dilihat di dry-run sebelumnya atau ada di set lama (satu kasus, mode "Hybrid", dibuang karena sudah ada di set lama). Dilabeli manual setelah aturan selesai.
+
+```bash
+python -m internmako_scraper.normalize.accuracy tests/fixtures/normalization-heldout.json
+```
+
+Hasil held-out: region 100% (45), filter magang 100% (16), mode 100% (9), pay 100% (10).
+Catatan: sampel ini didominasi lokasi luar negeri (papan korporat global dan Ninja Van Malaysia), tanpa lokasi Indonesia/Makassar; ke-16 kasus filter semuanya bukan magang (judul magang sudah terpakai di dry-run sebelumnya); label dibuat oleh orang yang sama dengan penulis aturan. Perlu ditambah contoh Indonesia dari sumber manual.
 
 Batasan:
 - Contoh berlabel disusun bersamaan dengan aturan, jadi angka di atas optimistis. Ukur ulang dengan teks dari hasil `--dry-run` konektor.
-- Teks lokasi tanpa nama kota/negara (mis. "Kantor pusat", "Remote") jatuh ke default `indonesia_other`.
+- Lokasi yang tidak dikenal (mis. "Kantor pusat", "Remote", kota asing yang tidak ada di tabel) jadi `unknown` (None), bukan `indonesia_other`. Pemetaan konektor lalu mencoba judul dan kantor di sumber; kalau tetap tidak dikenal, posting ditahan di `out/<nama>-unresolved.json` untuk dilengkapi kurator.
+- Pola "Kota, XX" dengan kode dua huruf besar selain `ID` dianggap luar negeri (kode negara bagian AS/Kanada atau kode negara). `Boise, ID` (Idaho) akan salah terbaca sebagai Indonesia.
 - "Sulawesi Selatan" tanpa nama kota dianggap `indonesia_other`, bukan `makassar`.
 - Teks tanpa penanda mode dianggap `onsite`; teks tanpa penanda bayaran tetap `unknown`.
 - Kata riset di judul selalu menang atas tipe organisasi, kecuali frasa korporat seperti "market research", "UX research", "equity research", "R&D".
