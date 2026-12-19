@@ -127,7 +127,7 @@
   {
     "field": "region",
     "input": "Kantor pusat",
-    "expected": "indonesia_other"
+    "expected": "unknown"
   },
   {
     "field": "region",

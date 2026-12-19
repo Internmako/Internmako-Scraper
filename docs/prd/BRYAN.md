@@ -46,7 +46,7 @@ PRD: F5.2, F4 · Selesai kalau: akurasi ≥ 95% per field pada contoh berlabel.
 
 Dikerjakan **sebelum A3**. Konektor jalan berulang, jadi koreksi harus di tabel/aturan, bukan per lowongan di file batch (koreksi per lowongan akan tertimpa di jalan berikutnya).
 
-- [ ] A2.7 `fix(normalize): map foreign locations to international` — kota/negara di luar Indonesia (mis. Bucharest, Belgrade, Detroit) jadi `international`. Kenali nama negara dan kota besar dunia, serta pola "Kota, Negara"; yang tidak dikenal jatuh ke `unknown`, bukan `indonesia_other`.
+- [x] A2.7 `fix(normalize): map foreign locations to international` — kota/negara di luar Indonesia (mis. Bucharest, Belgrade, Detroit) jadi `international`. Kenali nama negara dan kota besar dunia, serta pola "Kota, Negara"; yang tidak dikenal jatuh ke `unknown`, bukan `indonesia_other`.
 - [ ] A2.8 `fix(connectors): exclude staff roles that mention intern` — "Intern Program Manager", "Internship Coordinator", "Internal …" bukan posisi magang. Kata intern/magang/trainee harus menjadi peran, bukan objek yang dikelola.
 - [ ] A2.9 `fix(normalize): read paid status from titles` — "Paid Internship", "Magang Berbayar", "uang saku" di judul → `paid`.
 - [ ] A2.10 `test(normalize): add held-out cases from real postings` — ≥ 60 contoh dari hasil `--dry-run` nyata yang **tidak** dipakai saat menulis aturan, dilabeli manual; laporkan akurasi di set ini terpisah dari set lama.

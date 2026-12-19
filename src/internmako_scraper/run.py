@@ -27,7 +27,7 @@ from internmako_scraper.connectors.base import RawPosting
 from internmako_scraper.connectors.filters import internships_only
 from internmako_scraper.connectors.jsonld import PageSkipped
 from internmako_scraper.ingestion.http import BlockedHostError, PoliteClient, TooManyFailures
-from internmako_scraper.ingestion.mapping import postings_to_vacancies
+from internmako_scraper.ingestion.mapping import map_postings
 from internmako_scraper.ingestion.robots import RobotsDisallowed
 from internmako_scraper.normalize.table import REPO_ROOT
 
@@ -98,11 +98,17 @@ def main(argv: list[str] | None = None, client: PoliteClient | None = None) -> i
     today = date.today().isoformat()
     postings, errors = collect(chosen, client or PoliteClient())
     interns = internships_only(postings)
-    vacancies = postings_to_vacancies(interns, {s["id"]: s for s in chosen}, today)
+    vacancies, held = map_postings(interns, {s["id"]: s for s in chosen}, today)
 
     out = args.out or DEFAULT_OUT_DIR / f"dry-run-{today}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(vacancies, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    held_path = out.with_name(f"{out.stem}-unresolved.json")
+    if held:
+        held_path.write_text(
+            json.dumps(held, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        )
+        print(f"{len(held)} posting ditahan (lokasi tidak dikenal) -> {held_path}")
     print(
         f"{len(vacancies)} lowongan magang draft (dari {len(postings)} posting, "
         f"{len(chosen)} sumber) -> {out}"

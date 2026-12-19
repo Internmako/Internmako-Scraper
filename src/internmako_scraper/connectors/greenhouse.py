@@ -52,6 +52,11 @@ def parse_jobs(data: dict, source: dict) -> list[RawPosting]:
                 url=job["absolute_url"],
                 apply_url=job["absolute_url"],
                 location_text=location,
+                extra_locations=tuple(
+                    o.get("location") or o.get("name")
+                    for o in job.get("offices") or []
+                    if o.get("location") or o.get("name")
+                ),
                 workplace_text=location,
                 departments=tuple(d["name"] for d in job.get("departments", []) if d.get("name")),
                 summary=summarize(html_to_text(job.get("content"))),

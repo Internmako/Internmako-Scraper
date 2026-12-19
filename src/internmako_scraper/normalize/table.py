@@ -12,9 +12,13 @@ Bentuk satu field:
       "default": "onsite"                            # dipakai kalau tidak ada aturan yang cocok
     }
 
+`default` boleh `null`: artinya "tidak dikenal" (mis. lokasi asing yang tidak ada di tabel),
+dan fungsi normalisasi mengembalikan None supaya pemanggil yang memutuskan.
+
 `keywords` dan `exclude` dicocokkan per kata utuh setelah teks dirapikan (huruf kecil,
 tanpa aksen, tanda baca jadi spasi). `regex` berisi objek `{"regex": "..."}` yang harus
-kompatibel dengan JavaScript, dicocokkan ke teks huruf kecil.
+kompatibel dengan JavaScript, dicocokkan ke teks huruf kecil; dengan `"caseSensitive": true`
+dicocokkan ke teks asli (mis. kode wilayah huruf besar "Toronto, ON, CA").
 """
 
 from __future__ import annotations
@@ -73,13 +77,16 @@ class Rule:
     keywords: tuple[str, ...]
     exclude: tuple[str, ...]
     regex: tuple[re.Pattern[str], ...]
+    regex_case: tuple[re.Pattern[str], ...] = ()
 
-    def matches(self, cleaned: str, lowered: str) -> bool:
+    def matches(self, cleaned: str, lowered: str, original: str = "") -> bool:
         if any(contains_phrase(cleaned, x) for x in self.exclude):
             return False
         if any(contains_phrase(cleaned, k) for k in self.keywords):
             return True
-        return any(p.search(lowered) for p in self.regex)
+        if any(p.search(lowered) for p in self.regex):
+            return True
+        return any(p.search(original) for p in self.regex_case)
 
 
 @dataclass(frozen=True)
@@ -87,7 +94,7 @@ class FieldTable:
     name: str
     order: tuple[str, ...]
     rules: dict[str, Rule]
-    default: str
+    default: str | None
 
     def classify(self, text: str | None) -> str | None:
         """Nilai aturan pertama (menurut `order`) yang cocok, atau None."""
@@ -97,11 +104,11 @@ class FieldTable:
             return None
         for value in self.order:
             rule = self.rules.get(value)
-            if rule and rule.matches(cleaned, lowered):
+            if rule and rule.matches(cleaned, lowered, text or ""):
                 return value
         return None
 
-    def normalize(self, text: str | None) -> str:
+    def normalize(self, text: str | None) -> str | None:
         return self.classify(text) or self.default
 
 
@@ -139,7 +146,8 @@ def _str_list(value, where: str) -> tuple[str, ...]:
     return tuple(clean_text(v) for v in value)
 
 
-def _regex_list(value, where: str) -> tuple[re.Pattern[str], ...]:
+def _regex_list(value, where: str, case_sensitive: bool = False) -> tuple[re.Pattern[str], ...]:
+    """Pola dengan `caseSensitive` sama dengan argumen; yang lain dilewati."""
     if value is None:
         return ()
     if not isinstance(value, list):
@@ -149,6 +157,8 @@ def _regex_list(value, where: str) -> tuple[re.Pattern[str], ...]:
         pat = item.get("regex") if isinstance(item, dict) else None
         if not isinstance(pat, str):
             raise NormalizationTableError(f"{where}[{i}]: harus objek {{'regex': '...'}}")
+        if bool(item.get("caseSensitive")) != case_sensitive:
+            continue
         try:
             out.append(re.compile(pat))
         except re.error as e:
@@ -167,7 +177,11 @@ def _check_enum(value, allowed: frozenset[str], where: str) -> str:
 def _parse_field(name: str, raw, allowed: frozenset[str]) -> FieldTable:
     if not isinstance(raw, dict):
         raise NormalizationTableError(f"{name}: harus objek")
-    default = _check_enum(raw.get("default"), allowed, f"{name}.default")
+    if "default" not in raw:
+        raise NormalizationTableError(f"{name}.default: wajib ada (boleh null)")
+    default = raw["default"]
+    if default is not None:
+        _check_enum(default, allowed, f"{name}.default")
     rules_raw = raw.get("rules", {})
     if not isinstance(rules_raw, dict):
         raise NormalizationTableError(f"{name}.rules: harus objek")
@@ -180,6 +194,7 @@ def _parse_field(name: str, raw, allowed: frozenset[str]) -> FieldTable:
             keywords=_str_list(rule.get("keywords"), f"{name}.rules.{value}.keywords"),
             exclude=_str_list(rule.get("exclude"), f"{name}.rules.{value}.exclude"),
             regex=_regex_list(rule.get("regex"), f"{name}.rules.{value}.regex"),
+            regex_case=_regex_list(rule.get("regex"), f"{name}.rules.{value}.regex", True),
         )
     order = raw.get("order", list(rules))
     if not isinstance(order, list):

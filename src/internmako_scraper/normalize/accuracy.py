@@ -23,15 +23,17 @@ from internmako_scraper.normalize.table import REPO_ROOT
 
 DEFAULT_LABELED_PATH = REPO_ROOT / "tests" / "fixtures" / "normalization-labeled.json"
 THRESHOLD = 0.95
+# Label untuk "tidak dikenal" (fungsi normalisasi mengembalikan None).
+UNKNOWN = "unknown"
 
 
 def predict(case: dict) -> str:
-    """Keluaran normalisasi untuk satu contoh `{field, input, expected}`."""
+    """Keluaran normalisasi untuk satu contoh `{field, input, expected}`; None -> "unknown"."""
     inp = case["input"]
     if case["field"] == "track":
         return normalize_track(inp["title"], inp.get("orgType"), inp.get("orgName"))
     fn = {"region": normalize_region, "mode": normalize_mode, "pay": normalize_pay}
-    return fn[case["field"]](inp)
+    return fn[case["field"]](inp) or UNKNOWN
 
 
 @dataclass
